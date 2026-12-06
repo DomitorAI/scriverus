@@ -68,6 +68,8 @@ scripts/
   generate_scribe_notes.py         regenerates AI-scribe notes with the same frozen settings
   score_final_test.py              recomputes the final-test numbers
 ```
+The same data is also on Hugging Face, with a data viewer: https://huggingface.co/datasets/DomitorAI/scriverus-eval
+
 Transcripts are not copied here: download them from the source with `scripts/download_aci_bench.py`.
 Label values: REAL-RELEVANT, REAL-MINOR, PEDANTIC (technically true, no clinical effect), FALSE, UNVERIFIABLE.
 
