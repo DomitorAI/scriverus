@@ -115,6 +115,9 @@ Use the "Cite this repository" button on GitHub (from `CITATION.cff`), or:
 > DomitorAI (2026). *ScriVerus: an open research prototype for checking AI-scribe clinical notes against the consultation
 > transcript – evaluation data and scripts.* https://github.com/DomitorAI/scriverus
 
-Pull requests are disabled. Feedback is welcome through Issues.
+## About and collaboration
+ScriVerus is independent research by DomitorAI, an independent developer. The verifier itself is not published.
+The next step – testing on real clinical data with clinician review – needs a partner: research groups, health systems or
+AI-scribe teams interested in evaluating it are welcome to get in touch at **DomitorAI@outlook.com**.
 
-DomitorAI
+Pull requests are disabled. Feedback is welcome through Issues.
