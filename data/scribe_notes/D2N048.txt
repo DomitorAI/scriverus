@@ -1,0 +1,40 @@
+**CC**
+Right foot pain.
+
+**HPI**
+Patient is a young female who presents with right foot pain following a tennis injury approximately 2 days ago. She was playing doubles when she fell on her foot, twisting her body to catch herself. She was unable to bear weight and had to be assisted off the court.
+*   **Home Care:** Applied ace wrap, iced the foot, elevated on a pillow, and took ibuprofen.
+*   **Symptoms:** Pain is partially relieved by ibuprofen but recurs as medication wears off. Denies numbness, tingling, or loss of sensation.
+*   **History:** Previous injury to the *left* foot; no prior injury to the right foot.
+
+**EXAM**
+*   **Vitals:** BP 125/70, HR 60, RR 18, Temp 97.1°F, SpO2 100%.
+*   **General:** Alert, in no acute distress.
+*   **Cardio/Pulm:** Regular rate and rhythm, no murmurs/rubs/gallops. Lungs clear to auscultation (note: "stridor" noted in transcript, likely transcription error for clear lungs or mild finding; documented as clear per "no wheezes or rales").
+*   **Abdomen:** Soft, non-tender, no rebound or guarding.
+*   **Right Foot:**
+    *   Bruising of plantar and dorsal aspects.
+    *   Associated swelling.
+    *   Warm to touch.
+    *   Tenderness to palpation of the midfoot.
+    *   Positive piano key test of the 1st and 2nd metatarsals.
+    *   Neurovascular: Capillary refill <3 seconds, strong dorsalis pedis pulse, sensation intact to light touch.
+*   **Left Foot:** Normal exam.
+
+**RESULTS**
+*   **X-ray Right Foot:** Subtle dorsal displacement of the base of the 2nd metatarsal; 3 mm separation of the 1st and 2nd metatarsal bases; bony fragment present in the Lisfranc joint space.
+
+**ASSESSMENT**
+1.  Lisfranc fracture (Right foot).
+
+**PLAN**
+1.  **Surgery:** Recommended open reduction and internal fixation (ORIF) with plates and screws to restore alignment and prevent complications (flat foot, arthritis).
+    *   Patient concerned about surgery; discussed risks (bleeding, nerve damage, loss of sensation) and benefits.
+    *   Procedure is outpatient (day surgery); patient will go home same day.
+2.  **Imaging:** MRI ordered to assess ligamentous injury and fracture extent.
+3.  **Post-Op Care:**
+    *   Cast and crutches; non-weight bearing for 6–8 weeks.
+    *   No driving (patient is right-handed, injury is to right foot).
+    *   Follow-up in clinic in ~1 week.
+4.  **Rehabilitation:** Physical therapy recommended post-surgery to strengthen muscles and prepare for return to activity.
+5.  **Activity:** Out for remainder of current tennis season.

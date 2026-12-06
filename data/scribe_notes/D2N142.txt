@@ -1,0 +1,55 @@
+**CC**
+Follow-up for hypertension; discussion regarding alcohol use disorder and naltrexone initiation.
+
+**HPI**
+*   72-year-old female with history of HTN, alcohol use disorder, and mild hypercholesterolemia.
+*   Last visit (4/16): BP 130/90. Initially presented with BP 150/100.
+*   Medications started last visit: HCTZ 12.5 mg PO daily, Lisinopril 20 mg PO daily.
+*   Patient reports struggling with abstinence. Last drink on Monday.
+*   History of drinking 4-5 times/week (hard alcohol).
+*   Medication adherence:
+    *   HCTZ: Taking full dose.
+    *   Lisinopril: Taking half dose (10 mg) due to initial lethargy, fatigue, and left-sided tinnitus ("swooshing"). Reports feeling better on half dose.
+*   Home BP monitoring:
+    *   Mornings: Generally normal.
+    *   Evenings: 130-150 / 95-100.
+    *   Notes that BP decreases after sitting/resting.
+    *   Takes medications in the morning.
+*   Denies chest tightness, pressure, or shortness of breath.
+
+**EXAM**
+*   General: Alert, pleasant, in no acute distress. Not anxious, agitated, or depressed.
+*   Skin: Moist, good turgor.
+*   HEENT: No CVA tenderness.
+*   Neck: JVP flat at 90 degrees.
+*   Lungs: Clear to percussion and auscultation. Unlabored breathing.
+*   Cardiac: Regular rate and rhythm. No murmur, gallop, or rub.
+*   Extremities: No edema in ankles or feet.
+*   Neuro: No tremor.
+*   Respiratory: Denies fever, cough, SOB, or sore throat.
+*   Social/Exposure: No recent travel or exposure to coronavirus. Received coronavirus vaccine on 2/9.
+
+**RESULTS**
+*   None new.
+
+**ASSESSMENT**
+1.  **Alcohol Use Disorder**: Patient drinks 4-5 days/week to excess. Agrees that cessation would benefit hypertension. Interested in pharmacologic support.
+2.  **Hypertension**: Currently on HCTZ 12.5 mg and Lisinopril 10 mg (patient self-adjusted from 20 mg). Home BP logs show variability (130-150/95-100). Target BP 130-140/70-80.
+3.  **Mild Hypercholesterolemia**: Stable.
+
+**PLAN**
+1.  **Alcohol Use Disorder**:
+    *   Initiate **Naltrexone (Vivitrol)** injectable.
+    *   First dose scheduled for **May 17**.
+    *   Discussed mechanism (blocks brain receptors, reduces urges/cravings) and side effects (nausea, headache, dizziness, anxiety, fatigue, insomnia; usually mild and transient).
+    *   Patient prefers injection over daily pill due to past adherence issues.
+    *   Follow-up scheduled for the week of **June 14** (anticipated time of second injection).
+2.  **Hypertension**:
+    *   Continue current regimen: HCTZ 12.5 mg daily and Lisinopril 10 mg daily (acknowledging patient's self-adjustment to 10 mg).
+    *   Continue home BP monitoring.
+    *   Expect improvement in BP with alcohol cessation.
+3.  **Preventive Care**:
+    *   Recommended Influenza vaccination and Shingrix.
+    *   Patient deferred these vaccinations.
+4.  **Return Precautions**:
+    *   Contact office if any issues arise after first naltrexone dose.

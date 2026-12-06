@@ -1,0 +1,41 @@
+**CC**
+Abnormal lab finding (low hemoglobin), fatigue, and dizziness.
+
+**HPI**
+49-year-old female with PMH of CHF, kidney stones, and prior colonoscopy presents for follow-up of abnormal labs.
+*   **Symptoms:** Reports fatigue and dizziness over the past couple of months. States that activities previously tolerated (walking a mile, work) now cause significant tiredness.
+*   **GI:** Denies hematochezia, melena, or dark/tarry stools. Last colonoscopy ~3 years ago (showed mild diverticulosis); no issues since.
+*   **Gyn:** Denies heavy menstrual bleeding.
+*   **Constitutional:** Denies syncope, weight loss, or loss of appetite. Endorses mild dizziness.
+*   **CHF:** Reports difficulty with salt intake recently due to travel (Vermont) and fast food consumption. Notes mild leg swelling. Denies shortness of breath or orthopnea.
+*   **Renal:** No recent kidney stone flares, flank/back pain, or hematuria.
+*   **ROS:** Mild nasal congestion attributed to seasonal allergies. Denies fever, chills, sore throat, or cough.
+
+**EXAM**
+*   **Vitals:** Within normal limits.
+*   **CV:** 3/6 systolic ejection murmur heard (consistent with prior exams).
+*   **Extremities:** Trace to 1+ pitting edema in ankles.
+*   **General:** Physical exam otherwise unremarkable.
+
+**RESULTS**
+*   **Labs:** Hemoglobin low at 8.2 g/dL.
+*   **Echo (6 months prior):** EF 45%, moderate mitral regurgitation.
+
+**ASSESSMENT**
+1.  **Anemia:** New onset anemia (Hgb 8.2) with symptoms of fatigue and dizziness. No overt signs of GI bleeding.
+2.  **Congestive Heart Failure:** Mild fluid retention likely secondary to dietary non-adherence (high salt intake).
+3.  **History of Kidney Stones:** No current symptoms or acute issues.
+
+**PLAN**
+1.  **Anemia:**
+    *   Order anemia profile labs to characterize etiology.
+    *   Refer to Gastroenterology for evaluation; anticipate endoscopy and repeat colonoscopy.
+2.  **CHF:**
+    *   Start Lasix 40 mg PO daily.
+    *   Continue Toprol 50 mg PO daily.
+    *   Continue Lisinopril 10 mg PO daily.
+    *   **Counseling:** Strict salt restriction. Obtain home scale and weigh daily. Call office if weight increases to adjust diuretic.
+3.  **Kidney Stones:**
+    *   No acute intervention required.
+    *   **Counseling:** Maintain hydration (noting potential difficulty due to diuretic use) and dietary monitoring.
+    *   Call with any questions or concerns.

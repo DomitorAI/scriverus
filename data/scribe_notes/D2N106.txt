@@ -1,0 +1,39 @@
+**CC**
+Shortness of breath, episodic.
+
+**HPI**
+Patient is a [Age/History not specified in transcript, note: "moved out in the city about two years ago"] presenting with new onset dyspnea.
+*   Symptoms described as sudden shortness of breath; patient feels "catching breath."
+*   Associated symptoms: Watery eyes.
+*   Patient suspects allergies.
+*   History of similar episode treated at urgent care with nebulizer; currently using albuterol inhaler PRN.
+*   Triggers: Symptoms occur in all environments (near cat, inside house without cat, outside).
+*   Negative for: Rash, nausea, vomiting, diarrhea (except with heavy drinking), lip/throat swelling.
+*   Past medical history: No prior history of allergies.
+
+**EXAM**
+*   Vitals: Normal.
+*   General: No acute distress.
+*   Skin: No rash.
+*   HEENT: No angioedema (no lip swelling).
+*   Neck: No audible stridor.
+*   Lungs: Faint expiratory wheezing bilaterally in all lung fields.
+
+**RESULTS**
+*   Chest X-ray: Normal.
+*   Pulmonary Function Tests (PFTs): Normal.
+
+**ASSESSMENT**
+1.  Allergic Asthma (New diagnosis).
+2.  Allergic Rhinitis (implied by watery eyes).
+
+**PLAN**
+1.  **Medications:**
+    *   Continue Albuterol inhaler. *Instruction:* Use as soon as symptoms start, do not wait until severe.
+    *   Start Singulair (Montelukast) 10 mg PO daily.
+2.  **Diagnostics:**
+    *   Allergy testing.
+    *   Start with skin prick testing.
+    *   If skin testing is non-diagnostic, proceed to blood testing and discuss immunotherapy.
+3.  **Follow-up:**
+    *   Return in one week to schedule skin testing.

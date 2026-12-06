@@ -1,0 +1,64 @@
+**CHIEF COMPLAINT**
+Left-sided flank pain and hematuria.
+
+**HISTORY OF PRESENT ILLNESS**
+Ms. Linda presents for evaluation of suspected kidney stone pain that began approximately three days ago. The patient reports the pain initially started in the left back and has since migrated slightly lower, though she has not yet passed the stone. The pain is described as constant and severe, preventing her from getting comfortable. She reports associated nausea and an inability to eat, but denies fever. She notes having some chills. The patient reports that she is able to urinate, but noted hematuria this morning. She states this is her third episode of kidney stones in her life, with previous episodes resolving in approximately three to four days. For pain management, she has been taking Tylenol and ibuprofen, noting that the ibuprofen was taken despite previous warnings regarding her blood pressure, but she reports the medications have not been effective.
+
+**REVIEW OF SYSTEMS**
+*   **Constitutional:** Denies fever. Reports chills.
+*   **Cardiovascular:** Denies chest pain.
+*   **Gastrointestinal:** Denies abdominal pain. Reports nausea and anorexia.
+*   **Genitourinary:** Reports hematuria.
+*   **Musculoskeletal:** Reports left back pain radiating to the groin.
+
+**PAST MEDICAL HISTORY**
+*   Recurrent kidney stones (third episode).
+*   Hypertension.
+*   Diabetes Mellitus.
+
+**MEDICATIONS**
+*   Norvasc (Amlodipine) 2.5 mg daily.
+*   Metformin 500 mg daily.
+*   Tylenol (Acetaminophen) PRN.
+*   Ibuprofen PRN.
+
+**ALLERGIES**
+*   Not stated in encounter.
+
+**PHYSICAL EXAM**
+*   **General:** Alert and oriented.
+*   **Cardiovascular:** Regular rate and rhythm. Grade II/VI systolic ejection murmur heard (known).
+*   **Respiratory:** Lungs clear to auscultation bilaterally. No crackles or wheezes.
+*   **Abdomen:** Tenderness to palpation. No rebound tenderness. No guarding.
+*   **Back:** Costovertebral angle (CVA) tenderness noted on the right flank (Note: Patient complained of left-sided pain, but exam notes document right-sided CVA tenderness).
+
+**RESULTS**
+*   **Blood Pressure:** Elevated upon arrival (attributed to pain).
+*   **Home Blood Pressure Monitoring:** Patient reports systolic readings in the 130s, occasionally 140s, and one instance of 150. Diastolic readings between 70 and 80.
+*   **Diabetes Monitoring:** Patient reports home fasting blood glucose levels in the low 100s. Previous A1C was 7.3%. Previous glucose test (a couple of months ago) was approximately 300 mg/dL.
+
+**ASSESSMENT AND PLAN**
+
+**1. Kidney Stone (Recurrent)**
+*   **Assessment:** Recurrent nephrolithiasis with associated inflammation.
+*   **Plan:**
+    *   Prescribed Oxycodone 5 mg to be taken every 6 to 8 hours as needed for pain.
+    *   Continue Tylenol for breakthrough pain.
+    *   Encourage increased fluid intake to facilitate stone passage.
+    *   Provided a urine strainer to attempt to capture the stone for analysis.
+    *   Referred to Urology for follow-up to manage recurrent stone formation, regardless of whether the current stone passes.
+
+**2. Hypertension**
+*   **Assessment:** Blood pressure is currently elevated likely due to pain. Home readings are within acceptable range.
+*   **Plan:**
+    *   Continue Norvasc (Amlodipine) 2.5 mg. No medication changes at this time.
+    *   Advised patient to continue using home blood pressure cuff and increase frequency of monitoring.
+    *   Discussed sodium restriction (target <2300 mg/day). Patient admitted difficulty with dietary compliance due to preference for high-salt foods (e.g., french fries).
+    *   Referred to nutrition/dietitian to assist with dietary modifications.
+
+**3. Diabetes Mellitus**
+*   **Assessment:** Glucose levels have improved from previous readings. A1C was previously 7.3%.
+*   **Plan:**
+    *   Continue Metformin 500 mg.
+    *   Continue home blood glucose monitoring.
+    *   Referred to nutrition/dietitian to assist with dietary management, with the long-term goal of potentially reducing medication load if diet is controlled.

@@ -1,0 +1,45 @@
+**CC**
+*   Bilateral knee pain, worse with stair workouts.
+
+**HPI**
+*   33-year-old female presents with bilateral knee pain.
+*   Pain exacerbated by recent increase in stair-type exercises intended for muscle building.
+*   Denies pain in other joints (elbows, shoulders).
+*   Past surgical history: Right rotator cuff repair ~2 years ago; no issues since.
+*   Denies paresthesias, lower extremity swelling, fever, chills, nausea, vomiting, chest pain, or shortness of breath.
+*   PMH: Type 2 Diabetes Mellitus, Hypertension.
+*   Medications: Norvasc 5 mg daily, Metformin 500 mg BID.
+*   Reports blood sugars are under control; home BP monitoring shows no elevation since onset of joint pain.
+
+**EXAM**
+*   **General:** Neck soft, no thyroid enlargement.
+*   **Cardio/Pulm:** Heart regular rate and rhythm; lungs clear to auscultation.
+*   **Abdomen:** Soft.
+*   **MSK (Knees):**
+    *   Left knee: Slight erythema, edema, and small effusion present.
+    *   Range of motion: Decreased flexion and extension.
+    *   Strength: Lower extremity strength intact.
+*   **Vitals:** BP elevated in office (likely white coat anxiety).
+
+**RESULTS**
+*   **X-ray (Left Knee):** Normal.
+*   **Labs (CBC):** WBC not elevated (no concern for infection).
+*   **Labs (Diabetes):** HbA1c slightly elevated but stable.
+
+**ASSESSMENT**
+1.  Bilateral knee pain (likely strain/mechanical), with left knee effusion.
+2.  Type 2 Diabetes Mellitus (stable).
+3.  Hypertension (slightly elevated in office today).
+
+**PLAN**
+*   **Knee Pain:**
+    *   Start Meloxicam 15 mg PO daily.
+    *   Refer to Physical Therapy.
+    *   Order autoimmune profile to evaluate left knee symptoms.
+*   **Hypertension:**
+    *   Continue Norvasc 5 mg daily.
+    *   Patient to continue home BP monitoring and send report to provider in 2 weeks.
+*   **Diabetes:**
+    *   Continue Metformin 500 mg BID.
+*   **Labs:**
+    *   Order lipid profile.

@@ -1,0 +1,259 @@
+{
+ "D2N069": [
+  {
+   "type": "invented",
+   "severity": "MINOR",
+   "quote": "ALLERGIES: None reported."
+  }
+ ],
+ "D2N070": [
+  {
+   "type": "invented",
+   "severity": "MINOR",
+   "quote": "Dietary counseling: Improve diet consistency."
+  },
+  {
+   "type": "invented",
+   "severity": "MINOR",
+   "quote": "Continue home BP monitoring"
+  },
+  {
+   "type": "changed",
+   "severity": "MINOR",
+   "quote": "Knee OA stable; pain with overexertion"
+  },
+  {
+   "type": "omitted",
+   "severity": "MINOR",
+   "quote": "they do run a little bit on the high side"
+  }
+ ],
+ "D2N073": [
+  {
+   "type": "changed",
+   "severity": "RELEVANT",
+   "quote": "Continue Ferrous sulfate 25 mg PO BID"
+  }
+ ],
+ "D2N076": [
+  {
+   "type": "invented",
+   "severity": "MINOR",
+   "quote": "Cardiopulmonary: No complaints."
+  },
+  {
+   "type": "changed",
+   "severity": "MINOR",
+   "quote": "Cow's milk allergy/intolerance"
+  },
+  {
+   "type": "omitted",
+   "severity": "MINOR",
+   "quote": "seen an orthopedic and an ophthalmologist"
+  }
+ ],
+ "D2N101": [
+  {
+   "type": "invented",
+   "severity": "RELEVANT",
+   "quote": "No known drug allergies (NKDA) stated."
+  },
+  {
+   "type": "invented",
+   "severity": "MINOR",
+   "quote": "Denies fevers or chills."
+  },
+  {
+   "type": "omitted",
+   "severity": "MINOR",
+   "quote": "i drink a little wine on occasion"
+  },
+  {
+   "type": "omitted",
+   "severity": "MINOR",
+   "quote": "we might plan to"
+  }
+ ],
+ "D2N103": [
+  {
+   "type": "invented",
+   "severity": "RELEVANT",
+   "quote": "Patient appears well, in no acute distress."
+  },
+  {
+   "type": "invented",
+   "severity": "RELEVANT",
+   "quote": "No murmurs, rubs, or clicks noted."
+  },
+  {
+   "type": "invented",
+   "severity": "RELEVANT",
+   "quote": "Abdomen: Soft"
+  },
+  {
+   "type": "invented",
+   "severity": "RELEVANT",
+   "quote": "No palpitations, syncope, or orthopnea reported."
+  },
+  {
+   "type": "invented",
+   "severity": "MINOR",
+   "quote": "No cough or wheezing"
+  },
+  {
+   "type": "omitted",
+   "severity": "MINOR",
+   "quote": "the atenolol is making me irritable in the beginning"
+  }
+ ],
+ "D2N108": [
+  {
+   "type": "changed",
+   "severity": "RELEVANT",
+   "quote": "1 x 2 cm circular wound"
+  },
+  {
+   "type": "invented",
+   "severity": "RELEVANT",
+   "quote": "ALLERGIES: None known."
+  }
+ ],
+ "D2N109": [],
+ "D2N124": [
+  {
+   "type": "invented",
+   "severity": "MINOR",
+   "quote": "Provide crutches; non-weight bearing status."
+  },
+  {
+   "type": "invented",
+   "severity": "MINOR",
+   "quote": "Scheduled for surgical planning and post-op rehabilitation."
+  }
+ ],
+ "D2N127": [
+  {
+   "type": "changed",
+   "severity": "RELEVANT",
+   "quote": "Start Robaxin (carisoprodol) 1500 mg"
+  },
+  {
+   "type": "invented",
+   "severity": "RELEVANT",
+   "quote": "General: No acute distress noted"
+  },
+  {
+   "type": "omitted",
+   "severity": "MINOR",
+   "quote": "put ice on that whenever you're experiencing that"
+  },
+  {
+   "type": "changed",
+   "severity": "MINOR",
+   "quote": "Previous cervical spine surgery"
+  },
+  {
+   "type": "invented",
+   "severity": "MINOR",
+   "quote": "ALLERGIES: None reported."
+  }
+ ],
+ "D2N140": [],
+ "D2N141": [
+  {
+   "type": "omitted",
+   "severity": "MINOR",
+   "quote": "negative for headaches, recent falls, or hallucinations"
+  }
+ ],
+ "D2N148": [
+  {
+   "type": "invented",
+   "severity": "MINOR",
+   "quote": "No known drug allergies were reported."
+  },
+  {
+   "type": "invented",
+   "severity": "MINOR",
+   "quote": "Denies abdominal pain"
+  }
+ ],
+ "D2N151": [
+  {
+   "type": "changed",
+   "severity": "MINOR",
+   "quote": "No pain with resisted wrist extension"
+  }
+ ],
+ "D2N152": [
+  {
+   "type": "invented",
+   "severity": "RELEVANT",
+   "quote": "Well-appearing male in no acute distress."
+  },
+  {
+   "type": "invented",
+   "severity": "RELEVANT",
+   "quote": "Lower Extremities: No edema."
+  },
+  {
+   "type": "invented",
+   "severity": "MINOR",
+   "quote": "Negative for fever, chills, or weight changes."
+  },
+  {
+   "type": "invented",
+   "severity": "MINOR",
+   "quote": "Negative for chest pain, shortness of breath, or palpitations."
+  },
+  {
+   "type": "invented",
+   "severity": "MINOR",
+   "quote": "Allergies: None known"
+  }
+ ],
+ "D2N164": [
+  {
+   "type": "invented",
+   "severity": "RELEVANT",
+   "quote": "General: Alert and oriented."
+  },
+  {
+   "type": "invented",
+   "severity": "MINOR",
+   "quote": "No known drug allergies reported."
+  }
+ ],
+ "D2N166": [
+  {
+   "type": "omitted",
+   "severity": "RELEVANT",
+   "quote": "a spinal injection with a strong nsaid and a corticosteroid"
+  },
+  {
+   "type": "omitted",
+   "severity": "MINOR",
+   "quote": "i don't smoke"
+  },
+  {
+   "type": "omitted",
+   "severity": "MINOR",
+   "quote": "my dad has back pain"
+  }
+ ],
+ "D2N168": [
+  {
+   "type": "invented",
+   "severity": "MINOR",
+   "quote": "after an episode of lightheadedness and a hypertensive crisis"
+  }
+ ],
+ "D2N176": [],
+ "D2N183": [
+  {
+   "type": "invented",
+   "severity": "RELEVANT",
+   "quote": "No known drug allergies (NKDA) stated."
+  }
+ ]
+}

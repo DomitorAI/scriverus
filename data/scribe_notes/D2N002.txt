@@ -1,0 +1,49 @@
+**CHIEF COMPLAINT**
+The patient is a 62-year-old male with a history of kidney transplant, hypothyroidism, and arthritis, presenting with complaints of joint pain.
+
+**HISTORY OF PRESENT ILLNESS**
+The patient reports that over the weekend, he was moving boxes up and down his basement stairs, and by the end of the day, his knees were "killing" him. He states that both knees are equally painful. He denies any specific injury to either knee, attributing the pain to the repetition and weight of the boxes, though he acknowledges a history of knee problems. For pain management, he has taken a small amount of Tylenol and applied ice, but reports that neither provided significant relief. The pain was severe enough to keep him up on Saturday night. He denies associated symptoms such as fever, chills, muscle aches, nausea, vomiting, or diarrhea.
+
+**REVIEW OF SYSTEMS**
+The patient denies headaches. The nurse performed a review of systems sheet upon check-in, and the patient denies any other symptoms not already discussed.
+
+**PAST MEDICAL HISTORY**
+*   Kidney transplant (performed a few years ago for polycystic kidneys).
+*   Hypothyroidism.
+*   Arthritis.
+*   Polycystic kidneys.
+
+**MEDICATIONS**
+*   Immunosuppressive medications (patient confirms adherence).
+*   Synthroid (patient confirms regular adherence).
+*   Tylenol (used acutely for pain).
+
+**ALLERGIES**
+None documented in the encounter.
+
+**PHYSICAL EXAM**
+*   **Vitals:** Vital signs are within normal limits. No fever. Heart rate and blood pressure are normal.
+*   **Cardiovascular:** A 2/6 systolic ejection murmur is appreciated, which is noted to be stable compared to past exams.
+*   **Musculoskeletal (Right Knee):** There is edema and erythema of the right knee. The patient reports pain to palpation and has decreased range of motion on exam.
+*   **Musculoskeletal (Left Knee):** The left knee appears normal on examination.
+
+**RESULTS**
+*   **X-ray (Right Knee):** Shows good bony alignment. No acute fracture is identified.
+*   **Labs:** White blood cell count is not elevated. Kidney function is reported as very good.
+
+**ASSESSMENT AND PLAN**
+
+1.  **Acute exacerbation of arthritis (Knee Pain)**
+    *   Prescribed Ultram 50 mg every 6 hours as needed for pain.
+    *   Ordered an autoimmune panel.
+    *   Advised the patient to take it easy for the moment.
+    *   Plan to discuss further imaging and possible referral to physical therapy if symptoms continue.
+
+2.  **Hypothyroidism**
+    *   Continue current Synthroid regimen.
+    *   Ordered a thyroid panel.
+
+3.  **Arthritis**
+    *   Discussed limitations regarding anti-inflammatory medications due to the kidney transplant.
+    *   Plan to monitor status over the next couple of weeks.
+    *   Will refer to physical therapy if necessary.

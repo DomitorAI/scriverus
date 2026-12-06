@@ -1,0 +1,49 @@
+**CHIEF COMPLAINT**
+Right flank pain radiating to the groin for the last two weeks.
+
+**HISTORY OF PRESENT ILLNESS**
+The patient is a male who presents with a two-week history of right flank pain that radiates down to the groin. He describes the pain as intermittent, noting that it fluctuates in intensity based on fluid intake and physical activity levels. While the pain is generally manageable, he experiences occasional bouts where it becomes more intense. He reports no dysuria or gross hematuria. He noted a specific episode where the pain radiated to one of his testicles, which has since subsided. He has been self-managing the pain with ibuprofen, which provides partial relief. He rates his pain as 1/10 to 2/10 at baseline, rising to approximately 4/10 during exacerbations. He denies nausea, vomiting, or fever. He reported feeling chills but no confirmed fevers. He has a strong family history of nephrolithiasis, noting that all family members have had kidney stones. He has a personal history of passing stones spontaneously, usually within one week, and has required surgical intervention for stones in the past.
+
+**REVIEW OF SYSTEMS**
+*   **Constitutional:** Denies fever. Reports chills.
+*   **GU:** Denies dysuria. Denies hematuria. Reports right flank pain radiating to groin and testicular radiation.
+*   **GI:** Denies nausea. Denies vomiting.
+*   **Other:** Negative for other symptoms.
+
+**PAST MEDICAL HISTORY**
+*   Recurrent nephrolithiasis.
+*   History of urologic surgeries for kidney stones.
+*   History of lithotripsy.
+
+**MEDICATIONS**
+*   Ibuprofen (PRN for pain).
+
+**ALLERGIES**
+*   None documented in this encounter.
+
+**PHYSICAL EXAM**
+*   **Vitals:** Blood pressure is elevated, likely secondary to pain.
+*   **Abdomen:** Soft, non-tender to palpation.
+*   **Back:** CVA tenderness present on the right side.
+
+**RESULTS**
+*   **CT Scan:** Reveals a 0.5 cm stone located in the proximal right ureter. No evidence of high-flow nephrosis or obstruction causing renal swelling.
+*   **Urine Strainer:** Patient has been using a strainer provided by his PCP but has not yet captured a stone.
+
+**ASSESSMENT AND PLAN**
+**Assessment:**
+1.  Right proximal ureteral stone (0.5 cm).
+2.  Pain management.
+
+**Plan:**
+1.  **Conservative Management:** Continue to push fluids to facilitate spontaneous passage of the stone.
+2.  **Pain Control:**
+    *   Continue Ibuprofen for baseline pain.
+    *   Prescribed Tramadol 50 mg for breakthrough pain.
+3.  **Monitoring:**
+    *   Continue using the urine strainer to attempt to capture the stone.
+    *   Ordered Basic Metabolic Panel (BMP), Urinalysis, and Urine Culture to rule out infection and assess renal function.
+4.  **Follow-up:**
+    *   Return to clinic in 1 to 2 weeks if symptoms persist or if the stone has not passed.
+    *   If the stone remains, discuss further treatment options, including lithotripsy.
+5.  **Dispo:** Patient to return for prescription pickup via nurse.

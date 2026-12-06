@@ -1,0 +1,39 @@
+**CHIEF COMPLAINT**
+Evaluation of newly diagnosed ovarian cancer.
+
+**HISTORY OF PRESENT ILLNESS**
+The patient is a female with a past medical history of type 2 diabetes who presents for evaluation of newly diagnosed ovarian cancer. She reports feeling "pretty good" but acknowledges feeling depressed due to the diagnosis. She states that severe pain and bleeding prompted her primary care physician to order the diagnostic testing. She denies vomiting, but admits to constipation and weight loss. She denies issues with urination. She denies any history of pregnancy or children. She reports menarche at age 13 and menopause at age 28. She denies the use of oral hormone replacement therapy. She denies a personal history of endometriosis. She reports being adopted and therefore does not know her family history of gynecological cancers.
+
+**REVIEW OF SYSTEMS**
+Constitutional: Positive for weight loss.
+Gastrointestinal: Positive for constipation and abdominal pain. Negative for vomiting.
+Genitourinary: Negative for urinary symptoms.
+Reproductive: Menarche at 13, menopause at 28. Nulligravida. No history of endometriosis.
+
+**PAST MEDICAL HISTORY**
+Type 2 Diabetes Mellitus.
+
+**MEDICATIONS**
+None stated in the encounter.
+
+**ALLERGIES**
+None stated in the encounter.
+
+**PHYSICAL EXAM**
+Abdominal Exam: Slight tenderness to palpation of the left lower quadrant. No rebounding or guarding.
+Pelvic Exam: No external lesions on the labia. Vaginal vault is within normal limits. Cervix is pink without lesions. Bimanual exam reveals a left adnexal mass. No masses noted on the right side.
+
+**RESULTS**
+Abdominal CT: Shows a 3-centimeter left ovarian mass with associated localized lymph node involvement. There is no evidence of gross peritoneal or metastatic disease.
+
+**ASSESSMENT AND PLAN**
+**Assessment:**
+1. Left ovarian mass, likely Stage 3A ovarian cancer based on CT findings of lymph node involvement.
+
+**Plan:**
+1. **Labs:** Order CA-125, hCG, AFP, and LDH to assist in determining tumor type.
+2. **Genetics:** Refer for genetic counseling and testing to evaluate for genetic predisposition to ovarian cancer.
+3. **Surgery:** Plan for surgical staging and treatment, including total hysterectomy, bilateral oophorectomy, and lymph node dissection. Any suspicious tissue will be sent for pathology to confirm final staging.
+4. **Chemotherapy:** Plan for adjunct chemotherapy with cisplatin and taxol following recovery from surgery.
+5. **Intraperitoneal Chemo:** Consider intraperitoneal chemotherapy (via a small tube inserted into the belly) depending on the findings during surgery.
+6. **Prognosis:** Discussed with patient that based on current imaging, she has a favorable prognosis, especially given her young age and health status, though a definitive answer requires final pathology reports.

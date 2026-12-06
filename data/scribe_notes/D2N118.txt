@@ -1,0 +1,74 @@
+**CHIEF COMPLAINT**
+Patient presents for a follow-up visit regarding recurrent kidney stones, hypertension, and type 2 diabetes management.
+
+**HISTORY OF PRESENT ILLNESS**
+The patient is a female who presents for a routine follow-up and reports that she believes she has passed a kidney stone. She has a history of recurrent nephrolithiasis, estimating this is her seventh or eighth episode. She visited the emergency department last week for pain associated with the stone and was prescribed Percocet for pain management. She reports that the pain has completely resolved and she believes the stone passed approximately three days ago. She denies any current hematuria. She has not seen a urologist recently, with her last visit approximately one year ago.
+
+Regarding her hypertension, her blood pressure in the office today was 150/90 mmHg. She reports that her home blood pressure readings, taken two to three times per week, are typically in the range of 130-140/60-70 mmHg. She states she has been compliant with her medication. The provider discussed white coat hypertension and the need for dietary modifications, specifically reducing sodium intake to less than 2300 mg per day. The patient acknowledges difficulty adhering to a healthy diet due to a busy lifestyle and reliance on fast food.
+
+Regarding her type 2 diabetes, the patient reports she is taking her metformin regularly but does not check her blood glucose frequently. Her most recent A1C was 6.7%, which is a slight improvement since her diagnosis one year ago.
+
+The patient also reports ongoing issues with insomnia, characterized by staying awake due to worry. She has tried meditation apps with some success. She admits to poor sleep hygiene, including sleeping with the television on and keeping her phone next to her bed. She has tried melatonin in the past without significant benefit and expresses a preference for avoiding prescription sleeping pills.
+
+**REVIEW OF SYSTEMS**
+Cardiopulmonary: Denies chest pain.
+Gastrointestinal: Denies abdominal pain.
+Genitourinary: Denies current hematuria.
+Constitutional: Denies other acute complaints.
+
+**PAST MEDICAL HISTORY**
+*   Recurrent kidney stones
+*   Hypertension
+*   Type 2 Diabetes (diagnosed one year ago)
+*   Insomnia
+*   Grade II/VI systolic ejection murmur (known)
+
+**MEDICATIONS**
+*   Norvasc (Amlodipine) 2.5 mg daily
+*   Metformin 500 mg daily
+*   Percocet (prescribed in ED last week, status unclear if still taking)
+
+**ALLERGIES**
+*   None reported in this encounter.
+
+**PHYSICAL EXAM**
+*   General: No acute distress.
+*   Cardiovascular: Grade II/VI systolic ejection murmur heard; unchanged from prior exams.
+*   Lungs: Clear to auscultation bilaterally; no crackles.
+*   Abdomen: Soft, non-tender to palpation.
+*   Back: No costovertebral angle (CVA) tenderness on the right side.
+
+**RESULTS**
+*   Office Blood Pressure: 150/90 mmHg.
+*   Recent A1C: 6.7%.
+*   Home Blood Pressure (patient report): 130-140/60-70 mmHg.
+
+**ASSESSMENT AND PLAN**
+
+**1. Recurrent Kidney Stones**
+*   Patient reports the current stone has likely passed, with resolution of pain and hematuria.
+*   Plan:
+    *   Obtain urinalysis and urine culture to ensure clearance and rule out infection.
+    *   Refer to Urology for further evaluation of recurrent stones. Patient specifically requested a referral to Dr. Harris.
+
+**2. Hypertension**
+*   Patient is currently on Norvasc 2.5 mg. Home readings are within goal, but office reading is elevated.
+*   Plan:
+    *   Continue Norvasc 2.5 mg daily; no changes to medication.
+    *   Continue home blood pressure monitoring 2-3 times per week.
+    *   Refer to Nutrition/Dietitian to assist with dietary changes, specifically sodium restriction (<2300 mg/day) and reduction of fast food intake.
+
+**3. Type 2 Diabetes**
+*   A1C is 6.7%, showing slight improvement.
+*   Plan:
+    *   Continue Metformin 500 mg daily.
+    *   Instruct patient to begin checking blood glucose levels before every meal to better gauge glycemic control and guide dietary intake.
+
+**4. Insomnia**
+*   Patient reports difficulty sleeping due to anxiety and poor sleep hygiene.
+*   Plan:
+    *   Prescribe Melatonin 10 mg as needed.
+    *   Counsel on sleep hygiene: turn off electronics (TV, phone) before bed, ensure room is dark and cool, and utilize "Do Not Disturb" mode on devices.
+
+**Follow-up**
+*   Return to clinic in 3 months for re-evaluation.

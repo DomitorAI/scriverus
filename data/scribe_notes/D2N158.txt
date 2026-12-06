@@ -1,0 +1,60 @@
+**CHIEF COMPLAINT**
+Abdominal pain for one week.
+
+**HISTORY OF PRESENT ILLNESS**
+The patient is a 31-year-old female with a history of type 2 diabetes and asthma who presents with a one-week history of abdominal pain. She reports that the pain is located on both sides of the upper abdomen and has been gradually increasing in severity. She attributes the onset of symptoms to an increase in coffee intake over the past week, noting that her consumption was "pretty bad" towards the end of last week, though she has reduced her intake to approximately one cup per day this week. Associated symptoms include intermittent nausea and vomiting; she reports experiencing nausea three times in the past week and vomiting a couple of times. She denies fever. She notes that the pain exacerbates with physical activity, such as jogging or running. She also mentions a history of moderately heavy alcohol use and recent increased consumption of spicy food, which she believes may be contributing to her symptoms.
+
+**REVIEW OF SYSTEMS**
+*   **Constitutional:** Negative for fever.
+*   **Cardiovascular:** No specific complaints, though a murmur is noted on exam (see Physical Exam).
+*   **Respiratory:** No recent asthma attacks.
+*   **Gastrointestinal:** Positive for abdominal pain, nausea, and vomiting. No other GI symptoms reported.
+*   **Endocrine/Metabolic:** Blood sugars reported as "under control" (patient stated "eight hundred," likely referring to a target range or specific reading context, but noted as controlled).
+
+**PAST MEDICAL HISTORY**
+*   Type 2 Diabetes Mellitus
+*   Asthma
+*   History of moderately heavy alcohol use
+
+**MEDICATIONS**
+*   Metformin 500 mg twice daily (current regimen at time of visit, previously 500 mg once daily)
+*   Flovent (Fluticasone) inhaler twice daily (patient admits to occasionally missing doses)
+*   Albuterol inhaler as needed for wheezing
+
+**ALLERGIES**
+None documented.
+
+**PHYSICAL EXAM**
+*   **General:** Normal for the most part.
+*   **Cardiovascular:** Grade III/VI systolic ejection murmur, unchanged from prior exam. Otherwise normal heart exam.
+*   **Lungs:** Mild end-expiratory wheezes (very faint). Otherwise normal with excellent air movement.
+*   **Abdomen:** Soft. Mild tenderness in the epigastrium. No tenderness in the right lower quadrant. No significant tenderness in the right upper quadrant.
+
+**RESULTS**
+*   **Pending:** Urinalysis, Urine Pregnancy Test, Complete Blood Count (CBC), Comprehensive Metabolic Panel (CMP).
+
+**ASSESSMENT AND PLAN**
+
+1.  **Acute Gastritis**
+    *   Likely secondary to increased caffeine and alcohol intake, as well as spicy food consumption.
+    *   **Plan:**
+        *   Dietary modifications: Reduce caffeine intake, limit alcohol to less than 2-3 drinks per week, and avoid spicy foods while symptomatic.
+        *   Medication: Prescription written for Zantac (Ranitidine) to be taken twice daily as needed for acid reflux and pain.
+        *   Labs: Ordered urinalysis, urine pregnancy test, CBC, and CMP to rule out other etiologies.
+
+2.  **Type 2 Diabetes Mellitus**
+    *   Currently under control on current regimen.
+    *   **Plan:**
+        *   Adjust Metformin dosage: Increase morning dose to 1000 mg and maintain evening dose at 500 mg.
+        *   Continue to monitor blood sugars and report values at next visit.
+        *   Follow-up in 4 weeks.
+
+3.  **Asthma**
+    *   No recent attacks.
+    *   **Plan:**
+        *   Continue Flovent (Fluticasone) daily to prevent attacks.
+        *   Continue Albuterol as needed for wheezing.
+        *   Patient counsed on the importance of daily controller medication adherence.
+
+**DISPOSITION**
+Patient to follow up with the physician in 4 weeks. She was advised to contact the office if she has any questions or worsening symptoms in the interim.

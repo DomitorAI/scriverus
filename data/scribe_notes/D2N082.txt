@@ -1,0 +1,47 @@
+CHIEF COMPLAINT
+The patient is a young male who presents to the office for evaluation of abnormal laboratory work, specifically a low immunoglobulin A (IgA) level, identified during a recent physical examination by his primary care provider.
+
+HISTORY OF PRESENT ILLNESS
+The patient reports that his primary care provider referred him for further evaluation due to a low IgA level found on routine labs. The patient states that he does not fully understand the significance of this finding. He denies having frequent infections that are clearly more severe than usual, though he notes that during the winter, he frequently suffers from colds that seem to linger for a prolonged period. He denies a history of frequent abdominal infections or diarrhea. He denies any family history of immune deficiencies, noting that his family is generally healthy.
+
+REVIEW OF SYSTEMS
+Constitutional: Denies fever.
+Cardiovascular: Denies chest pain, palpitations, or shortness of breath.
+Respiratory: Reports frequent colds in the winter that linger.
+Gastrointestinal: Denies frequent diarrhea or abdominal pain.
+Hematologic: Denies history of blood transfusions or blood product administration.
+
+PAST MEDICAL HISTORY
+The patient has a recent diagnosis of Type 2 diabetes mellitus. He notes that his family owns a donut shop, which he acknowledges may be a contributing factor to his diagnosis. He has no other significant medical conditions.
+
+MEDICATIONS
+Metformin (recently initiated by primary care provider for Type 2 diabetes).
+
+ALLERGIES
+None known.
+
+PHYSICAL EXAM
+Vitals: Reviewed by assistant; all within normal limits, including weight.
+General: Afebrile.
+Cardiovascular: Regular rate and rhythm; no murmurs, gallops, or extra sounds appreciated.
+Pulmonary: Lungs are clear to auscultation bilaterally; no wheezes, rales, or rhonchi.
+Neck: No lymphadenopathy.
+Abdomen: Soft, non-tender to palpation in all four quadrants; no organomegaly.
+
+RESULTS
+Recent laboratory work reviewed, confirming an isolated IgA deficiency as noted by the primary care provider.
+
+ASSESSMENT AND PLAN
+1. IgA Deficiency:
+The patient has a mild immunoglobulin A deficiency, which is a common primary immunodeficiency. Most individuals with this condition live normal lives without significant complications, though some may experience frequent respiratory, sinus, or gastrointestinal infections. The patient’s history of lingering colds may be related, but he does not appear to have severe or recurrent severe infections.
+Plan:
+- Order additional blood work to evaluate for other antibody levels and rule out associated immunodeficiencies.
+- Patient educated that this is a common finding and he does not need to be excessively worried.
+- Advised to monitor for infections that are difficult to control or resolve, or any changes in the gastrointestinal tract such as severe diarrhea. If these occur, he should follow up for further evaluation.
+- Patient instructed to disclose his history of IgA deficiency to any medical provider prior to receiving blood products, as there is a risk of severe allergic reaction to blood components in IgA-deficient patients.
+
+2. Type 2 Diabetes Mellitus:
+Recent diagnosis.
+Plan:
+- Continue current management with metformin as prescribed by primary care provider.
+- Discussed lifestyle modifications, including moderation in dietary choices given family history of high-sugar consumption (donut shop ownership).

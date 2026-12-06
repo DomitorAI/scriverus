@@ -1,0 +1,48 @@
+**CC**
+*   Back pain
+*   Diabetes follow-up
+*   Hypertension follow-up
+*   Osteoarthritis follow-up
+
+**HPI**
+*   58-year-old male with PMH of T2DM, HTN, and OA presenting with lower back pain.
+*   Onset Saturday morning after lifting heavy boxes to assist daughter; patient reports hearing a "pop."
+*   Initial pain required lying down for ~1 hour for relief; persistent stiffness since.
+*   Associated transient tingling in right toes (resolved Sunday afternoon).
+*   Current meds for pain: Acetaminophen, Ibuprofen, ice/heat (ineffective).
+*   Sleep disturbance; prefers lying on right side.
+*   No chest pain, nausea, vomiting, fever, or chills.
+
+**EXAM**
+*   **Vitals:** BP elevated in office (likely pain-related).
+*   **CV:** S2/6 systolic murmur (stable, known).
+*   **Back:** Pain to palpation of lumbar spine; pain with flexion and extension.
+*   **Neuro:** Straight leg raise negative.
+*   **MSK:** Knee OA stable; pain with overexertion (running/lifting) but currently manageable.
+
+**RESULTS**
+*   **Labs:** HbA1c 8.0% (elevated).
+*   **Imaging:** Lumbar spine X-ray normal; good bony alignment, no fracture.
+
+**ASSESSMENT**
+1.  Acute lumbar strain.
+2.  Type 2 Diabetes Mellitus (suboptimal control).
+3.  Hypertension (suboptimal control).
+4.  Knee Osteoarthritis (stable).
+
+**PLAN**
+1.  **Lumbar Strain:**
+    *   Start Meloxicam 15 mg daily.
+    *   Continue ice application.
+    *   Avoid strenuous activity.
+    *   Refer to Physical Therapy.
+2.  **Diabetes:**
+    *   Increase Metformin to 1000 mg BID.
+    *   Dietary counseling: Improve diet consistency.
+    *   Repeat HbA1c in 6 months.
+3.  **Hypertension:**
+    *   Increase Lisinopril from 10 mg to 20 mg daily.
+    *   Continue home BP monitoring (emphasize weekend compliance).
+4.  **Osteoarthritis:**
+    *   No further workup required at this time.
+    *   Continue current management.

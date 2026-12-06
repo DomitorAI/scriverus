@@ -1,0 +1,30 @@
+**CC**
+Low back pain with left leg radiation.
+
+**HPI**
+Patient presents with acute low back pain onset several weeks ago following lifting a box of books without proper technique. Pain described as achy and sharp in the low back. Initially non-radiating, but now radiating down the left leg. No numbness, tingling, or weakness. No loss of bladder or bowel control. Pain is not significantly exacerbated by sitting. Patient has tried ibuprofen and acetaminophen with intermittent relief. No prior surgical discussions.
+
+**EXAM**
+*   **Vitals:** BP 130/70, RR 18.
+*   **Cardio/Resp:** Regular rate and rhythm, no murmurs/rubs/gallops. Lungs clear to auscultation bilaterally.
+*   **Musculoskeletal:**
+    *   No overlying erythema or bruising.
+    *   Midline tenderness at L4-L5 disk space.
+    *   Right-sided lumbar paravertebral tenderness.
+    *   Flexion and extension of the lumbar spine possible; pain elicited with lumbar flexion.
+    *   Supine straight leg raise test positive.
+*   **Neurologic:**
+    *   Sensation intact in lower extremities.
+    *   Patellar and Achilles reflexes symmetric.
+
+**RESULTS**
+*   **MRI Lumbar Spine:** Disk desiccation, disk bulge, and paracentral disk herniation resulting in moderate right neural foraminal stenosis.
+
+**ASSESSMENT**
+L4-L5 herniated disk with radiculopathy.
+
+**PLAN**
+1.  **Procedure:** Lumbar epidural steroid injection (corticosteroid) under fluoroscopy to address inflammation and pain.
+2.  **Scheduling:** Procedure to be performed today.
+3.  **Consent:** MA to provide patient with paperwork detailing procedure risks and benefits.
+4.  **Follow-up:** Address any further questions regarding the procedure prior to administration.

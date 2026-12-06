@@ -1,0 +1,41 @@
+**CC**
+Shortness of breath for one week.
+
+**HPI**
+Patient is a male with a history of coronary artery disease (MI in 2018, RCA stent), heart failure with reduced ejection fraction (EF ~35%), and stage 3 chronic kidney disease. He presents with shortness of breath for the past week, noting this is similar to an episode six months ago that was managed with Lasix dose adjustment. He admits to dietary indiscretion (high salt intake) during recent holiday gatherings. Symptoms are exacerbated by exertion (walking, stairs) and he has progressed from one to two pillows for sleep (orthopnea). No paroxysmal nocturnal dyspnea this time. He reports bilateral leg swelling. Urine output is unchanged, though he reports increased nocturia (1-2 times/night). He is compliant with his current Lasix 40 mg daily regimen.
+
+**EXAM**
+*   **Vitals:** BP 135/80 mmHg.
+*   **Neck:** Jugular venous distention (JVD) to 9 cm. No carotid bruits.
+*   **Lungs:** Bibasilar crackles with occasional rhonchi (clears with cough).
+*   **Cardiac:** 3/6 systolic ejection murmur heard at the left base.
+*   **Extremities:** 1+ to 2+ pitting edema bilaterally.
+
+**RESULTS**
+*   None reported in encounter.
+
+**ASSESSMENT**
+1.  **Acute Heart Failure Exacerbation:** Likely secondary to dietary indiscretion (salt intake).
+2.  **Coronary Artery Disease:** History of MI (2018), RCA stent, HFrEF (EF 35%).
+3.  **Stage 3 Chronic Kidney Disease:** Recent NSAID use (Motrin) for foot pain.
+4.  **Possible Gout Flare:** Unilateral foot pain (anterior to big toe) lasting 4-5 days, resolved.
+
+**PLAN**
+1.  **Heart Failure Exacerbation:**
+    *   Increase Lasix from 40 mg daily to 80 mg daily (take in the morning).
+    *   Patient to call in 2 days to report weight changes.
+    *   If shortness of breath worsens prior to follow-up, return for evaluation for potential hospital admission for IV diuretics.
+    *   Order Chest X-ray.
+    *   Order Echocardiogram to evaluate murmur and confirm stable ejection fraction.
+    *   Refer to dietitian for dietary counseling (salt and potassium restriction).
+2.  **Coronary Artery Disease:**
+    *   Continue current management.
+    *   Call Dr. White to coordinate care.
+3.  **Stage 3 Chronic Kidney Disease:**
+    *   Strict avoidance of NSAIDs (Motrin/Advil).
+    *   Use Tylenol for pain; if ineffective, contact office for alternative therapies.
+    *   Order Complete Metabolic Panel (CMP) to monitor renal function.
+    *   Dietary counseling regarding high-potassium foods (bananas, oranges, potatoes).
+4.  **Possible Gout Flare:**
+    *   Order Uric Acid level.
+    *   Discuss alternative non-NSAID medications for gout management that are safe for renal function.

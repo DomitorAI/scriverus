@@ -1,0 +1,54 @@
+**CHIEF COMPLAINT**
+Neck pain following a motor vehicle accident.
+
+**HISTORY OF PRESENT ILLNESS**
+The patient is a male who presents with a chief complaint of neck pain following a motor vehicle accident. The patient reports a history of multiple recent car crashes. He states that he was in therapy for several months following a second crash and underwent surgery following a third crash. The most recent incident occurred in February of this year while he was driving home from a pain clinic visit due to pre-existing neck and back pain. Since this most recent crash, the patient has experienced persistent neck pain. He rates his pain as 12/10, describing it as sharp and incapacitating, which prevents him from working. He reports associated symptoms including headaches, occasional dizziness, and numbness in his left arm and right leg. He also reports muscle spasms throughout his body, particularly in the neck. The patient notes that he has experienced intermittent bruising and swelling, though none is currently visible. He reports fatigue since the accident.
+
+**REVIEW OF SYSTEMS**
+*   **Constitutional:** Positive for fatigue.
+*   **Neurologic:** Positive for numbness in the left arm and right leg.
+*   **Musculoskeletal:** Positive for neck pain, stiffness, and spasms.
+*   **Other:** No visual disturbances reported.
+
+**PAST MEDICAL HISTORY**
+*   History of multiple motor vehicle accidents.
+*   Previous cervical spine surgery (details not specified in encounter).
+*   History of chronic pain management.
+
+**MEDICATIONS**
+*   Fentanyl (patient reports he has not received a prescription for several weeks).
+
+**ALLERGIES**
+*   None reported.
+
+**PHYSICAL EXAM**
+*   **General:** No acute distress noted, though patient verbalizes significant pain.
+*   **Neck:**
+    *   **Palpation:** Pain elicited on palpation of the midline bony process and lateral musculature.
+    *   **Range of Motion:** Moderate range of motion. Significant pain with forward and backward flexion.
+    *   **Inspection:** No active bruising, swelling, or lacerations observed at the time of the exam.
+*   **Neurologic:** Patient reports numbness in the left upper extremity and right lower extremity.
+
+**RESULTS**
+*   **X-ray (Cervical Spine):** No fracture identified.
+
+**ASSESSMENT AND PLAN**
+
+**Assessment:**
+1.  **Cervical Sprain:** Post-traumatic neck pain following a motor vehicle accident.
+2.  **Chronic Pain:** History of multiple accidents and prior surgery.
+3.  **Work Status:** Currently unable to work due to pain and limited mobility.
+
+**Plan:**
+1.  **Imaging:**
+    *   Order MRI of the cervical spine to evaluate soft tissues and rule out further injury, as the patient reports prior provider suggested possible fracture and to address patient's legal requirements.
+2.  **Medications:**
+    *   Start Robaxin (carisoprodol) 1500 mg PO every 6 to 8 hours for muscle relaxation and pain management.
+    *   Discuss conservative management of opioids; patient is currently off fentanyl. If Robaxin is insufficient, consider adjunctive therapies such as heat pads, IcyHot, or Biofreeze.
+3.  **Referrals:**
+    *   Refer to Physical Therapy for morning mobility exercises and range-of-motion restoration.
+    *   Refer to Pain Medicine for evaluation of local injections if conservative measures fail, to reduce reliance on systemic opioids.
+4.  **Work Restrictions:**
+    *   Patient is off work pending MRI results and further evaluation.
+5.  **Follow-up:**
+    *   Return to clinic after MRI results are available to determine next steps, including potential local injections.

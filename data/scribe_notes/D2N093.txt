@@ -1,0 +1,45 @@
+**CC**
+*   Shortness of breath, leg swelling, and lethargy.
+
+**HPI**
+*   62-year-old male with history of Type 1 DM, CHF, depression, and GERD presents with 10-day history of shortness of breath and mild leg swelling.
+*   Dyspnea is exertional (e.g., climbing stairs); not present at rest.
+*   Reports recent dietary indiscretion (salty foods at social gatherings) as a potential trigger.
+*   Orthopnea: Reports morning stiffness and discomfort upon waking, but no acute nocturnal dyspnea (one episode ~1 week ago, resolved).
+*   Diabetes management: On insulin pump; monitoring consistent during work week, less frequent on weekends. No recent hyperglycemic spikes noted.
+*   Depression: Managing with natural solutions (outdoor exercise in summer); currently seeking alternatives due to weather changes. Not ready for pharmacotherapy. Denies SI/HI.
+*   GERD: On omeprazole; making lifestyle modifications (reducing caffeine/alcohol), though holiday season has been challenging.
+*   ROS: Negative for chest pain, fever, chills, cough, or abdominal pain.
+
+**EXAM**
+*   **Vitals:** Stable in office; SpO2 normal.
+*   **Neck:** No JVD, no carotid bruits.
+*   **CV:** Slight 3/6 systolic ejection murmur.
+*   **Lungs:** Bilateral basal crackles.
+*   **Extremities:** 1+ pitting edema in lower extremities.
+
+**RESULTS**
+*   **CXR:** No evidence of airspace disease.
+*   **Labs:** WBC within normal limits (no concern for infection).
+
+**ASSESSMENT**
+1.  Acute heart failure exacerbation (likely secondary to dietary indiscretion).
+2.  Type 1 Diabetes Mellitus.
+3.  Depression.
+4.  Gastroesophageal Reflux Disease (GERD).
+
+**PLAN**
+1.  **CHF Exacerbation:**
+    *   Start Furosemide (Lasix) 40 mg PO daily.
+    *   Daily weight monitoring.
+    *   Return precautions: Call office if weight increases or does not decrease; go to ER/call 911 if dyspnea at rest worsens (may require IV diuretics).
+2.  **Type 1 DM:**
+    *   Order HbA1c in ~1 month.
+    *   Follow up with Endocrinology.
+    *   Ensure recent eye exam is up to date.
+3.  **Depression:**
+    *   Refer to Psychiatry for talk therapy.
+    *   No medication changes at this time.
+4.  **GERD:**
+    *   Continue Omeprazole 20 mg PO daily.
+    *   Continue lifestyle modifications (limit caffeine/alcohol).

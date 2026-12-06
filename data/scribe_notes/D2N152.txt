@@ -1,0 +1,58 @@
+**CHIEF COMPLAINT**
+"Back pain for one week."
+
+**HISTORY OF PRESENT ILLNESS**
+The patient is a male who presents to the office with a one-week history of low back pain. The pain began after the patient twisted to the left while likely picking up an object. Initial pain was transient but returned after a few hours and has persisted since. The pain is localized primarily to the center of the lower back, radiating across to the left side. It is aggravated by sudden movements to the left. The patient reports that the pain is worse when twisting. He has attempted self-management with over-the-counter medications without relief. The patient denies any history of significant trauma other than the twisting motion.
+
+**REVIEW OF SYSTEMS**
+Constitutional: Negative for fever, chills, or weight changes.
+Musculoskeletal: Positive for low back pain as described above. Negative for pain, numbness, or tingling in the lower extremities or feet.
+Neurologic: Negative for focal deficits or radiculopathy symptoms in the lower extremities.
+Cardiopulmonary: Negative for chest pain, shortness of breath, or palpitations.
+
+**PAST MEDICAL HISTORY**
+Type 2 Diabetes Mellitus.
+
+**MEDICATIONS**
+Metformin twice daily.
+Over-the-counter analgesics (specific agent not named).
+
+**ALLERGIES**
+None known (or not stated in encounter).
+
+**PHYSICAL EXAM**
+General: Well-appearing male in no acute distress.
+Eyes: Normal.
+Ears: Normal.
+Cardiovascular: Regular rate and rhythm.
+Pulmonary: Lungs clear to auscultation bilaterally.
+Musculoskeletal/Back:
+- Palpation of upper back: No tenderness.
+- Palpation of lower back: Tenderness noted in the center of the lower back. Mild tenderness on the right side. Significant tenderness on the left side, particularly when palpating into the gluteal region.
+- Straight Leg Raise (Right): Mild pain reported.
+- Straight Leg Raise (Left): Significant pain reported; patient grimaced.
+- Lower Extremities: No edema. No pain, numbness, or tingling in the feet.
+
+**RESULTS**
+None available at the time of this note.
+
+**ASSESSMENT AND PLAN**
+
+**1. Low Back Pain (Musculoskeletal Strain)**
+Assessment: Musculoskeletal low back strain.
+Plan:
+- **Imaging:** Order outpatient X-ray of the low back to evaluate joint spaces and rule out disc issues.
+- **Physical Therapy:** Refer to physical therapy to assist with pain management and strengthening of back muscles.
+- **Medications:**
+    - Ibuprofen 400 mg as needed for pain, can be combined with Tylenol (acetaminophen) up to three times daily.
+    - Prescription for Flexeril (cyclobenzaprine): Take one tablet once daily in the evening.
+    - **Counseling:** Advised patient to exercise caution with strenuous or hazardous activities, such as driving, after taking Flexeril due to potential sedation.
+- **Follow-up:** Re-evaluate after imaging. If pain persists or X-ray is inconclusive, consider CT scan. Referral to a pain specialist may be considered at that time if significant pain continues.
+
+**2. Type 2 Diabetes Mellitus**
+Assessment: Diabetes appears to be under control, though patient reports blood sugars trending higher. Last A1c was approximately five months ago.
+Plan:
+- **Labs:** Order A1C to assess current glycemic control.
+- **Monitoring:** Instruct patient to check blood glucose every morning upon waking and record the values.
+- **Diet/Lifestyle:** Continue current diet and exercise regimen. Specifically counseled regarding the family bakery: while visiting is permitted, strict limitation on intake of high-carbohydrate items (e.g., donuts, cakes) is required. Occasional small intake is acceptable, but routine consumption should be avoided.
+- **Medications:** Continue Metformin twice daily. No changes made at this time; will reassess medication management once A1C results are available.

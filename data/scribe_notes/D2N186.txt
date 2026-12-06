@@ -1,0 +1,40 @@
+**CHIEF COMPLAINT**
+"Back pain"
+
+**HISTORY OF PRESENT ILLNESS**
+Mr. Sean presents to the office with a chief complaint of lower back pain. He reports a history of back surgery performed in November 2020, during which a microdiscectomy was performed because a disk had herniated and connected to the spinal thecal sac. The patient describes the pain as "horrible," radiating down his leg and into his back, which he attributes to nerve pain. He notes that he was previously highly dosed on gabapentin for this condition and experienced significant withdrawal symptoms upon discontinuation. Currently, the patient reports persistent lower back pain, primarily on the left side, though he admits the location can vary depending on the day. The pain is generally located around the surgical site. He states that stretching, recommended by his significant other, provides relief. The pain is exacerbated by bending over and occurs randomly. He denies using icing for the pain. Regarding medication, he reports taking ibuprofen 800 mg daily for pain management.
+
+**REVIEW OF SYSTEMS**
+Negative for other acute issues. Patient denies pain down the legs or current nerve pain.
+
+**PAST MEDICAL HISTORY**
+*   History of back surgery (microdiscectomy) in November 2020.
+*   History of high-dose gabapentin use with subsequent withdrawal.
+
+**MEDICATIONS**
+*   Ibuprofen 800 mg daily (current).
+*   Gabapentin (discontinued).
+
+**ALLERGIES**
+None reported.
+
+**PHYSICAL EXAM**
+*   **Back:** No pain with forward flexion. No pain with extension. Pain present with weight-bearing (standing). Tenderness to palpation on the left side around L5. No tenderness to palpation on the right side.
+*   **Extremities:** Normal dorsiflexion strength (patient able to push back against resistance). Normal range of motion.
+
+**RESULTS**
+*   **X-ray:** No fractures noted in the spinal bones. Surgical site appears to have healed properly.
+
+**ASSESSMENT AND PLAN**
+**Assessment:**
+1.  Low back pain, likely muscular strain secondary to spinal misalignment.
+2.  History of lumbar disc herniation and microdiscectomy.
+
+**Plan:**
+1.  **Physical Therapy:** Prescribed physical therapy to address muscle pull and misalignment. Patient has prior experience with physical therapy at the VA and reports a positive attitude toward it.
+2.  **Medications:**
+    *   Discontinue Ibuprofen.
+    *   Start Meloxicam for pain management.
+    *   Prescribed Demerol (Meperidine) for acute pain relief.
+3.  **Referral:** Referral to Pain Management clinic. The provider discussed that opioids (e.g., Vicodin) are not preferred unless absolutely necessary and referred the patient to discuss non-narcotic pain management strategies.
+4.  **Follow-up:** None specifically scheduled; patient to follow up with physical therapy and pain management.

@@ -1,0 +1,60 @@
+**CHIEF COMPLAINT**
+Left-sided back pain and recurrent sore throats.
+
+**HISTORY OF PRESENT ILLNESS**
+The patient is a young male who presents to the clinic for evaluation of left-sided back pain, which was identified during a routine visit with his primary care provider (PCP). The patient reports that the pain is variable in character, describing it as sharp on some days and non-sharp on others. The pain is predominantly located on the left side and exhibits migratory qualities on certain days. The patient denies recent fatigue, noting that his energy levels are not recalled to be different than usual. His appetite is unchanged, but he reports a significant increase in water consumption. He also notes an increase in urinary frequency, specifically waking up during the night to void more often than his baseline.
+
+The patient is active, riding a bicycle occasionally. He reports that school is going well and he is maintaining good grades. Regarding social history, the patient notes that while most siblings are healthy, he has a brother who smokes at home despite being advised to stop. The patient has a history of recurrent strep throat, with four episodes in the last five months, which he attributes to "strep everyday" based on his PCP’s diagnosis. The PCP ordered a CT scan prior to this visit.
+
+**REVIEW OF SYSTEMS**
+*   **Constitutional:** No recent fatigue.
+*   **Gastrointestinal:** Appetite unchanged.
+*   **Genitourinary:** Increased thirst (polydipsia) and increased nocturia.
+*   **Musculoskeletal:** Left-sided back pain, variable intensity, migratory.
+*   **Respiratory/ENT:** History of recurrent pharyngitis/strep throat.
+*   **Social:** Active lifestyle (cycling). Attending school. Working. Changing jobs to a restaurant position. Household includes a smoker.
+
+**PAST MEDICAL HISTORY**
+*   Recurrent strep throat (4 episodes in the last 5 months).
+*   Possible glomerulonephritis (suspected based on imaging and symptoms).
+
+**MEDICATIONS**
+None listed.
+
+**ALLERGIES**
+None listed.
+
+**PHYSICAL EXAM**
+*   **General:** Patient appears well.
+*   **HEENT:** Throat shows no erythema or swelling. Tonsils are midline. No cervical lymphadenopathy.
+*   **Cardiovascular:** Heart sounds normal. No murmur, rub, or gallop.
+*   **Respiratory:** Lungs clear to auscultation. No wheezes, rales, or rhonchi.
+*   **Abdomen:** Soft, non-tender. No rebound tenderness. No guarding.
+*   **Musculoskeletal:** Back palpation reveals no tenderness.
+
+**RESULTS**
+*   **CT Scan (Ordered by PCP):** Findings noted to be concerning for potential glomerulonephritis, possibly secondary to recurrent strep infections.
+
+**ASSESSMENT AND PLAN**
+
+**Assessment:**
+1.  **Suspected Glomerulonephritis:** Likely secondary to recurrent streptococcal infections. This condition requires careful management to prevent progression to chronic kidney disease.
+2.  **Recurrent Strep Pharyngitis:** History of four episodes in five months.
+3.  **Increased Urinary Output and Thirst:** Likely related to the renal pathology.
+
+**Plan:**
+1.  **Referrals:**
+    *   **ENT:** Referral for evaluation of recurrent strep throat. The ENT specialist will evaluate the patient and consider tonsillectomy to help prevent future infections.
+2.  **Labs:**
+    *   Order the following blood work: Lipid panel, Urinalysis (UA), Comprehensive Metabolic Panel (CMP), Complete Blood Count (CBC), Vitamin D, and TSH.
+    *   **Instructions:** Patient instructed to perform fasting blood draws as soon as possible. The physician noted that the patient has a class and work immediately following the visit; the physician will provide a note to facilitate scheduling or permission to leave if necessary. The patient should ensure he has not eaten prior to the draws.
+3.  **Follow-up:**
+    *   Patient to return in one week for review of lab results.
+    *   If results are normal, a telephone follow-up may be arranged; otherwise, an in-person visit is required.
+4.  **Lifestyle/Counseling:**
+    *   **Smoking:** Discussion regarding the household smoker (patient's brother). The physician intends to have a conversation with the brother regarding smoking cessation to reduce secondhand smoke exposure.
+    *   **Diet:** Caution advised regarding salt intake, particularly given the patient's upcoming job at a restaurant, to manage the risk of kidney disease and infections.
+5.  **Cost:**
+    *   The cost of the tests is covered (noted as "free ninety-nine" in the context of the patient's mother paying for them).
+6.  **Immunizations:**
+    *   No shots required today.

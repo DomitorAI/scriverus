@@ -1,0 +1,45 @@
+**CC:** Shortness of breath, orthopnea, and back pain.
+
+**HPI:**
+*   46-year-old female with PMH of DM2, CHF, COPD, and chronic back pain.
+*   Presents with 2-week history of orthopnea; feels "choking" and unable to catch breath shortly after lying down.
+*   No dyspnea with exertion (sedentary lifestyle).
+*   Reports 10 lb weight gain over recent weeks; notes swelling in ankles.
+*   Medication non-adherence: admits to missing Lasix doses; poor dietary compliance (high salt intake).
+*   No chest pain, fevers, or hemoptysis. Occasional morning cough with sputum.
+*   Back pain is worse with sitting; no leg weakness or numbness.
+*   DM2: Last HbA1c 7.5%. Patient rarely checks finger-stick glucose (last check ~2 weeks ago, ~230 mg/dL).
+
+**EXAM:**
+*   **CV:** JVD present. 2/6 systolic ejection murmur (known). RRR.
+*   **Resp:** Bilateral basilar crackles, rales, and intermittent wheezing.
+*   **Abd:** Mildly distended, non-tender, no guarding.
+*   **Ext:** 1.5+ pitting edema in bilateral ankles. Negative Homan’s sign.
+*   **MSK:** Tenderness in lower paraspinal areas. No midline tenderness. Normal reflexes.
+*   **Neuro:** Normal.
+
+**RESULTS:**
+*   **Vitals:** SpO2 92% on room air.
+*   **Labs:** Ordered HbA1c and fasting blood sugar (patient ate cake prior to visit; FBG may be elevated).
+
+**ASSESSMENT:**
+1.  **CHF Exacerbation:** Likely due to medication non-adherence and dietary indiscretion.
+2.  **Type 2 Diabetes Mellitus:** Poorly controlled; needs reassessment of glycemic control.
+3.  **Chronic Low Back Pain:** Muscular etiology.
+
+**PLAN:**
+*   **CHF:**
+    *   Increase Furosemide (Lasix) from 20 mg to 60 mg daily x 4 days.
+    *   Continue Albuterol and Ipratropium (Atrovent) inhalers as needed for shortness of breath.
+    *   Strict low-salt diet.
+    *   Daily weight monitoring.
+    *   Follow up in 2-3 days to assess response; if no improvement, consider hospital admission or dose adjustment.
+*   **Diabetes:**
+    *   Monitor HbA1c and fasting glucose results.
+    *   Reassess Metformin dose or add new agent at follow-up based on lab results.
+    *   Reinforce diet control.
+*   **Back Pain:**
+    *   Naproxen PRN.
+    *   Flexeril (muscle relaxer) PRN.
+    *   Provide home exercises to encourage mobility.
+    *   If pain persists, refer for Physical Therapy.

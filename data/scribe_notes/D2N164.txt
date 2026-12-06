@@ -1,0 +1,60 @@
+**CHIEF COMPLAINT**
+"Every time I start walking, I'm just having this kind of pressure and chest pain."
+
+**HISTORY OF PRESENT ILLNESS**
+Elizabeth is a 53-year-old female who presents to the office complaining of chest pain. She reports that the symptom has been present for approximately three months. The pain is described as a dull, pressure-like sensation located in the chest. It is precipitated by walking and is relieved by stopping activity. The patient denies any current chest pain, shortness of breath, diaphoresis, or clamminess. She notes that she has been unable to maintain her usual walking routine due to this pain.
+
+**REVIEW OF SYSTEMS**
+Cardiovascular: No current chest pain, shortness of breath, or diaphoresis.
+Gastrointestinal: No nausea, vomiting, or diarrhea.
+Constitutional: No additional symptoms reported.
+
+**PAST MEDICAL HISTORY**
+Diabetes mellitus.
+Hypertension (suspected; documented by other clinicians, not previously diagnosed in this system).
+Family history of heart disease.
+
+**MEDICATIONS**
+Metformin 500 mg twice daily.
+
+**ALLERGIES**
+No known drug allergies reported.
+
+**PHYSICAL EXAM**
+General: Alert and oriented.
+Neck: No jugular venous distension (JVD), no swelling, no carotid bruits.
+Lungs: Clear to auscultation bilaterally; no crackles or rhonchi.
+Cardiovascular: Regular rate and rhythm. 2/6 systolic ejection murmur noted.
+Abdomen: Soft, non-tender, no guarding, no masses.
+Extremities: 1+ non-pitting edema in the ankles/lower legs. No calf tenderness.
+
+**RESULTS**
+ECG: Reviewed in office today; no signs of acute myocardial infarction or ischemia.
+Hemoglobin A1c (previous): 7%.
+
+**ASSESSMENT AND PLAN**
+
+**1. Chest Pain (Suspected Unstable Angina)**
+Assessment: Patient presents with exertional chest pressure consistent with unstable angina, given her history of diabetes, suspected hypertension, and family history of heart disease. ECG is currently normal, but concern remains for underlying blockage.
+Plan:
+*   Refer to Cardiology for evaluation and stress test, aiming to see within the next week.
+*   Start Aspirin 81 mg daily.
+*   Prescribe sublingual nitroglycerin. Instruct patient to take one tablet under the tongue if chest pain occurs and does not resolve with rest. If pain persists after 5 minutes, may repeat up to three doses total (one every 5 minutes). If pain does not resolve after three doses, call 911 and go to the hospital.
+
+**2. Diabetes Mellitus**
+Assessment: Patient reports blood sugars have been slightly higher recently due to decreased activity levels. Previous HbA1c was 7%. Patient is making efforts to improve diet but struggles with soda intake.
+Plan:
+*   Continue Metformin 500 mg twice daily.
+*   Order new Hemoglobin A1c today.
+*   Continue ophthalmology appointment scheduled in two weeks for diabetic retinopathy screening.
+*   Reinforce dietary modifications (reduce soda/sweets) and encourage resumption of exercise once cardiac status is clarified.
+*   Follow up in two weeks to review HbA1c and make adjustments if necessary.
+
+**3. Hypertension**
+Assessment: Chart review reveals a trend of elevated blood pressure readings documented by other clinicians. Patient was previously unaware of this diagnosis.
+Plan:
+*   Diagnose Hypertension.
+*   Start Hydrochlorothiazide (low dose) to assist with blood pressure control and lower extremity edema.
+*   Discuss side effects: increased urination, potential cross-reaction with sulfa drugs. Provide patient education handout.
+*   Instruct patient to use home blood pressure cuff and log readings in Epic MyChart daily in the morning.
+*   Re-evaluate in two weeks based on home log and clinical status.

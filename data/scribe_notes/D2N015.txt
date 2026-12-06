@@ -1,0 +1,48 @@
+**CHIEF COMPLAINT**
+Shortness of breath.
+
+**HISTORY OF PRESENT ILLNESS**
+Rachel is a 48-year-old female presenting with shortness of breath. She reports that during very mild exercise or even just walking up her driveway, she experiences significant palpitations and mild shortness of breath. She notes that this symptom frequency has increased recently. She wonders if her chronic back pain is triggered simultaneously. When asked about recent lifestyle changes, she mentions increasing her exercise regimen to lose weight gained during the pandemic. Regarding her smoking history, she previously smoked two packs per day but has reduced her consumption to approximately one cigarette per day.
+
+**REVIEW OF SYSTEMS**
+The nurse performed a review of systems prior to the encounter. The patient reports no other current issues or concerns.
+
+**PAST MEDICAL HISTORY**
+*   Depression
+*   Chronic back pain
+*   Smoking history
+
+**MEDICATIONS**
+*   Effexor (for depression)
+*   Neurontin (Gabapentin) (for chronic back pain)
+
+**ALLERGIES**
+None reported.
+
+**PHYSICAL EXAM**
+*   **General:** Normal.
+*   **Lungs:** Mild wheezes heard in all lung fields.
+
+**RESULTS**
+*   **Pulmonary Function Tests:** Suggestive of mild asthma or COPD.
+*   **Chest X-ray:** Diaphragm appears slightly flattened, a finding consistent with COPD, particularly in smokers.
+
+**ASSESSMENT AND PLAN**
+**Assessment:**
+1.  **Chronic Obstructive Pulmonary Disease (COPD):** Diagnosis made based on pulmonary function tests, chest X-ray findings (flattened diaphragm), and physical exam findings (wheezing).
+2.  **Depression:** Stable.
+3.  **Chronic Back Pain:** Stable.
+
+**Plan:**
+1.  **COPD Management:**
+    *   Started **Combivent**: 2 puffs twice daily to help open the lungs.
+    *   Prescribed **Albuterol**: 2 puffs as needed for rescue shortness of breath.
+    *   Prescribed **Prednisone**: Taper pack to assist with inflammation.
+2.  **Depression:**
+    *   Continue current regimen of **Effexor**.
+    *   Recommended yoga to help manage symptoms.
+3.  **Chronic Back Pain:**
+    *   Continue **Neurontin** (Gabapentin) as it is helping control pain.
+    *   Recommended yoga and rest during flare-ups.
+4.  **Lifestyle:**
+    *   Encouraged continued reduction in smoking.

@@ -1,0 +1,25 @@
+**CC**
+Right-sided abdominal pain, dysuria.
+
+**HPI**
+Patient presents with sharp right-sided abdominal pain below ribs for several days. Pain radiates to lower abdomen and groin. Intermittent in nature, severe when present; patient unable to find comfortable position. Associated with burning dysuria. Urine appears dark, no frank hematuria. Nausea present, no vomiting. No fever or chills. History of prior kidney stones (passed previously). Family history positive for kidney stones (father). Primary care physician ordered CT scan, diagnosed kidney stone, referred to urology.
+
+**EXAM**
+*   Abdomen: Soft, non-tender to palpation. No rebound, guarding, or peritoneal signs.
+*   Flank: Positive CVA tenderness on the right.
+
+**RESULTS**
+*   CT Abdomen (from PCP): 0.5 cm stone in proximal right ureter.
+*   No hydronephrosis noted.
+
+**ASSESSMENT**
+Acute nephrolithiasis (right proximal ureteral stone, 0.5 cm).
+
+**PLAN**
+1.  **Hydration:** Increase fluid intake to facilitate stone passage.
+2.  **Medications:** Oxycodone 5 mg PO q6-8h PRN for pain. Continue alternating with Tylenol.
+3.  **Monitoring:** Provide urine strainer to capture stone for analysis if passed.
+4.  **Labs:** Order Basic Metabolic Panel (BMP), Urinalysis (UA), and Urine Culture.
+5.  **Follow-up:** Return in 1–2 weeks.
+6.  **Contingency:** If symptoms persist, discuss further intervention including lithotripsy or ureteroscopy.
+7.  **Return Precautions:** Contact office immediately if symptoms worsen.

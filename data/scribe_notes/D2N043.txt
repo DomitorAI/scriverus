@@ -1,0 +1,65 @@
+**CHIEF COMPLAINT**
+The patient is a 44-year-old male presenting for a smoking cessation consultation.
+
+**HISTORY OF PRESENT ILLNESS**
+The patient is a 44-year-old male who reports a desire to quit smoking. He states that he started smoking in high school, initially experimenting with friends and at parties, which progressed to daily use. He currently smokes a pack and a half per day. He does not use any other tobacco products. He reports smoking his first cigarette within one hour of waking up. The patient is highly motivated to quit due to the impending birth of his daughter, as he wishes to be present for her growth. He reports a previous attempt to quit by going "cold turkey," during which he successfully abstained for almost one year. However, he relapsed due to significant work-related stress resulting from layoffs and increased responsibilities. Since that time, he has been attempting to manage stress through meditation and recently resumed working out at the gym. He has considered using a nicotine patch for this attempt, as suggested by friends who had success with it. He has selected next Monday, which is also his birthday, as his quit date.
+
+**REVIEW OF SYSTEMS**
+Not explicitly detailed in the encounter beyond the chief complaint and past medical history.
+
+**PAST MEDICAL HISTORY**
+Type 2 diabetes
+Gout
+History of a 2/6 systolic murmur
+
+**MEDICATIONS**
+Allopurinol (for gout)
+
+**ALLERGIES**
+None reported in this encounter.
+
+**PHYSICAL EXAM**
+Vitals:
+Blood Pressure: 128/88 mmHg
+Heart Rate: 68 bpm
+Respiratory Rate: 16 breaths/min
+Pulse Oximetry: 98% on room air
+
+General:
+Patient appears well.
+
+Cardiovascular:
+Regular rate and rhythm. A 2/6 systolic murmur is appreciated.
+
+Respiratory:
+Lungs are clear to auscultation bilaterally. No expiratory wheezes, rales, or rhonchi are appreciated.
+
+Neck:
+No lymphadenopathy. No carotid bruits appreciated.
+
+**RESULTS**
+None reviewed in this encounter.
+
+**ASSESSMENT AND PLAN**
+
+1.  **Nicotine Dependence**
+    *   The patient is motivated to quit smoking, citing the upcoming birth of his child as a primary driver.
+    *   **Plan:**
+        *   Quit date is set for next Monday.
+        *   Start 21 mg nicotine patch on the quit date.
+        *   Taper the dosage over time as tolerated; no hard stop dates are set for the taper.
+        *   Instruct patient to rotate patch application sites daily to prevent skin irritation.
+        *   Review smoking trigger handouts provided today.
+        *   Encourage continued stress management strategies, including meditation, yoga, and exercise, particularly regarding work stress and the stress associated with the birth of his child.
+        *   Follow-up in two weeks to reevaluate progress and adjust nicotine patch dosage.
+
+2.  **Type 2 Diabetes**
+    *   **Plan:**
+        *   Continue management with diet and exercise.
+        *   Order Hemoglobin A1c for the next blood draw.
+        *   Discuss results at the two-week follow-up appointment.
+
+3.  **Gout**
+    *   **Plan:**
+        *   Continue current Allopurinol regimen.
+        *   Advise patient to continue monitoring diet to avoid foods that exacerbate uric acid levels.

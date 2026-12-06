@@ -1,0 +1,54 @@
+**CC**
+Left ankle pain after slipping on ice/snow.
+
+**HPI**
+*   36 y/o female with hx of DM2 and HTN.
+*   Inj 2 days ago: slipped on ice/snow, fell, left ankle rolled.
+*   Pain localized to lateral ankle; no pain in calf, lower leg, or knee.
+*   Swelling and pain present; able to ambulate initially but currently difficult due to pain.
+*   No bleeding.
+*   Home care: Ibuprofen, ice, elevation (minimal relief).
+*   PMH: DM2 (stable, on Metformin, HbA1c 6.8% last check), HTN (on Norvasc).
+*   DM management: Diet and exercise; regular glucose monitoring.
+*   DM follow-up: Ophthalmology appointment scheduled in next 2 weeks.
+*   HTN management: BP 120/70 today; requires Norvasc refill.
+
+**EXAM**
+*   **General/HEENT/Neck:** Neck exam normal, no bruits.
+*   **CV:** Regular rate and rhythm; 2/6 systolic ejection murmur (unchanged from prior).
+*   **Lungs:** Clear to auscultation.
+*   **Abd:** Benign.
+*   **Left Ankle:**
+    *   Swelling and erythema present.
+    *   Tenderness over lateral malleolus.
+    *   Tenderness over 5th metatarsal.
+    *   Pain with valgus stress.
+    *   Normal sensation and pulses.
+
+**RESULTS**
+*   BP: 120/70 mmHg.
+*   HbA1c (previous): 6.8%.
+*   X-ray Left Ankle: Ordered.
+
+**ASSESSMENT**
+1.  Left ankle sprain, rule out 5th metatarsal fracture.
+2.  Type 2 Diabetes Mellitus, well-controlled.
+3.  Hypertension, well-controlled.
+
+**PLAN**
+*   **Ankle:**
+    *   X-ray Left Ankle.
+    *   Air splint in place.
+    *   Crutches provided.
+    *   Non-weight bearing until X-ray results reviewed.
+    *   Naprosyn 500 mg PO BID for pain.
+    *   Ice and elevation.
+    *   If X-ray negative: Discontinue air splint, initiate partial weight bearing.
+    *   If X-ray positive for fracture: Call patient back and refer to Orthopedics.
+*   **Diabetes:**
+    *   Continue Metformin.
+    *   Order HbA1c and baseline labs.
+    *   Keep upcoming ophthalmology appointment.
+*   **Hypertension:**
+    *   Refill Norvasc.
+    *   Continue current management.

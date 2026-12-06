@@ -1,0 +1,52 @@
+**CC**
+*   Annual follow-up for asthma, allergic rhinitis, and food allergy.
+*   Pre-employment health clearance for military enlistment.
+
+**HPI**
+*   20-year-old female with history of asthma, allergic rhinitis, and peanut allergy.
+*   **Asthma Control:**
+    *   Previously on Symbicort; switched to Wixela 250/50 due to insurance changes.
+    *   Currently using Wixela 1 puff BID, but reducing frequency (3-4 days/week BID, other days once daily) to demonstrate control without inhalers for military fitness testing.
+    *   Uses Albuterol MDI rarely, primarily as pre-exertion prophylaxis before running or strenuous activity.
+    *   No recent ED, urgent care visits, or systemic steroid courses for respiratory issues.
+    *   Patient reports new habit of vaping and occasional smoking; currently trying to quit.
+*   **Allergies:**
+    *   **Rhinitis:** Uses OTC Cetirizine (Zyrtec) 10 mg PRN, primarily in spring and fall. Works well.
+    *   **Food:** Known peanut allergy. Tolerates almonds and cashews but chooses to avoid all tree nuts for safety.
+    *   **Exposure History:** Prior reaction (hives) from touching peanuts in a rental car. Now wears long sleeves and changes gloves frequently. No recent reactions.
+    *   Carries Epipen.
+
+**EXAM**
+*   **Ears:** Bilateral cerumen impaction.
+*   **Oropharynx:** Unremarkable.
+*   **Nose:** Unremarkable.
+*   **Lungs:** Clear to auscultation bilaterally.
+*   **Cardiovascular:** Regular rate and rhythm, no murmurs.
+
+**RESULTS**
+*   **Spirometry:** Results comparable to prior testing; slightly improved compared to 2019 baseline (which was affected by wildfire smoke).
+*   **ACT Score:** 21.
+
+**ASSESSMENT**
+*   Well-controlled asthma, likely step-down candidate.
+*   Allergic rhinitis, well-controlled with PRN antihistamines.
+*   Peanut allergy, stable.
+*   Tobacco/vape use, in process of quitting.
+
+**PLAN**
+*   **Medications:**
+    *   **Inhaler:** Discontinue Wixela (do not discard, keep as backup). Start Alvesco 80 mcg, 2 puffs BID.
+    *   **Rescue:** Continue Albuterol MDI PRN.
+    *   **Antihistamine:** Continue OTC Cetirizine 10 mg PRN for seasonal allergies.
+    *   **Anaphylaxis:** Refill Epipen.
+*   **Lifestyle/Precautions:**
+    *   Continue to avoid peanuts and tree nuts.
+    *   Continue strict avoidance measures (gloves, long sleeves) regarding peanut exposure.
+    *   Encourage cessation of vaping/smoking.
+*   **Follow-up:**
+    *   Return in 4 months for asthma re-check and repeat spirometry.
+    *   Sooner if symptoms worsen.
+    *   Documentation of spirometry results to be provided for military enlistment requirements.
+*   **Admin:**
+    *   Pharmacy updated to Kaiser Permanente Broadway.
+    *   Written consent obtained for use of DAX for documentation.

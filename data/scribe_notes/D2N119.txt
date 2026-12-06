@@ -1,0 +1,43 @@
+**CC**
+*   Chronic cough, wheezing, and frustration with persistent asthma symptoms.
+
+**HPI**
+*   Patient reports daily coughing and wheezing.
+*   Triggers: URI/colds (primary), exposure to cats (aunt’s house).
+*   Frequency: Symptoms occur monthly or bi-monthly for the past 6 months.
+*   Healthcare utilization: Frequent urgent care visits; one ER visit in the past year.
+*   Previous treatments: Antibiotics, prednisone (5-day high dose or 9-10 day taper).
+*   Current inhaler use:
+    *   Albuterol (Ventolin): Used almost daily; 2 puffs for relief.
+    *   Nocturnal symptoms: Wakes up 2-3 times/week needing inhaler.
+    *   Second inhaler (presumed ICS): Patient reports it is ineffective and does not use it.
+*   Past exacerbation history: One hospitalization at age 8.
+*   Last exacerbation: ~1 month ago.
+*   Allergies: No seasonal allergies.
+*   Social history: Non-smoker, no vaping, no marijuana use. Occasional secondhand smoke exposure at bars (irritating).
+*   Activities: Enjoys walking/hiking; currently limited by symptoms.
+
+**EXAM**
+*   **Vitals:** BP 128/82, RR 16, SpO2 99% on RA.
+*   **CV:** Regular rate and rhythm; no ectopy, rubs, murmurs, or gallops.
+*   **Lungs:** Diminished lung sounds bilaterally; occasional slight expiratory wheezes.
+*   **Neck:** Supple; trachea midline; no lymphadenopathy; no carotid bruits.
+*   **Extremities:** Strong bilateral pulses; no clubbing; brisk capillary refill.
+
+**RESULTS**
+*   Pulmonary Function Test (PFT): Consistent with asthma diagnosis.
+
+**ASSESSMENT**
+*   Moderate intermittent asthma.
+*   Poor control due to non-adherence/ineffectiveness of current maintenance inhaler regimen.
+
+**PLAN**
+*   **Medications:**
+    *   Start Flovent 100 mcg, 1 puff BID.
+        *   Counseling provided on importance of consistent ICS use to reduce daily symptoms and rescue inhaler reliance.
+    *   Continue Ventolin (Albuterol) 2 puffs q4-6h PRN.
+        *   Counseling: Use 1-2 puffs, wait, then reassess before additional doses.
+*   **Management:**
+    *   Provide Asthma Action Plan to address triggers (cats, dust) and symptom monitoring.
+*   **Follow-up:**
+    *   Return in 30 days or sooner if symptoms worsen.

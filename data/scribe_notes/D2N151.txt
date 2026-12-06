@@ -1,0 +1,57 @@
+**CC**
+Right medial elbow pain; diabetes management; hypertension management.
+
+**HPI**
+*   Patient presents with 4-day history of right medial elbow pain, rated 7/10.
+*   Pain is localized to the medial aspect of the elbow and radiates down the medial forearm.
+*   Onset associated with increased activity (pottery work for son’s birthday).
+*   Pain is worse at night, disrupting sleep.
+*   No history of trauma or previous elbow injury.
+*   Home ibuprofen and ice provided minimal relief.
+*   Pain is not improving.
+
+**EXAM**
+*   **Vitals:**
+    *   BP: 120/70 mmHg
+    *   HR: Normal
+    *   RR: 18/min
+    *   Temp: 97.9°F
+    *   SpO2: 100%
+    *   Pain: 7/10
+*   **General:**
+    *   Weight: ~5 lb increase from last visit (attributed to potential muscle gain given activity level).
+*   **Musculoskeletal (Right Elbow):**
+    *   Moderate tenderness at the medial epicondyle.
+    *   Pain with resisted pronation of the right forearm.
+    *   Pain with resisted wrist flexion.
+    *   No pain with resisted wrist extension (supination).
+    *   No swelling, bruising, discoloration, or lesions.
+    *   Pulses equal bilaterally.
+*   **Cardiopulmonary:**
+    *   Heart: Regular rate and rhythm; no murmur, rub, or gallop.
+    *   Lungs: Clear to auscultation bilaterally.
+
+**RESULTS**
+*   **X-ray Right Elbow:** No fracture or bony abnormalities noted.
+
+**ASSESSMENT**
+1.  **Right Medial Epicondylitis:** Consistent with overuse injury to tendons. X-ray negative for bony pathology.
+2.  **Type 2 Diabetes Mellitus:** Suboptimal control (home glucose 150–170 mg/dL). Patient reports difficulty with adherence to BID medication and dietary management (high sugar intake from baking).
+3.  **Hypertension:** Well-controlled on current regimen (BP 120/70 mmHg).
+
+**PLAN**
+1.  **Right Elbow (Medial Epicondylitis):**
+    *   Rest: Avoid pottery and repetitive wrist motions for the next 2 weeks.
+    *   Immobilization: Right arm sling to be worn while awake.
+    *   Cryotherapy: Ice to the elbow for 20 minutes, 3 times daily.
+    *   Medication: Ibuprofen 600 mg (3 pills) PO every 6 hours with food for 1 week.
+    *   Follow-up: Return in 2 weeks. If symptoms persist, consider physical therapy/rehab.
+2.  **Diabetes:**
+    *   Medication Adjustment: Increase Metformin to 1000 mg PO twice daily.
+    *   Monitoring: Patient to check and record daily blood glucose levels.
+    *   Labs: Order HbA1c to assess long-term control.
+    *   Referral: Refer to diabetes education/dietitian for counseling on diet and medication adherence.
+    *   Follow-up: Return in 2 weeks to review A1C and glucose logs.
+3.  **Hypertension:**
+    *   Continue Lisinopril 10 mg PO daily.
+    *   Continue current exercise regimen (daily walking, 1–2 miles).

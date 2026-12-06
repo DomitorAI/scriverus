@@ -1,0 +1,42 @@
+**CC**
+Shortness of breath, dry cough, and painful swallowing.
+
+**HPI**
+Patient is a female with recent diagnosis of Stage III non-small cell lung cancer (4.4 cm left upper lobe nodule) currently undergoing neoadjuvant chemotherapy (cisplatin and pemetrexed) and radiation.
+*   Reports new-onset shortness of breath over the weekend; functional capacity decreased from 1-mile walks to only walking down the street.
+*   Reports dry cough, no phlegm, no fever.
+*   Reports significant pain with swallowing (odynophagia), particularly with solids, but able to tolerate liquids (Ensure, milkshakes). No dysphagia or food sticking.
+*   Chemo side effects: Mild nausea and fatigue post-last dose; managed with prescribed ondansetron (Zofran).
+*   Emotional status: Devastated by diagnosis but reports good support from husband and daughter.
+
+**EXAM**
+*   **Vitals:** Normal. Pulse oximetry within normal limits.
+*   **Neck:** No cervical or subclavicular lymphadenopathy.
+*   **CV:** Regular rate and rhythm, no murmurs.
+*   **Lungs:** Bilateral faint crackles.
+*   **Skin:** Erythema on anterior left chest, consistent with radiation dermatitis.
+*   **Extremities:** No lower extremity edema.
+
+**RESULTS**
+*   **Chest X-ray:** Mild radiation pneumonitis.
+
+**ASSESSMENT**
+1.  Stage III non-small cell lung cancer (left upper lobe).
+2.  Radiation pneumonitis.
+3.  Odynophagia secondary to radiation-induced inflammation.
+4.  Radiation dermatitis (left chest).
+
+**PLAN**
+1.  **Lung Cancer:**
+    *   Continue current chemotherapy regimen (cisplatin/pemetrexed).
+    *   Continue radiation therapy (currently at 45 Gy).
+    *   Re-evaluate for potential resection after completion of neoadjuvant therapy.
+2.  **Radiation Pneumonitis:**
+    *   Start Prednisone 40 mg PO daily x 5 days.
+    *   Discussed side effects (jitteriness, weight gain); patient understands short course minimizes risk.
+3.  **Odynophagia:**
+    *   Start Lidocaine viscous "swish and swallow" QID.
+    *   Patient to eat/drink immediately after administration.
+    *   Encourage high fluid intake to prevent dehydration.
+4.  **Follow-up:**
+    *   Return to clinic in 2 weeks.

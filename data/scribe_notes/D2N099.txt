@@ -1,0 +1,50 @@
+**CC**
+*   URI symptoms: runny nose, congestion, cough, low-grade fever.
+*   Worsening cradle cap.
+
+**HPI**
+*   Patient is an infant male with onset of symptoms starting last evening.
+*   Symptoms include rhinorrhea (clear), nasal congestion, non-barky cough, and low-grade fever (rectal temp 100.3°F).
+*   Patient has been pulling at ears and rubbing nose.
+*   Appetite is variable; ate ~7 oz from bottle this morning, poor intake thereafter.
+*   Energy level is high but patient is irritable and having difficulty sleeping.
+*   Exposure history: Older sister currently sick; recent playdate with nephew who had a sinus infection.
+*   Home treatments: Saline mist, Tylenol (given early this morning for warmth/sweating), Baby Vicks on feet, humidifier.
+*   Cradle cap: Parent using cradle cap brush and Aveno shampoo (not dandruff shampoo); condition has worsened.
+
+**EXAM**
+*   General: Alert, irritable.
+*   HEENT: Ears appear normal.
+*   Lungs: Clear to auscultation (front and back).
+*   Skin: Cradle cap noted.
+*   *Note: Full physical exam details not explicitly dictated beyond ear and lung check.*
+
+**RESULTS**
+*   None.
+
+**ASSESSMENT**
+*   Acute viral upper respiratory infection.
+*   Cradle cap (seborrheic dermatitis).
+
+**PLAN**
+*   **URI Management:**
+    *   Supportive care: Fluids, rest.
+    *   No antibiotics at this time.
+    *   Monitor for barking cough (sign of croup).
+    *   **Antibiotic (Prophylactic/Reserve):** Prescribed same medication as patient's sister (likely for potential bacterial superinfection given weekend timing).
+        *   Dose: 1/2 teaspoon (half of sister's dose) for 5 days *if* barking cough develops.
+        *   Instruction: Do not use for regular cough.
+    *   **Cough/Congestion:**
+        *   Zarbee's: Use dose for infants under 1 year.
+        *   Avoid honey (risk of botulism in infants <1 year); agave is an acceptable alternative.
+    *   Return precautions: Return if symptoms worsen or barking cough develops.
+*   **Cradle Cap Management:**
+    *   Discontinue current shampoo.
+    *   Switch to regular strength anti-dandruff shampoo (Head & Shoulders, Selsun Blue, or Nizoral AD).
+    *   Frequency: Use 2x per week.
+    *   Continue using soft brush and baby oil to remove scales.
+    *   Caution: Avoid contact with eyes during rinsing.
+    *   Expect improvement within 6 weeks.
+*   **Follow-up:**
+    *   Return to office in 1 week.
+    *   Two appointments scheduled for the week.

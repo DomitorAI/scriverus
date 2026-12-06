@@ -1,0 +1,63 @@
+**CHIEF COMPLAINT**
+"Upper respiratory infection"
+
+**HISTORY OF PRESENT ILLNESS**
+Andrew is a 59-year-old male with a past medical history significant for depression, type 2 diabetes, and hypertension who presents today with an upper respiratory infection. The patient reports that over the last week or so, he has been doing yard work and started to feel really tired and short of breath. He notes that he and his family are not wearing masks as much at the end of the summer and believes he caught his first cold, which has since worsened. He confirms he has received both of his COVID vaccines. He denies any history of seasonal allergies. Regarding his shortness of breath, he states it occurs when lifting or carrying heavy objects, such as bags of soil during landscaping, noting that he gets really winded, which surprised him. He is not currently coughing up anything but feels like that is next. He reported feeling a little warm but attributed it to exertion. He endorses muscle aches and joint pain, specifically noting that his elbows hurt quite a bit and his knees feel tired and tense, though he attributes this to the physical labor of lifting bags.
+
+**REVIEW OF SYSTEMS**
+The patient denies nausea, vomiting, or diarrhea. He denies other significant symptoms.
+
+**PAST MEDICAL HISTORY**
+*   Depression
+*   Type 2 Diabetes
+*   Hypertension
+
+**MEDICATIONS**
+*   Metformin
+*   Lisinopril 20 mg daily
+
+**ALLERGIES**
+*   None known (Patient denies seasonal allergies)
+
+**PHYSICAL EXAM**
+*   **Vital Signs:** Normal; no fever.
+*   **Cardiovascular:** Heart sounds nice and strong.
+*   **Respiratory:** Scattered rhonchi bilaterally; clears with cough.
+*   **Extremities:** Mild edema of lower extremities; pain to palpation of elbows bilaterally.
+
+**RESULTS**
+*   **Chest X-ray:** No airspace disease; no pneumonia.
+*   **Diabetic Labs:** Hemoglobin A1c is elevated at 8%.
+
+**ASSESSMENT AND PLAN**
+
+1.  **Upper Respiratory Infection / Viral Syndrome**
+    *   Assessment: Viral syndrome. Low suspicion for COVID-19 given vaccination status and lack of specific exposures, but testing will be performed to rule it out.
+    *   Plan:
+        *   Send for COVID-19 test.
+        *   Symptomatic management with Robitussin for cough.
+        *   Encourage use of ibuprofen or Tylenol for any fever.
+        *   Expect resolution in a couple of days.
+        *   Return if symptoms worsen.
+
+2.  **Depression**
+    *   Assessment: Patient reports a "crazy year and a half" but states he has been doing well overall. He is managing via lifestyle changes (barre classes) and is not currently on medication for depression.
+    *   Plan:
+        *   Patient declined immediate medication or psychotherapy referral at this time.
+        *   Reassess in a few months.
+
+3.  **Type 2 Diabetes**
+    *   Assessment: Hemoglobin A1c is elevated at 8%. Patient monitors blood sugar during the work week but is inconsistent on weekends. Diet is generally good.
+    *   Plan:
+        *   Increase Metformin to 1000 mg twice daily.
+        *   Repeat Hemoglobin A1c in four months.
+
+4.  **Hypertension**
+    *   Assessment: Well-controlled. Patient monitors blood pressure during the work week but is inconsistent on weekends. Adherent to medication.
+    *   Plan:
+        *   Continue Lisinopril 20 mg daily.
+        *   Order lipid panel.
+        *   Refill Lisinopril.
+
+**FOLLOW-UP**
+*   Nurse to schedule follow-up appointment in approximately four months.

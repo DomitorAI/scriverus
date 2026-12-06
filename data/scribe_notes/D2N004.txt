@@ -1,0 +1,55 @@
+**CHIEF COMPLAINT**
+Back pain.
+
+**HISTORY OF PRESENT ILLNESS**
+James is a 57-year-old male with a past medical history significant for congestive heart failure and type 2 diabetes who presents today with back pain. The patient reports that he was golfing and injured his back during his backswing. He states that he felt a "pop" and immediately had to hit the ground, attempting to loosen up his back. This injury occurred on Saturday morning, approximately four days prior to this visit. The patient has taken Tylenol and ibuprofen for pain relief, and has tried both ice and heat, but reports that nothing has worked effectively. By Monday morning, the pain had loosened up slightly, but it remains quite sore. When asked about associated symptoms, the patient reports a struggle with his right foot, describing it as a "dropped foot," along with some struggling in the right leg. He notes that this sensation lasted for a while and has improved slightly this morning, but not significantly. He is able to walk around a little bit but is not moving fast or doing anything strenuous. He denies other symptoms such as leg weakness (beyond the described right leg issue), pain in one leg, or numbing or tingling. The patient reports a history of lower back surgery approximately 10 years ago.
+
+**REVIEW OF SYSTEMS**
+The nurse completed a review of symptoms sheet upon check-in. The patient endorsed back pain and weakness in the right leg. He denied all other positive symptoms.
+
+**PAST MEDICAL HISTORY**
+*   Congestive heart failure
+*   Type 2 diabetes
+*   History of lower back surgery (approximately 10 years ago)
+
+**MEDICATIONS**
+*   Metformin
+*   Lisinopril
+*   Lasix
+*   Tylenol (as needed)
+*   Ibuprofen (as needed)
+
+**ALLERGIES**
+No known drug allergies were mentioned in the encounter.
+
+**PHYSICAL EXAM**
+Vital signs are normal.
+Cardiovascular: 2/6 systolic ejection murmur noted, which is stable compared to prior exams.
+Musculoskeletal: Pain to palpation of the lumbar spine at the level of L5. Decreased range of motion with flexion and extension. Positive straight leg raise.
+Neurological: Strength is 4/5 in the right lower extremity and 5/5 in the left lower extremity.
+
+**RESULTS**
+*   **Lumbar Spine X-ray:** Normal. Good bony alignment. No abnormalities seen.
+*   **Hemoglobin A1c:** 8%.
+
+**ASSESSMENT AND PLAN**
+
+1.  **Acute Lumbar Strain**
+    *   Prescribed Meloxicam 15 mg once daily.
+    *   Referred to physical therapy to strengthen the area.
+    *   If symptoms persist, an MRI will be ordered to rule out disc herniation.
+
+2.  **Type 2 Diabetes**
+    *   Hemoglobin A1c is elevated at 8%; goal is to lower to around 7%.
+    *   Increased Metformin to 1,000 mg twice daily.
+    *   Ordered repeat Hemoglobin A1c in a couple of months.
+    *   Discussed diet, specifically regarding sweet foods (e.g., jelly beans), and the importance of regular home blood sugar monitoring.
+
+3.  **Congestive Heart Failure**
+    *   Patient is doing well with current management, including diet, medication adherence, and exercise.
+    *   No recent significant weight gain (>5 lbs) or orthopnea.
+    *   Continue current medications (Lisinopril and Lasix).
+    *   Refilled Lisinopril 20 mg once daily.
+
+**Follow-up:**
+Return to the office in a couple of weeks.

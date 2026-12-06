@@ -1,0 +1,42 @@
+**CC**
+Bilateral knee pain x 6 months.
+
+**HPI**
+Patient is a female runner presenting with bilateral knee pain for 6 months.
+*   **Onset:** Insidious; no specific inciting event or trauma identified.
+*   **Character:** Deep, achy pain located behind the kneecaps.
+*   **Aggravating factors:** Rising from a seated position, climbing stairs.
+*   **Relieving factors:** Rest; NSAIDs (ibuprofen, naproxen) and acetaminophen provide partial relief ("take the edge off") but do not achieve complete pain relief.
+*   **Functional impact:** Significant reduction in activity; runs 5–6 miles/day typically, currently limited to <0.5 miles.
+*   **Associated symptoms:** No redness, swelling, or warmth.
+*   **History:** No prior knee injuries or fractures. Works from home (desk downstairs).
+
+**EXAM**
+*   **Vitals:** BP 120/70, HR 60, RR 14.
+*   **Cardiovascular:** Regular rate and rhythm, no murmurs.
+*   **Musculoskeletal (Lower Extremities):**
+    *   **Gait:** Normal.
+    *   **Strength:** 5/5 in lower extremities, except for 3/5 abduction bilaterally.
+    *   **Knees:** No erythema, ecchymosis, warmth, or effusion.
+    *   **Tenderness:** Present on palpation.
+    *   **Special Tests:**
+        *   Positive: Patellar grind test (pain reproduced).
+        *   Negative: Lachman test, Anterior/Posterior drawer, McMurray test (bilateral).
+*   **Neurological:** Patellar and Achilles reflexes symmetrical.
+
+**RESULTS**
+*   **X-ray (Bilateral Knees):** No fractures or osteoarthritis.
+*   **MRI:** Previously performed (results reviewed); findings consistent with diagnosis.
+
+**ASSESSMENT**
+1.  Patellofemoral Pain Syndrome (bilateral).
+
+**PLAN**
+1.  **Medications:** Continue Ibuprofen or other NSAIDs (e.g., Aleve) as needed for pain management.
+2.  **Physical Therapy:**
+    *   Refer for lower extremity strengthening and mobility exercises.
+    *   Focus on correcting running mechanics.
+3.  **Activity Modification:**
+    *   Decrease running volume temporarily to allow healing.
+    *   Goal: Gradual return to full running activity.
+4.  **Follow-up:** As needed.

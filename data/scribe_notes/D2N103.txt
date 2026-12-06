@@ -1,0 +1,47 @@
+**CHIEF COMPLAINT**
+Status post mitral valve repair.
+
+**HISTORY OF PRESENT ILLNESS**
+Ms. Sanchez is a 58-year-old female presenting for a follow-up visit status post mitral valve repair, which was performed on 8/3/2020. At her previous follow-up on 9/17, she was noted to be doing well from a cardiac standpoint, and it was recommended that she continue her current medication regimen. The patient reports that she is feeling "pretty good" and has improved significantly compared to the period prior to her surgery. She denies any new symptoms but reports occasional episodes of chest pain and shallow breathing. She notes that these symptoms occur during exertion and resolve within a few minutes if she slows down her activity. She estimates these episodes occur a couple of times per month, with symptom-free intervals of a couple of weeks. She is currently managing her activity levels by pacing herself to avoid triggering these symptoms.
+
+**REVIEW OF SYSTEMS**
+Cardiovascular: Positive for occasional chest pain and shallow breathing with exertion. No palpitations, syncope, or orthopnea reported.
+Respiratory: Positive for shallow breathing with exertion. No cough or wheezing reported.
+Constitutional: No fevers, chills, or significant weight changes mentioned.
+Other systems: Review of systems is otherwise negative.
+
+**PAST MEDICAL HISTORY**
+Mitral regurgitation.
+Atrial fibrillation.
+Diabetes.
+Asthma.
+Recurrent chest discomfort with negative cardiac workup for coronary artery disease.
+Mitral valve repair (surgery date: 8/3/2020).
+
+**MEDICATIONS**
+Warfarin (Coumadin) 4 mg daily.
+Furosemide (Lasix) 4 mg daily.
+Atenolol 50 mg daily.
+
+**ALLERGIES**
+No known drug allergies documented in this encounter.
+
+**PHYSICAL EXAM**
+General: Patient appears well, in no acute distress.
+Head, Eyes, Ears, Nose, Throat: No jugular venous distension (JVD) detected.
+Lungs: Breath sounds are reduced, but auscultation and percussion are clear bilaterally.
+Cardiovascular: Rhythm is irregularly irregular. S1 is slightly accentuated. No S3 gallop. No murmurs, rubs, or clicks noted.
+Abdomen: Soft, non-tender to palpation.
+Extremities: Trace peripheral edema noted in the extremities.
+
+**RESULTS**
+ECG (dated 12/26/2020): Reveals atrial fibrillation with a controlled ventricular response. T-wave inversion noted anteriorly. Comparison to the previous study shows no significant changes.
+
+**ASSESSMENT AND PLAN**
+1. **Post-Mitral Valve Repair / Atrial Fibrillation**:
+The patient is recovering well from her mitral valve repair. The heart valves are functioning well. Current ECG findings of atrial fibrillation are consistent with her history and are being well-controlled with her current medication regimen.
+*   **Plan**: Continue current medications (Warfarin 4 mg daily, Furosemide 4 mg daily, Atenolol 50 mg daily). Encourage the patient to remain active within her limits, as she has demonstrated the ability to self-manage exertion-related symptoms by pacing her activity.
+
+2. **Follow-up**:
+Given the stable cardiac status, a close follow-up is not required.
+*   **Plan**: Return to the office in 6 to 9 months for routine follow-up.

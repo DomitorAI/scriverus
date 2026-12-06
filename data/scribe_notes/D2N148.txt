@@ -1,0 +1,39 @@
+**CHIEF COMPLAINT**
+The patient is a male who presents for evaluation of lower back pain that began approximately four months ago.
+
+**HISTORY OF PRESENT ILLNESS**
+The patient reports injuring his lower back approximately four months ago while moving boxes during his son's move out of a college dorm. He delayed seeking medical care due to appointment backlogs and attempted self-management through physical therapy at his gym, which did not provide relief. His primary symptoms include pain in the lower back, which is exacerbated by specific movements or rolling over in sleep, causing sharp pain that wakes him from sleep; however, the pain resolves with proper positioning. He initially experienced a sensation of instability, feeling as though he could not support his upper body weight, accompanied by transient tingling in the right toes. This paresthesia lasted approximately one hour and has not recurred. He reports mild weakness in his legs only when carrying heavy objects. He has tried Tylenol and ibuprofen for pain management, noting that ibuprofen provided slightly better but shorter-lived relief. He denies any gastrointestinal upset from ibuprofen. He previously visited an urgent care center where an MRI was recommended, but he deferred the imaging due to insurance concerns as his symptoms initially improved. He denies any bladder or bowel incontinence, retention, or other neurological deficits.
+
+**REVIEW OF SYSTEMS**
+Constitutional: Denies fever or chills.
+Musculoskeletal: Positive for lower back pain and limited range of motion.
+Neurologic: Denies current numbness or tingling in extremities.
+Gastrointestinal: Denies abdominal pain or changes in bowel habits.
+Genitourinary: Denies urinary incontinence or retention.
+
+**PAST MEDICAL HISTORY**
+The patient reports a history of a right total knee replacement performed in the spring of 2020. He states the surgery went well, he completed rehabilitation, and his knee function is currently approximately 95% of normal.
+
+**MEDICATIONS**
+The patient reports taking Tylenol and ibuprofen as needed for pain.
+
+**ALLERGIES**
+No known drug allergies were reported.
+
+**PHYSICAL EXAM**
+Vital signs: Afebrile, blood pressure 117/56 mmHg, heart rate 68 bpm, oxygen saturation 95% on room air.
+Neck: Bony protuberance noted at C5-C6; no pain to palpation.
+Lumbar Spine: No pain to palpation. Decreased flexion and extension. Positive straight leg raise test. Spasm of the paraspinal muscles of the lumbar spine.
+Musculoskeletal (Lower Extremities): Strength is equal bilaterally.
+
+**RESULTS**
+Lumbar spine X-ray: No acute bony abnormality; no fracture identified.
+
+**ASSESSMENT AND PLAN**
+1. **Acute Disk Herniation**: The patient presents with persistent lower back pain, positive straight leg raise, and paraspinal spasm consistent with a disk herniation that occurred four months ago.
+    *   **Imaging**: Lumbar spine MRI ordered to evaluate soft tissue structures, as X-rays do not visualize soft tissue.
+    *   **Physical Therapy**: Referral to a physical therapist within the health system to continue rehabilitation.
+    *   **Medication**: Meloxicam 15 mg prescribed once daily for pain and inflammation.
+    *   **Follow-up**: If the MRI confirms a herniated disk, further treatment options such as an epidural steroid injection may be discussed to reduce inflammation.
+
+The patient has no further questions at this time.

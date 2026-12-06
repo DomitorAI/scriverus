@@ -1,0 +1,29 @@
+**CC**
+*   Right hand numbness, tingling, and pain.
+
+**HPI**
+*   Patient is a data entry worker with repetitive keyboard and mouse use.
+*   Symptoms present on and off for 6 months; more persistent over the last month.
+*   Numbness/tingling is constant; pain occurs primarily during typing and mouse use.
+*   Pain is not nocturnal and does not affect sleep.
+*   Current management: Ibuprofen and rest (stopping typing) provide relief.
+*   Symptoms localized to the right hand.
+
+**EXAM**
+*   Pain elicited on wrist flexion and extension.
+*   Sensory changes (numbness) noted in the thumb, index, and middle fingers; other fingers unaffected.
+*   Grip strength decreased in the right hand compared to the left.
+*   Positive Tinel’s sign (shooting pain/grimacing upon tapping the inside of the wrist/forearm).
+
+**RESULTS**
+*   None reported in encounter.
+
+**ASSESSMENT**
+*   Carpal Tunnel Syndrome (right hand), likely secondary to repetitive strain/compression of nerves in the wrist.
+
+**PLAN**
+*   **Splinting:** Wear a wrist splint at night.
+*   **Medications:** Increase Ibuprofen to 600 mg four times daily.
+*   **Diagnostics:** Order outpatient EMG/nerve conduction study.
+*   **Follow-up:** Return to discuss EMG results.
+    *   If positive: Consider physical therapy or surgical release (outpatient procedure) if conservative management fails.

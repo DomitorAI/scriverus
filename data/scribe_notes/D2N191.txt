@@ -1,0 +1,42 @@
+**CC**
+*   Left arm pain and chest pain.
+*   Follow-up for hypertension and diabetes.
+
+**HPI**
+*   Patient is a right-handed male presenting with left arm pain starting yesterday morning.
+*   Pain described as achiness and heaviness, radiating from the left elbow up to the neck.
+*   No specific inciting event (e.g., sleeping on arm); routine activities only (mowing grass).
+*   Ibuprofen (Motrin) taken with minimal relief; pain comes and goes.
+*   Patient reports associated intermittent chest pain, also starting yesterday.
+*   Chest pain is not constant, occurs a few times per day, and is associated with the arm/neck pain.
+*   Denies shortness of breath.
+*   Patient mentions brother (cardiologist) suggested non-cardiac etiology, but physician remains concerned for cardiac origin given radiation pattern and history.
+
+**EXAM**
+*   **Cardiovascular:** Slight heart murmur noted on auscultation.
+*   **Vascular:** BP 150/90 mmHg.
+*   **Musculoskeletal:** Pain in left arm from elbow to neck (specific ROM/strength not documented).
+
+**RESULTS**
+*   **Current BP:** 150/90 mmHg.
+*   **Home BP:** Patient reports average 125/72 mmHg.
+*   **Diabetes:** Last HbA1c 7.2%. Patient does not routinely monitor blood glucose.
+
+**ASSESSMENT**
+1.  **Chest Pain / Rule out Acute Coronary Syndrome:** Concern for mild myocardial infarction given chest pain radiating to left arm/neck, new murmur, and risk factors (HTN, DM).
+2.  **Hypertension:** Currently uncontrolled in office (150/90), likely white coat hypertension given home readings.
+3.  **Type 2 Diabetes Mellitus:** HbA1c 7.2%; needs monitoring.
+
+**PLAN**
+1.  **Cardiac:**
+    *   Obtain EKG immediately.
+    *   Administer aspirin and nitroglycerin.
+    *   If EKG indicates MI, activate EMS (911) for transport to hospital.
+2.  **Diabetes:**
+    *   Check point-of-care glucose at end of visit.
+    *   Continue Metformin 500 mg.
+    *   Patient to begin daily glucose monitoring.
+3.  **Hypertension:**
+    *   Continue Norvasc (Amlodipine) 2.5 mg.
+    *   Discuss home BP monitoring; consider home BP cuff if white coat hypertension is confirmed.
+    *   Patient reports dietary sodium intake is improving.

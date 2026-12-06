@@ -1,0 +1,57 @@
+**CHIEF COMPLAINT**
+Hypertension and palpitations.
+
+**HISTORY OF PRESENT ILLNESS**
+Mr. Roberts is a 49-year-old male with a history of hypertension presenting for a new patient evaluation. He reports a recent visit to the emergency room in March for high blood pressure and palpitations. The patient attributes that episode to a panic attack, noting he had consumed several cups of coffee and had not eaten breakfast that day. He denies any recurrence of palpitations since that event. Regarding his blood pressure, he states he has had issues with hypertension since a young age and has a family history of high blood pressure. He recently switched to a new primary care physician who initiated a new medication regimen approximately one month ago. He is currently taking Benicar HCT (olmesartan/hydrochlorothiazide) 40-25 mg daily, which he refers to as his "water pill," and continues to take amlodipine 10 mg daily. He monitors his blood pressure at home every morning upon waking, with recent readings ranging from 146 to 155 mmHg. He reports that he is trying to reduce his salt intake and believes he is doing well with dietary modifications. He exercises by walking on a treadmill when possible.
+
+**REVIEW OF SYSTEMS**
+Negative for recurrent palpitations. No reports of dizziness, chest pain, or other systemic symptoms mentioned.
+
+**PAST MEDICAL HISTORY**
+Hypertension (diagnosed at a young age).
+
+**MEDICATIONS**
+*   Benicar HCT (olmesartan/hydrochlorothiazide) 40-25 mg daily
+*   Amlodipine 10 mg daily
+
+**ALLERGIES**
+No known drug allergies (NKDA) stated.
+
+**PHYSICAL EXAM**
+*   **General:** Alert and oriented.
+*   **Cardiovascular:** Heart and lungs sound normal.
+*   **Abdomen:** Non-tender to palpation.
+*   **Extremities:** No edema noted in ankles or feet.
+
+**RESULTS**
+*   **Potassium:** 4.0 mEq/L (obtained one week ago).
+*   **Thyroid Profile:** Requested to copy forward results from March 1, 2021.
+
+**ASSESSMENT AND PLAN**
+
+**Assessment:**
+Resistant hypertension. The patient is on three antihypertensive agents at maximum doses, yet blood pressure remains elevated (home readings 146-155 mmHg). Given his young age at onset and family history, secondary causes such as hyperaldosteronism or parathyroid issues are considered.
+
+**Plan:**
+1.  **Medication:**
+    *   Continue current regimen of Benicar HCT 40-25 mg and Amlodipine 10 mg.
+    *   Start Spironolactone to address potential hyperaldosteronism and assist in lowering blood pressure.
+    *   *Note:* Carvedilol is held for now due to the potential side effect of erectile dysfunction.
+
+2.  **Lifestyle Modifications:**
+    *   **Diet:** Educated on the DASH eating plan, which is the only diet proven to lower blood pressure. Goal is to keep sodium intake under 2,000 mg/day (ideal recommendation 1,500 mg/day). Patient to increase potassium intake.
+    *   **Exercise:** Encouraged to walk on the treadmill for 30 minutes on most days, which can lower blood pressure by 7-10 points.
+    *   **Hydration:** Patient instructed to maintain adequate hydration to prevent dehydration from diuretics (hydrochlorothiazide and spironolactone). Dizziness upon standing is a sign of dehydration.
+    *   **Resources:** Provided information on heart.org for further education on blood pressure control.
+
+3.  **Monitoring and Follow-up:**
+    *   **Lab Work:** Basic metabolic panel (BMP) in two weeks to monitor potassium and sodium levels, given the risk of hyperkalemia from spironolactone and hyponatremia from the combination of spironolactone and hydrochlorothiazide.
+    *   **Follow-up:** Return to clinic in two weeks to check blood pressure and review lab results.
+
+4.  **Counseling:**
+    *   Discussed the long-term risks of uncontrolled hypertension, including left ventricular hypertrophy, heart failure, kidney failure, and stroke.
+    *   Discussed potential side effects of spironolactone, including dizziness and gynecomastia (swollen/tender breasts), which is rare (1 in 100). Patient instructed to stop the medication and contact the office if gynecomastia occurs.
+
+5.  **Contingency Plan:**
+    *   If blood pressure is not controlled with the addition of spironolactone, the patient will be referred to the Resistant Hypertension Clinic.
+    *   At that time, secondary causes will be investigated further, and procedural options such as renal denervation may be considered. This procedure involves blocking nerve endings in the renal arteries to lower blood pressure and has been shown to reduce pressure by approximately 10 points.

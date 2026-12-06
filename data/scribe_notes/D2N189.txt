@@ -1,0 +1,41 @@
+**CC**
+Post-MI follow-up, medication management, and exercise clearance.
+
+**HPI**
+Patient is a right-handed female presenting for follow-up approximately two weeks post-inferior MI. She reports being thankful to be alive but initially found the experience scary. She has been resting at home, performing only light activities.
+*   **Chest Pain:** No recurrent chest pain since stent placement. Initial post-procedural soreness has resolved.
+*   **Access Site:** Right wrist (cardiac cath site) was initially red but is healing well; no signs of infection.
+*   **Symptoms:** Reports shortness of breath when climbing stairs. No other significant symptoms.
+*   **Medications:** Taking Brilinta 60 mg BID and baby aspirin 81 mg daily. No cost issues reported.
+*   **Diet:** Eating well mostly (vegetables, unsalted chicken); admits to occasional pizza consumption on weekends.
+
+**EXAM**
+*   **Vitals:** BP 127/60 mmHg.
+*   **Neck:** No JVD, no carotid bruits.
+*   **CV:** S3/S6 systolic ejection murmur heard at left base.
+*   **Lungs:** Clear to auscultation bilaterally.
+*   **MSK:** Right radial artery access site clean, dry, and intact. No hematoma. Radial pulse palpable.
+
+**RESULTS**
+*   **Echo (Recent):** Ejection fraction ~50% (low normal). Mild mitral regurgitation noted (attributed to mild valve prolapse/floppy valve).
+
+**ASSESSMENT**
+1.  **Status post-inferior MI with RCA stent placement.**
+2.  **Mild mitral regurgitation.**
+3.  **Post-catheterization access site healing well.**
+
+**PLAN**
+1.  **Medications:**
+    *   Continue Aspirin 81 mg daily (lifelong).
+    *   Continue Brilinta (clopidogrel) BID for at least 1 year.
+    *   Continue Crestor 40 mg daily.
+    *   Continue Toprol (metoprolol) 50 mg daily.
+2.  **Diagnostics:**
+    *   Order liver function studies and lipid panel for next visit.
+    *   Repeat echocardiogram in 6 months.
+3.  **Lifestyle & Activity:**
+    *   Monitor salt intake; occasional pizza acceptable.
+    *   **Swimming:** Cleared to resume swimming (access site is healed). Start with a few laps.
+    *   **Cardiac Rehab:** Enroll patient in cardiac rehab for exercise confidence and dietary counseling.
+4.  **Follow-up:**
+    *   Return to office in 6 weeks.

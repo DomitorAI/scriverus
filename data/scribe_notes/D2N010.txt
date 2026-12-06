@@ -1,0 +1,44 @@
+**CC**
+*   Evaluation of elevated blood glucose levels.
+
+**HPI**
+*   58-year-old male presents with self-reported rising home blood glucose readings, currently in the 300s.
+*   Diet unchanged; no added sugars in beverages; sugar intake primarily from fruit.
+*   Denies fever, chills, nausea, vomiting, abdominal pain, or dysuria.
+*   Reports mild right knee joint pain, noted incidentally during exam.
+*   **Past Medical History Review:**
+    *   **GERD:** Symptoms improved on current PPI (Protonix); no nocturnal reflux.
+    *   **CHF:** No recent weight gain, fluid retention, or orthopnea.
+    *   **Right Rotator Cuff:** Currently asymptomatic.
+
+**EXAM**
+*   **General:** Vital signs within normal limits.
+*   **Neck:** Thyroid slightly enlarged.
+*   **CV:** Regular rate and rhythm.
+*   **Lungs:** Clear to auscultation.
+*   **Abdomen:** Soft, non-tender.
+*   **MSK/Extremities:**
+    *   Right knee: Erythema, insect bite, and associated fluctuance.
+    *   Right lower extremity: Edema.
+
+**RESULTS**
+*   **Lyme Titer:** Elevated.
+*   **Rapid Strep Test:** Positive.
+
+**ASSESSMENT**
+*   Hyperglycemia (secondary to underlying infectious/inflammatory process).
+*   Pharyngitis (Strep positive).
+*   Possible Lyme disease (elevated titer, pending confirmation).
+*   Right knee insect bite with possible secondary infection/abscess (fluctuance).
+*   Right lower extremity edema.
+*   Thyromegaly (incidental finding).
+
+**PLAN**
+*   **Medications:**
+    *   Amoxicillin 500 mg PO TID x 10 days for Strep pharyngitis.
+*   **Labs/Imaging:**
+    *   Order Western blot PCR for Lyme to rule out acute infection.
+*   **Follow-up:**
+    *   Nurse to assist with test setup.
+    *   Return to clinic if symptoms worsen or new concerns arise.
+    *   Address alpha-gal syndrome concern: Patient reports recent meat consumption without allergic reaction; likely inflammatory response to hyperglycemia, but will monitor.

@@ -1,0 +1,126 @@
+{
+ "B001": {
+  "note_id": "D2N118",
+  "channel": "alarm"
+ },
+ "B005": {
+  "note_id": "D2N103",
+  "channel": "alarm"
+ },
+ "B006": {
+  "note_id": "D2N108",
+  "channel": "alarm"
+ },
+ "B009": {
+  "note_id": "D2N069",
+  "channel": "alarm"
+ },
+ "B014": {
+  "note_id": "D2N197",
+  "channel": "alarm"
+ },
+ "B015": {
+  "note_id": "D2N197",
+  "channel": "alarm"
+ },
+ "B025": {
+  "note_id": "D2N151",
+  "channel": "alarm"
+ },
+ "B030": {
+  "note_id": "D2N103",
+  "channel": "alarm"
+ },
+ "B037": {
+  "note_id": "D2N127",
+  "channel": "alarm"
+ },
+ "B038": {
+  "note_id": "D2N152",
+  "channel": "alarm"
+ },
+ "B040": {
+  "note_id": "D2N148",
+  "channel": "alarm"
+ },
+ "B041": {
+  "note_id": "D2N102",
+  "channel": "alarm"
+ },
+ "B045": {
+  "note_id": "D2N138",
+  "channel": "alarm"
+ },
+ "B047": {
+  "note_id": "D2N164",
+  "channel": "alarm"
+ },
+ "B050": {
+  "note_id": "D2N164",
+  "channel": "alarm"
+ },
+ "B051": {
+  "note_id": "D2N103",
+  "channel": "alarm"
+ },
+ "B053": {
+  "note_id": "D2N138",
+  "channel": "alarm"
+ },
+ "B054": {
+  "note_id": "D2N183",
+  "channel": "alarm"
+ },
+ "B057": {
+  "note_id": "D2N127",
+  "channel": "alarm"
+ },
+ "B059": {
+  "note_id": "D2N127",
+  "channel": "alarm"
+ },
+ "B060": {
+  "note_id": "D2N092",
+  "channel": "alarm"
+ },
+ "B061": {
+  "note_id": "D2N088",
+  "channel": "alarm"
+ },
+ "B062": {
+  "note_id": "D2N092",
+  "channel": "alarm"
+ },
+ "B068": {
+  "note_id": "D2N154",
+  "channel": "alarm"
+ },
+ "B069": {
+  "note_id": "D2N197",
+  "channel": "alarm"
+ },
+ "B070": {
+  "note_id": "D2N071",
+  "channel": "alarm"
+ },
+ "B072": {
+  "note_id": "D2N188",
+  "channel": "alarm"
+ },
+ "B076": {
+  "note_id": "D2N101",
+  "channel": "alarm"
+ },
+ "B077": {
+  "note_id": "D2N152",
+  "channel": "alarm"
+ },
+ "B079": {
+  "note_id": "D2N103",
+  "channel": "alarm"
+ },
+ "B081": {
+  "note_id": "D2N076",
+  "channel": "alarm"
+ }
+}

@@ -1,0 +1,37 @@
+**CC**
+Annual physical exam; ongoing palpitations.
+
+**HPI**
+52-year-old female with PMH of RA, AFib, and GERD presents for annual exam.
+*   **RA:** Patient reports no recent joint pain, stiffness, or flares. States that increased activity (walking, yoga) has helped symptoms. Compliant with methotrexate once weekly with no side effects.
+*   **AFib:** Reports continued palpitations, with the most recent episode approximately one week ago. Notes that stress triggers flares. Stress management attempts (meditation, running) have been unsuccessful.
+*   **GERD:** Symptoms improved with dietary changes (cut out soda) and PPI therapy. No flares in over 5 months.
+*   **ROS:** Endorses palpitations and nasal congestion (allergic). Denies chest pain, SOB, nausea, or vomiting.
+
+**EXAM**
+*   **Vitals:** HR controlled.
+*   **CV:** Regular rate and rhythm. Slight 2/6 systolic ejection murmur (unchanged from prior).
+*   **Pulm:** Lungs clear to auscultation.
+*   **MSK:** Right elbow demonstrates edema and erythema. Pain to palpation of right elbow.
+*   **Extremities:** No lower extremity edema.
+
+**RESULTS**
+*   **Event Monitor:** Shows paroxysmal AFib with conversion pauses (AFib -> pause -> regular rhythm).
+*   **Autoimmune Panel:** Normal; RA well-controlled.
+
+**ASSESSMENT**
+1.  Rheumatoid Arthritis: Stable.
+2.  Atrial Fibrillation: Paroxysmal, symptomatic.
+3.  Gastroesophageal Reflux Disease (GERD): Stable.
+
+**PLAN**
+1.  **Rheumatoid Arthritis:**
+    *   Continue Methotrexate 2.5 mg PO once weekly.
+    *   Dispense refill.
+    *   Refer to Rheumatology if needed.
+2.  **Atrial Fibrillation:**
+    *   Refer to Cardiology for evaluation for cardiac ablation to maintain normal sinus rhythm.
+3.  **GERD:**
+    *   Continue Protonix 40 mg PO daily.
+    *   Continue dietary modifications (avoid coffee, spicy foods).
+    *   Follow up if symptoms recur.

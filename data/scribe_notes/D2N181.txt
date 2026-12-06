@@ -1,0 +1,47 @@
+**CC**
+*   New patient visit for acid reflux.
+*   Referred by PCP Dr. Scott.
+
+**HPI**
+*   37-year-old female with several-year history of GERD, worsening over the past few years.
+*   Symptoms: Burning chest and throat pain (heartburn).
+*   Current Meds: Omeprazole 40 mg BID x ~1 year.
+*   Control: Poorly controlled; symptoms persist despite PPI use.
+*   Triggers: Spicy foods, carbonated beverages (soda), citrus, tomato-based products, stress.
+*   Associated Symptoms:
+    *   Dysphagia: Denies.
+    *   Abdominal pain, nausea, vomiting, changes in bowel habits, rectal bleeding: Denies.
+    *   Weight: Stable, but decreased appetite x 2 months due to work stress.
+*   Past Meds: Trial of Omeprazole + Ranitidine-D (helped).
+*   Family History: Maternal grandmother with esophageal cancer; mother with GERD.
+*   Social History: Paralegal; reports high work stress and anxiety.
+
+**EXAM**
+*   Normal physical exam per new patient template.
+*   Abdomen: Well-healed surgical scars (history of neonatal surgery for twisted intestines at 1 month of age).
+
+**RESULTS**
+*   None.
+
+**ASSESSMENT**
+*   GERD, poorly controlled on Omeprazole 40 mg BID.
+*   Likely functional etiology component given stress/anxiety history.
+*   Reassuring: No unintentional weight loss, no dysphagia.
+
+**PLAN**
+1.  **Dietary Modification:**
+    *   Avoid trigger foods: Spicy foods, carbonated beverages, citrus, tomato-based products.
+2.  **Stress Management:**
+    *   Address work-related stress and anxiety as contributing factors.
+3.  **Medication Change:**
+    *   Discontinue Omeprazole.
+    *   Start Nexium (Esomeprazole) 40 mg BID.
+    *   Rx sent to pharmacy on file.
+4.  **Procedure:**
+    *   EGD (Upper Endoscopy) ordered to evaluate for ulcers or precancerous/cancerous conditions.
+    *   Patient to schedule at checkout.
+5.  **Follow-up:**
+    *   Return to office after EGD to discuss results and assess response to diet/stress/medication changes.
+    *   If EGD is normal and symptoms persist on Nexium:
+        *   Consider trial of Protonix.
+        *   Obtain pH-impedance study to differentiate functional etiology vs. hypersensitivity and rule out abnormal acid exposure.

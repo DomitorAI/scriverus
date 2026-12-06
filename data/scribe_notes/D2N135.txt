@@ -1,0 +1,58 @@
+**CHIEF COMPLAINT**
+High blood sugar.
+
+**HISTORY OF PRESENT ILLNESS**
+Hannah is a 52-year-old female presenting for evaluation of high blood sugar. The patient reports that she was recently seen in the emergency department for elevated blood glucose levels. She attributes the onset of symptoms to increased consumption of sweets during the holiday season, noting frequent exposure to treats at work and family gatherings. Initially asymptomatic, she developed lightheadedness, visual disturbances (seeing spots), and dizziness over the past week, prompting her emergency department visit. In the ED, she was treated with intravenous fluids and advised to restrict sugar intake and return to her normal diet. She is currently staying with her family, where she notes that access to baked goods makes dietary restriction difficult. She presents today to follow up and ensure early management of her hyperglycemia.
+
+**REVIEW OF SYSTEMS**
+*   **Constitutional:** Denies fever or chills.
+*   **Cardiopulmonary:** Denies chest pain or shortness of breath.
+*   **Gastrointestinal:** Denies abdominal pain.
+*   **Genitourinary:** Denies dysuria.
+*   **Musculoskeletal:** Denies new joint pain or muscle aches, noting that any joint discomfort is consistent with her baseline osteoarthritis.
+*   **Cardiovascular (Specific):** Reports feeling her heart "pumping" or racing only during periods of high anxiety.
+*   **Gastrointestinal (Specific):** Reports her reflux is well-controlled with current medication.
+
+**PAST MEDICAL HISTORY**
+*   Atrial Fibrillation
+*   Osteoarthritis
+*   Gastroesophageal Reflux Disease (GERD)
+
+**MEDICATIONS**
+*   Omeprazole (Protonix) 40 mg once daily
+*   Metoprolol 25 mg twice daily
+
+**ALLERGIES**
+*   No known drug allergies reported in this encounter.
+
+**PHYSICAL EXAM**
+*   **General:** Patient appears in no acute distress.
+*   **Neck:** Thyroid is mildly enlarged but non-tender. No carotid bruits.
+*   **Cardiovascular:** Irregular rate and rhythm.
+*   **Pulmonary:** Lungs are clear to auscultation.
+*   **Abdomen:** Soft, non-tender.
+*   **Extremities:** No lower extremity edema.
+
+**RESULTS**
+*   **Blood Glucose:** Elevated.
+*   **Hemoglobin A1c:** Elevated.
+*   **Diabetes Labs:** Elevated (consistent with hyperglycemia).
+
+**ASSESSMENT AND PLAN**
+1.  **Hyperglycemia / New Diagnosis of Diabetes Mellitus**
+    *   **Assessment:** Elevated blood glucose and HbA1c suggest chronic hyperglycemia over several months. Differential includes Type 1 vs. Type 2 diabetes.
+    *   **Plan:**
+        *   Initiate Metformin 500 mg twice daily to help control blood sugars.
+        *   Order Complete Metabolic Panel (CMP) and autoimmune panels to differentiate between Type 1 and Type 2 diabetes.
+        *   If autoimmune labs indicate Type 1 diabetes, plan to initiate insulin therapy.
+        *   Dietary counseling: Patient instructed to avoid high-sugar foods.
+        *   Glucose monitoring: Nurse to provide a glucometer and instruct patient on home blood sugar testing.
+
+2.  **Atrial Fibrillation**
+    *   **Assessment:** Current heart rate is well-controlled.
+    *   **Plan:** Continue Metoprolol 25 mg twice daily.
+    *   **Refill:** Ordered refill for Metoprolol.
+
+3.  **Gastroesophageal Reflux Disease (GERD)**
+    *   **Assessment:** Symptoms are well-controlled on current therapy.
+    *   **Plan:** Continue Omeprazole (Protonix) 40 mg once daily.

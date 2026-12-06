@@ -1,0 +1,37 @@
+**CHIEF COMPLAINT**
+Nonhealing foot ulcer.
+
+**HISTORY OF PRESENT ILLNESS**
+The patient is a male who presents with a two-month history of a nonhealing foot ulcer. He reports that the lesion has recently become red and is draining, which has caused him concern regarding the healing process. The patient recalls that the ulcer likely originated from trauma sustained while walking barefoot on the beach at Dewey Beach. He previously visited his primary care provider (PCP) who prescribed antibiotics, but the patient has not yet picked up the medication from the pharmacy. He does not recall the specific name of the prescribed antibiotic, though he notes it is a medication he has taken before. The patient reports occasional throbbing pain but denies significant distinct pain. His primary concern is the new onset of drainage and erythema, which he states has not occurred previously.
+
+**REVIEW OF SYSTEMS**
+Constitutional: Denies fever.
+Musculoskeletal: Reports throbbing in the right foot.
+
+**PAST MEDICAL HISTORY**
+Diabetes Mellitus.
+
+**MEDICATIONS**
+Patient states he takes medications for diabetes but does not check his blood sugar regularly. He does not recall the name of the antibiotic prescribed by his PCP.
+
+**ALLERGIES**
+None known.
+
+**PHYSICAL EXAM**
+Vital signs are within normal limits; afebrile.
+Right Foot: There is a 1 x 2 cm circular wound on the dorsal aspect of the lateral right foot, located proximal to the fifth metatarsophalangeal (MTP) joint. The surrounding area exhibits erythema, edema, and active drainage. There is no necrosis, no foul odor, and no bony exposure. Palpation of the area elicits a sensation of increased pressure but no distinct pain.
+
+**RESULTS**
+X-ray of the right foot: No evidence of osteomyelitis.
+
+**ASSESSMENT AND PLAN**
+1. **Diabetic Foot Ulcer with Superimposed Infection:**
+   - **Assessment:** The patient has a diabetic foot ulcer that is not healing, likely exacerbated by poor glycemic control (last A1C reported as approximately 10%). Physical exam findings of erythema, edema, and drainage suggest a local soft tissue infection. X-ray is negative for osteomyelitis.
+   - **Plan:**
+     - **Vascular Assessment:** Order Ankle-Brachial Index (ABI) to evaluate blood supply to the foot.
+     - **Wound Care:** Perform debridement in the office today to remove dead tissue.
+     - **Antibiotics:** Prescribe Clindamycin 400 mg orally twice daily for 7 days to treat the infection.
+     - **Offloading:** Provide a surgical shoe to reduce pressure on the foot and facilitate healing. Patient is to wear this for the next month.
+     - **Follow-up:** Return to the office in two weeks for re-evaluation and possible repeat debridement.
+     - **Patient Education:** Patient instructed to contact the office if any issues arise. If the patient develops a fever, feels generally unwell, or notices blackening of the tissue, he should proceed to urgent care or the emergency room.
+     - **PCP Coordination:** Patient advised to follow up with his PCP to establish a treatment plan for better glycemic control, given the high A1C.

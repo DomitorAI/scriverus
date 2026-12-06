@@ -1,0 +1,52 @@
+**CHIEF COMPLAINT**
+Follow-up for abnormal laboratory findings.
+
+**HISTORY OF PRESENT ILLNESS**
+Joyce is a 50-year-old female with a past medical history significant for COPD and congestive heart failure who presents for follow-up regarding an abnormal hemoglobin level. She reports feeling really tired lately, noting that her energy has decreased significantly over the past couple of months. She describes a gradual decline in her activity level over the past month, stating she is too tired and exhausted to maintain her previous exercise routine, which consisted of running and climbing for one to two hours daily. She denies any blood in her stools, and reports her stools are not dark, tarry, or black. She denies heavy menstrual spotting. She denies chest pain, shortness of breath, fever, chills, or body aches. She reports mild weight loss, which she attributes to her exercise regimen, but notes it is not significant.
+
+**REVIEW OF SYSTEMS**
+*   **Constitutional:** Denies fever, chills, or body aches. Reports mild weight loss attributed to exercise.
+*   **Cardiovascular:** Denies chest pain.
+*   **Respiratory:** Denies shortness of breath. Reports breathing is okay, though slightly harder during seasonal changes, which she attributes to allergies.
+*   **Gastrointestinal:** Denies hematochezia or melena.
+*   **Genitourinary:** Denies heavy menstrual bleeding.
+*   **Musculoskeletal:** Reports fatigue and exhaustion limiting physical activity.
+
+**PAST MEDICAL HISTORY**
+*   Chronic Obstructive Pulmonary Disease (COPD): History of emphysema changes on chest x-ray. Patient quit smoking several years ago (cold turkey) and has not relapsed.
+*   Congestive Heart Failure (CHF): Patient is adherent to dietary restrictions, specifically avoiding high-salt foods such as french fries.
+
+**MEDICATIONS**
+*   Toprol (Metoprolol)
+*   Lisinopril
+*   Lasix (Furosemide) 20 mg daily
+
+**ALLERGIES**
+*   None documented in this encounter.
+
+**PHYSICAL EXAM**
+*   **General:** Vital signs in the office are within normal limits.
+*   **HEENT/Neck:** No cervical lymphadenopathy.
+*   **Cardiovascular:** Heart sounds are good. A Grade 2/6 systolic ejection murmur is noted.
+*   **Respiratory:** Lungs are clear to auscultation.
+*   **Abdomen:** Mild tenderness to palpation in the right lower quadrant.
+*   **Extremities:** No lower extremity edema.
+
+**RESULTS**
+*   **Hemoglobin:** 8.2 g/dL (Reference range for patient is approximately 13–14 g/dL).
+*   **Anemia Labs:** Some results are available and appear normal; other components of the anemia workup are currently pending.
+
+**ASSESSMENT AND PLAN**
+1.  **Anemia (Hemoglobin 8.2 g/dL):**
+    *   Patient is anemic. Specific type of anemia is pending further laboratory results.
+    *   Plan: Schedule endoscopy and colonoscopy to rule out gastrointestinal bleeding.
+    *   Referral: Gastroenterology referral ordered for endoscopy and colonoscopy.
+    *   Follow-up: Physician will contact patient when pending anemia labs return to determine further workup.
+
+2.  **COPD:**
+    *   Patient is managing well. No further referrals required at this time.
+    *   Plan: Continue smoking cessation. No inhalers indicated at this time.
+
+3.  **Congestive Heart Failure:**
+    *   Patient is adherent to low-salt diet and reports no leg swelling.
+    *   Plan: Continue current medications: Toprol, Lisinopril, and Lasix 20 mg daily.

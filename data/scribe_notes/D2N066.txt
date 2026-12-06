@@ -1,0 +1,51 @@
+**CC**
+*   New onset lower back pain radiating to the left leg.
+*   Follow-up for diabetes, hypertension, and hyperlipidemia.
+*   New onset bilateral lower extremity edema.
+
+**HPI**
+*   43-year-old male presents with 4-day history of lower back pain.
+*   Onset occurred while bending over to lift an object in the yard.
+*   Pain is sharp, located in the lower back, and radiates down the left leg.
+*   Associated with tingling in certain positions; no significant weakness.
+*   No bowel or bladder incontinence.
+*   No prior back surgeries; history of occasional back pain.
+*   Home management with ibuprofen provided partial relief.
+*   Reports bilateral ankle swelling starting 1–2 months after initiating Norvasc (amlodipine).
+
+**EXAM**
+*   **General:** Well-appearing.
+*   **CV:** Regular rate and rhythm; 2/6 systolic ejection murmur (unchanged from prior).
+*   **Lungs:** Clear to auscultation; no rales or wheezing.
+*   **Abdomen:** Soft, non-tender.
+*   **Back:** Tenderness in left paraspinal area; negative straight leg raise test.
+*   **Neuro:** Normal reflexes and sensation.
+*   **Extremities:** 1+ non-pitting edema of lower extremities; no calf tenderness; negative Homan’s sign.
+
+**RESULTS**
+*   **HbA1c (Previous):** 7.1%.
+*   **BP (Today):** 120/70 mmHg.
+*   **Pending Labs/Imaging:** HbA1c, CBC, BMP, EKG, Chest X-ray.
+
+**ASSESSMENT**
+1.  **Lumbago / Muscular Sprain:** Acute onset mechanical back pain with radicular symptoms. No red flags for cauda equina or fracture.
+2.  **Type 2 Diabetes Mellitus:** Currently controlled on metformin; HbA1c 7.1% (goal <7.0%); dietary adherence improving.
+3.  **Hypertension:** Well-controlled on current regimen; however, patient reports new bilateral edema temporally related to amlodipine initiation.
+4.  **Hyperlipidemia:** Stable.
+
+**PLAN**
+1.  **Back Pain:**
+    *   Start Naprosyn 500 mg PO BID.
+    *   Start Flexeril 10 mg PO BID.
+    *   Refer to Physical Therapy for lower back strengthening.
+    *   Defer X-ray at this time; reconsider if symptoms do not improve with conservative management.
+2.  **Diabetes:**
+    *   Continue Metformin 500 mg PO BID.
+    *   Order repeat HbA1c.
+    *   Reinforce dietary modifications (reduce sugar/carbs).
+    *   Return to clinic in 2 weeks to review results and adjust therapy if needed.
+3.  **Hypertension / Edema:**
+    *   Discontinue Norvasc (amlodipine) 5 mg daily due to suspected adverse effect (edema).
+    *   Start Hydrochlorothiazide 10 mg PO daily.
+    *   Order labs: CBC, BMP (check renal function), EKG, and Chest X-ray to evaluate edema and baseline status.
+    *   Monitor for resolution of swelling; further workup if edema persists.

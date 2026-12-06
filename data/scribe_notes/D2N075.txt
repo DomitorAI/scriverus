@@ -1,0 +1,36 @@
+**CC**
+*   Follow-up for chest pain and dysphagia.
+*   New patient referral from ER for suspected esophagitis.
+
+**HPI**
+*   Patient is a 52-year-old female with PMH of uterine fibroids and anemia.
+*   Presents with history of chest pain and difficulty swallowing that began in early October 2020 (approx. 3 months ago).
+*   Pain was sharp, substernal, and described as feeling like a heart attack.
+*   Pain lasted 4 days before resolving spontaneously; no recurrence since.
+*   Associated symptoms: Dysphagia (resolved 3 days post-ER visit).
+*   Aggravating factors: Eating.
+*   Patient reports significant stress due to a job transition coinciding with the onset of symptoms.
+*   ER evaluation included EKG and blood tests; results were normal. Cardiac workup negative.
+*   No history of heartburn.
+*   No abdominal pain, bowel habit changes, or family history of GI issues.
+*   Surgical history: Cholecystectomy several years ago.
+
+**EXAM**
+*   General: Normal.
+*   Abdomen: Mild tenderness to light palpation in upper quadrants (bilateral). No lower abdominal tenderness.
+
+**RESULTS**
+*   ER records reviewed: Normal cardiac workup (EKG, blood tests).
+
+**ASSESSMENT**
+1.  Chest pain, likely non-cardiac.
+2.  Differential includes: GERD, dyspepsia, esophagitis, musculoskeletal etiology, anxiety.
+3.  Clinical suspicion: Anxiety attack related to job transition, +/- musculoskeletal contribution.
+4.  Esophagitis unlikely to be visible on endoscopy given 3-month asymptomatic interval.
+
+**PLAN**
+*   Discussed options: Upper endoscopy (EGD) vs. monitoring.
+*   Patient elects to defer EGD and monitor symptoms.
+*   Instructions: Call office if symptoms recur or change.
+*   If symptoms return, will schedule EGD.
+*   Follow up as needed for other GI complaints.

@@ -1,0 +1,47 @@
+**CC**
+Abnormal lab results (elevated blood sugars).
+
+**HPI**
+39-year-old female presents for follow-up regarding elevated routine blood work. Patient reports no symptoms; denies chest pain, shortness of breath, nausea, vomiting, diarrhea, or urinary symptoms. She reports strict adherence to diet, avoiding sugars, and power walking 30 minutes daily. She monitors fasting blood glucose at home.
+
+**PMH**
+*   Type 2 Diabetes Mellitus
+*   Hypertension
+*   History of ACL repair (Right knee, ~5 years ago)
+
+**Medications**
+*   Metformin 1,000 mg daily
+*   Lisinopril (dose not specified)
+
+**EXAM**
+*   Vitals: BP within normal limits; O2 sat normal; Temp afebrile.
+*   HEENT: Normal.
+*   Neck: Normal.
+*   CV: Regular rate and rhythm; systolic ejection murmur (Grade 3/6).
+*   Lungs: Clear to auscultation bilaterally.
+*   Abdomen: Soft, non-tender.
+*   Extremities: No edema.
+
+**RESULTS**
+*   Hemoglobin A1c: 8.1% (elevated)
+
+**ASSESSMENT**
+1.  **Type 2 Diabetes Mellitus:** Suboptimal glycemic control (HbA1c 8.1%) despite adherence to Metformin 1,000 mg and lifestyle modifications.
+2.  **Hypertension:** Well-controlled on current therapy; home monitoring consistent with office readings.
+3.  **History of ACL Repair:** No current complaints or mobility issues.
+
+**PLAN**
+1.  **Diabetes:**
+    *   Add Jardiance 10 mg daily.
+    *   Continue Metformin 1,000 mg daily.
+    *   Reinforce dietary restrictions (low sugar).
+    *   Continue home fasting glucose monitoring.
+2.  **Labs:**
+    *   Order CBC, CMP, and Lipid Panel.
+3.  **Hypertension:**
+    *   Continue Lisinopril.
+    *   Continue home BP monitoring.
+    *   Recheck at next visit.
+4.  **Musculoskeletal:**
+    *   Continue current exercise regimen and physical therapy.
+    *   Return to clinic if any new knee issues arise.

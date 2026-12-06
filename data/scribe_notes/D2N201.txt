@@ -1,0 +1,58 @@
+**CC**
+Chronic low back pain with left leg radiation.
+
+**HPI**
+Patient is a male with a history of chronic low back pain for approximately 2 years.
+*   **Onset:** Traumatic onset after falling on his back while playing basketball.
+*   **Symptoms:**
+    *   Pain severity 7/10; described as sharp and throbbing.
+    *   Radiation to the left leg; associated intermittent numbness in toes.
+    *   Weakness: Reports difficulty standing up and weakness after prolonged standing.
+    *   Aggravating factors: Standing.
+    *   Alleviating factors: Lying on side.
+    *   Bowel/Bladder: One episode of fecal incontinence (attributed by patient to prolonged standing and alcohol); no consistent incontinence or saddle anesthesia.
+*   **Past Treatments:**
+    *   Previous spinal injection (type unknown).
+    *   Physical therapy (patient felt exercises were not very effective).
+    *   Oral pain medication (white pill; patient reports it was effective).
+*   **Social History:**
+    *   Sedentary lifestyle (sits all day, watches TV).
+    *   Weight gain of ~80 lbs in the past year.
+    *   Smoker (history of smoking; currently non-smoker).
+*   **Family History:** Fourth cousin with scoliosis; no direct family history of spine conditions.
+
+**EXAM**
+*   **Vitals:** BMI approx. 95th percentile.
+*   **CV:** Regular rate and rhythm; no murmurs.
+*   **Back:**
+    *   No overlying erythema or ecchymosis.
+    *   Midline tenderness at L4-L5 disc space.
+    *   Right-sided lumbar paravertebral tenderness.
+    *   Pain with lumbar flexion and extension.
+    *   Supine straight leg raise: Positive.
+*   **Neuro:**
+    *   Decreased sensation to light touch at right lateral thigh (L4 dermatome).
+    *   Patellar and Achilles reflexes: Symmetrical.
+
+**RESULTS**
+*   **MRI:**
+    *   Disc desiccation.
+    *   Disc bulge with paracentral disc herniation.
+    *   Moderate right foraminal stenosis.
+
+**ASSESSMENT**
+1.  Chronic lumbar back pain consistent with L4-L5 herniated disc with radiculopathy.
+2.  Obesity (BMI >95th percentile).
+3.  History of tobacco use.
+
+**PLAN**
+1.  **Intervention:**
+    *   Schedule fluoroscopy-guided epidural steroid injection (corticosteroid).
+    *   Patient to take anxiolytic (prescription to be provided) 3 hours prior to the procedure.
+    *   Procedure expected to last approximately 1 hour.
+    *   Limit injections to max 4 per year.
+2.  **Pain Management:**
+    *   Defer additional oral pain medications until after the injection.
+    *   Re-evaluate pain levels 1 day post-injection; if pain persists, discuss restarting pain medication.
+3.  **Follow-up:**
+    *   If conservative measures and injections fail, discuss surgical options.

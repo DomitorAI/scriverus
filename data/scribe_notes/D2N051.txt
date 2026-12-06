@@ -1,0 +1,46 @@
+**CC**
+*   Non-healing ulcer on the right foot, present for approximately 6–8 weeks.
+
+**HPI**
+*   Patient reports a lesion on the right lateral foot that has not healed and may have worsened slightly.
+*   Denies pain in the foot.
+*   History of diabetes mellitus on insulin; reports blood glucose levels are running higher than usual.
+*   Last HbA1c was >9%.
+*   Possible inciting event: stepping on a nail or other trauma while working in the backyard.
+*   Denies fever, chills, or calf pain with walking (claudication).
+*   Reports occasional numbness/tingling in extremities, especially in cold weather.
+*   History of tension headaches (frontal).
+*   Social history: Former smoker (2+ packs/day for 20+ years); quit ~4 years ago.
+*   No current podiatrist for annual foot exams.
+
+**EXAM**
+*   **Vitals:** Afebrile; BP 127/80 mmHg; HR 60s bpm.
+*   **Neck:** No JVD; no carotid bruits.
+*   **Lungs:** Clear to auscultation bilaterally.
+*   **Cardiac:** 2/6 systolic ejection murmur heard at left base.
+*   **Extremities:**
+    *   No palpable dorsalis pedis or posterior tibial pulses.
+    *   2x3 cm ulcerated lesion on right lateral foot near the 5th metatarsophalangeal joint.
+    *   No associated cellulitis.
+    *   No pain to palpation.
+    *   Wound bed shows granulation tissue and slight purulent discharge.
+
+**RESULTS**
+*   None obtained in office today.
+
+**ASSESSMENT**
+1.  Right foot non-healing ulcer with signs of poor perfusion (absent pulses) and possible infection (purulent discharge).
+2.  Diabetes mellitus with poor glycemic control (HbA1c >9%).
+3.  Coronary artery disease (s/p MI 2018, RCA stent).
+
+**PLAN**
+1.  **Vascular Evaluation:**
+    *   Order arterial ultrasound of lower extremities to assess blood supply.
+    *   Discuss potential interventions for revascularization (stenting or bypass surgery) if indicated by imaging to improve wound healing.
+2.  **Wound Care:**
+    *   Order podiatry consult for wound assessment and improved wound care management.
+3.  **Diabetes Management:**
+    *   Coordinate with Primary Care Physician (PCP) to optimize glycemic control, as this impacts wound healing.
+4.  **Cardiovascular Management:**
+    *   Continue current aspirin (baby aspirin) and statin.
+    *   Coordinate with Cardiologist regarding procedural clearance/medical status if intervention is required.

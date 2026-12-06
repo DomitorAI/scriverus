@@ -1,0 +1,42 @@
+**CHIEF COMPLAINT**
+"Headaches"
+
+**HISTORY OF PRESENT ILLNESS**
+Ms. Julie is a patient referred by her primary care provider, Dr. White, for evaluation of worsening headaches. She reports a history of headaches dating back to her teenage years, which were historically associated with her menstrual cycles. Over time, she noted that stress also triggered these episodes. Recently, her headaches have increased in both frequency and severity. She describes the pain as predominantly on the right side, located behind the eye, with a severe pulsing quality. She reports that the headaches are exacerbated by physical activity; specifically, she is unable to jog for long periods because the headaches return and intensify as soon as she begins.
+
+Associated symptoms include a history of tinnitus (ringing in the ears) for several months and new-onset intermittent blurred vision, which she notes occurs on the side of her vision. She denies any numbness or tingling in her hands, feet, or face. She mentions that she is trying to increase her exercise routine to lose weight and currently wears Asics running shoes.
+
+**REVIEW OF SYSTEMS**
+*   **Neurologic:** Positive for headaches, tinnitus, and blurred vision. Negative for numbness or tingling.
+*   **Eyes:** Positive for blurred vision.
+*   **Cardiovascular:** Negative for chest pain or palpitations.
+*   **Constitutional:** Patient is attempting to lose weight.
+
+**PAST MEDICAL HISTORY**
+History of chronic headaches since adolescence.
+
+**MEDICATIONS**
+Not explicitly stated in the encounter.
+
+**ALLERGIES**
+Not explicitly stated in the encounter.
+
+**PHYSICAL EXAM**
+*   **Vitals:** Normal, including blood pressure.
+*   **Cardiovascular:** Normal sinus rhythm; no murmurs, rubs, or gallops.
+*   **Eyes (Funduscopic):** Papilledema noted (swelling behind the eye).
+*   **Neurologic:** Cranial nerves I through XII intact. Normal cranial reflexes.
+*   **Musculoskeletal:** Gait is normal.
+
+**RESULTS**
+A previous MRI of the brain is on file, but a more recent study has not yet been performed.
+
+**ASSESSMENT AND PLAN**
+**Assessment:**
+Idiopathic Intracranial Hypertension (IIH). The patient’s presentation of headaches worsening with activity, tinnitus, visual changes, and the presence of papilledema on funduscopic exam are concerning for this condition. There is concern that continued pressure increase could lead to permanent vision changes.
+
+**Plan:**
+1.  **Imaging:** MRI of the brain is required to rule out other contributing conditions. Pre-authorization is being requested from the insurance company. The front office team will contact the patient to schedule the MRI once approved.
+2.  **Lumbar Puncture:** A spinal tap will be performed after the MRI results are reviewed. This will help evaluate intracranial pressure and may provide symptomatic relief by reducing pressure.
+3.  **Referral:** Referral to a neuro-ophthalmologist for a complete eye exam.
+4.  **Management Discussion:** The patient was informed that surgery is not necessarily required. Treatment typically involves medications to decrease intracranial pressure, which may also help with exercise-induced headaches. Lifestyle modifications, including continued exercise and weight loss, are emphasized as important parts of the treatment plan.

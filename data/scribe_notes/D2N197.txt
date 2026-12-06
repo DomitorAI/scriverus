@@ -1,0 +1,54 @@
+**CHIEF COMPLAINT**
+"Headache"
+
+**HISTORY OF PRESENT ILLNESS**
+Ms. Donna is a 37-year-old female presenting with a complaint of worsening headaches. She reports that while she occasionally experiences headaches, they have become more frequent and severe lately. She notes that her home blood pressure readings have been elevated over the past three weeks. When asked for specific values, she reports readings of 160/87 mmHg and 175/92 mmHg. Her blood pressure was 124/82 mmHg at her previous visit. She admits to poor medication adherence with her prescribed lisinopril, stating that she often forgets to take it on weekends due to a busy schedule, though she is compliant during the week. She was also concerned about her blood glucose levels as a potential cause for the headaches; she reports checking her blood sugar, with values ranging from 100 to 120 mg/dL. She denies increased urinary frequency. For headache management, she takes Tylenol, which reduces her pain score from a 7/10 to a 4/10, but the pain persists throughout the day. She denies associated symptoms of congestion, cough, or runny nose, noting that although it is springtime and she typically has allergies, this presentation is different. She reports a history of migraines occurring approximately once every one to two years, but states these current headaches are distinct from her typical migraines.
+
+**REVIEW OF SYSTEMS**
+*   **Constitutional:** Negative for fever.
+*   **Head/Neck/Eyes/Ears/Nose/Throat:** Positive for headache. Negative for runny nose, cough, or congestion. Mild tenderness noted on palpation of the forehead, cheekbones, and neck.
+*   **Cardiovascular:** Positive for elevated home blood pressure.
+*   **Respiratory:** Negative for cough or congestion.
+*   **Gastrointestinal:** No specific complaints.
+*   **Genitourinary:** Negative for increased urination.
+*   **Musculoskeletal:** Mild tenderness in the neck.
+*   **Neurologic:** Positive for headache.
+
+**PAST MEDICAL HISTORY**
+*   Hypertension
+*   Diabetes
+*   History of migraines
+
+**MEDICATIONS**
+*   Lisinopril 20 mg daily (Patient admits to intermittent non-adherence, specifically on weekends)
+*   Tylenol (as needed for headache)
+
+**ALLERGIES**
+*   No known drug allergies (NKDA)
+
+**PHYSICAL EXAM**
+*   **General:** Alert and oriented.
+*   **Head/Neck:** Mild tenderness to percussion over the forehead. Mild tenderness to percussion over the maxilla (cheekbones). Mild tenderness to palpation of the neck. No significant lymphadenopathy noted.
+*   **Cardiovascular:** Blood pressure previously documented at 124/82 mmHg; patient reports recent home readings up to 175/92 mmHg.
+
+**RESULTS**
+*   **Home Blood Pressure:** 160/87 mmHg; 175/92 mmHg.
+*   **Home Blood Glucose:** 100–120 mg/dL.
+*   **Previous Office Blood Pressure:** 124/82 mmHg.
+
+**ASSESSMENT AND PLAN**
+1.  **Hypertension:**
+    *   Patient has been non-compliant with Lisinopril 20 mg daily, particularly on weekends.
+    *   **Plan:** Increase Lisinopril to 40 mg once daily.
+    *   **Plan:** Continue home blood pressure monitoring.
+    *   **Plan:** Encourage adherence to medication schedule.
+    *   **Plan:** Order laboratory tests, including Hemoglobin A1c and general blood work.
+2.  **Diabetes:**
+    *   Blood glucose readings are slightly elevated (100–120 mg/dL).
+    *   **Plan:** Refer for diabetic education.
+3.  **Headache:**
+    *   Likely secondary to hypertension or tension; distinct from patient's typical migraines.
+    *   **Plan:** Continue Tylenol as needed for pain management.
+    *   **Plan:** Encourage continued physical activity, specifically walking, which the patient reports helps with headaches.
+4.  **Follow-up:**
+    *   Return to clinic after completion of blood work to see me or Dr. Ruth to review results and ensure blood pressure is under control.

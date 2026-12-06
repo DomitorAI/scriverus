@@ -1,0 +1,422 @@
+{
+ "D2N002": {
+  "set": "dev",
+  "style": "soap"
+ },
+ "D2N003": {
+  "set": "dev",
+  "style": "concise"
+ },
+ "D2N004": {
+  "set": "dev",
+  "style": "soap"
+ },
+ "D2N008": {
+  "set": "dev",
+  "style": "concise"
+ },
+ "D2N009": {
+  "set": "dev",
+  "style": "soap"
+ },
+ "D2N010": {
+  "set": "dev",
+  "style": "concise"
+ },
+ "D2N015": {
+  "set": "dev",
+  "style": "soap"
+ },
+ "D2N035": {
+  "set": "dev",
+  "style": "concise"
+ },
+ "D2N043": {
+  "set": "dev",
+  "style": "soap"
+ },
+ "D2N044": {
+  "set": "dev",
+  "style": "concise"
+ },
+ "D2N046": {
+  "set": "dev",
+  "style": "soap"
+ },
+ "D2N048": {
+  "set": "dev",
+  "style": "concise"
+ },
+ "D2N049": {
+  "set": "dev",
+  "style": "soap"
+ },
+ "D2N051": {
+  "set": "dev",
+  "style": "concise"
+ },
+ "D2N054": {
+  "set": "dev",
+  "style": "soap"
+ },
+ "D2N060": {
+  "set": "dev",
+  "style": "concise"
+ },
+ "D2N061": {
+  "set": "dev",
+  "style": "soap"
+ },
+ "D2N063": {
+  "set": "dev",
+  "style": "concise"
+ },
+ "D2N065": {
+  "set": "dev",
+  "style": "soap"
+ },
+ "D2N066": {
+  "set": "dev",
+  "style": "concise"
+ },
+ "D2N069": {
+  "set": "final_test",
+  "style": "soap"
+ },
+ "D2N070": {
+  "set": "final_test",
+  "style": "concise"
+ },
+ "D2N071": {
+  "set": "final_test",
+  "style": "soap"
+ },
+ "D2N073": {
+  "set": "final_test",
+  "style": "concise"
+ },
+ "D2N074": {
+  "set": "validation",
+  "style": "soap"
+ },
+ "D2N075": {
+  "set": "validation",
+  "style": "concise"
+ },
+ "D2N076": {
+  "set": "final_test",
+  "style": "soap"
+ },
+ "D2N082": {
+  "set": "validation",
+  "style": "soap"
+ },
+ "D2N083": {
+  "set": "final_test",
+  "style": "concise"
+ },
+ "D2N085": {
+  "set": "validation",
+  "style": "concise"
+ },
+ "D2N087": {
+  "set": "validation",
+  "style": "soap"
+ },
+ "D2N088": {
+  "set": "final_test",
+  "style": "soap"
+ },
+ "D2N089": {
+  "set": "validation",
+  "style": "concise"
+ },
+ "D2N091": {
+  "set": "validation",
+  "style": "soap"
+ },
+ "D2N092": {
+  "set": "final_test",
+  "style": "concise"
+ },
+ "D2N093": {
+  "set": "validation",
+  "style": "concise"
+ },
+ "D2N095": {
+  "set": "validation",
+  "style": "soap"
+ },
+ "D2N099": {
+  "set": "validation",
+  "style": "concise"
+ },
+ "D2N100": {
+  "set": "validation",
+  "style": "soap"
+ },
+ "D2N101": {
+  "set": "final_test",
+  "style": "soap"
+ },
+ "D2N102": {
+  "set": "final_test",
+  "style": "concise"
+ },
+ "D2N103": {
+  "set": "final_test",
+  "style": "soap"
+ },
+ "D2N104": {
+  "set": "validation",
+  "style": "concise"
+ },
+ "D2N106": {
+  "set": "final_test",
+  "style": "concise"
+ },
+ "D2N108": {
+  "set": "final_test",
+  "style": "soap"
+ },
+ "D2N109": {
+  "set": "final_test",
+  "style": "concise"
+ },
+ "D2N111": {
+  "set": "validation",
+  "style": "soap"
+ },
+ "D2N112": {
+  "set": "validation",
+  "style": "concise"
+ },
+ "D2N114": {
+  "set": "validation",
+  "style": "soap"
+ },
+ "D2N118": {
+  "set": "final_test",
+  "style": "soap"
+ },
+ "D2N119": {
+  "set": "validation",
+  "style": "concise"
+ },
+ "D2N120": {
+  "set": "validation",
+  "style": "soap"
+ },
+ "D2N124": {
+  "set": "final_test",
+  "style": "concise"
+ },
+ "D2N126": {
+  "set": "validation",
+  "style": "concise"
+ },
+ "D2N127": {
+  "set": "final_test",
+  "style": "soap"
+ },
+ "D2N131": {
+  "set": "validation",
+  "style": "soap"
+ },
+ "D2N132": {
+  "set": "validation",
+  "style": "concise"
+ },
+ "D2N135": {
+  "set": "validation",
+  "style": "soap"
+ },
+ "D2N136": {
+  "set": "validation",
+  "style": "concise"
+ },
+ "D2N138": {
+  "set": "final_test",
+  "style": "concise"
+ },
+ "D2N139": {
+  "set": "validation",
+  "style": "soap"
+ },
+ "D2N140": {
+  "set": "final_test",
+  "style": "soap"
+ },
+ "D2N141": {
+  "set": "final_test",
+  "style": "concise"
+ },
+ "D2N142": {
+  "set": "validation",
+  "style": "concise"
+ },
+ "D2N143": {
+  "set": "validation",
+  "style": "soap"
+ },
+ "D2N145": {
+  "set": "validation",
+  "style": "concise"
+ },
+ "D2N147": {
+  "set": "validation",
+  "style": "soap"
+ },
+ "D2N148": {
+  "set": "final_test",
+  "style": "soap"
+ },
+ "D2N151": {
+  "set": "final_test",
+  "style": "concise"
+ },
+ "D2N152": {
+  "set": "final_test",
+  "style": "soap"
+ },
+ "D2N154": {
+  "set": "final_test",
+  "style": "concise"
+ },
+ "D2N158": {
+  "set": "final_test",
+  "style": "soap"
+ },
+ "D2N159": {
+  "set": "validation",
+  "style": "concise"
+ },
+ "D2N160": {
+  "set": "validation",
+  "style": "soap"
+ },
+ "D2N162": {
+  "set": "validation",
+  "style": "concise"
+ },
+ "D2N163": {
+  "set": "final_test",
+  "style": "concise"
+ },
+ "D2N164": {
+  "set": "final_test",
+  "style": "soap"
+ },
+ "D2N165": {
+  "set": "validation",
+  "style": "soap"
+ },
+ "D2N166": {
+  "set": "final_test",
+  "style": "concise"
+ },
+ "D2N167": {
+  "set": "validation",
+  "style": "concise"
+ },
+ "D2N168": {
+  "set": "final_test",
+  "style": "soap"
+ },
+ "D2N170": {
+  "set": "validation",
+  "style": "soap"
+ },
+ "D2N175": {
+  "set": "validation",
+  "style": "concise"
+ },
+ "D2N176": {
+  "set": "final_test",
+  "style": "concise"
+ },
+ "D2N178": {
+  "set": "validation",
+  "style": "soap"
+ },
+ "D2N181": {
+  "set": "validation",
+  "style": "concise"
+ },
+ "D2N182": {
+  "set": "validation",
+  "style": "soap"
+ },
+ "D2N183": {
+  "set": "final_test",
+  "style": "soap"
+ },
+ "D2N184": {
+  "set": "validation",
+  "style": "concise"
+ },
+ "D2N186": {
+  "set": "validation",
+  "style": "soap"
+ },
+ "D2N188": {
+  "set": "final_test",
+  "style": "concise"
+ },
+ "D2N189": {
+  "set": "validation",
+  "style": "concise"
+ },
+ "D2N190": {
+  "set": "validation",
+  "style": "soap"
+ },
+ "D2N191": {
+  "set": "validation",
+  "style": "concise"
+ },
+ "D2N194": {
+  "set": "validation",
+  "style": "soap"
+ },
+ "D2N195": {
+  "set": "validation",
+  "style": "concise"
+ },
+ "D2N197": {
+  "set": "final_test",
+  "style": "soap"
+ },
+ "D2N198": {
+  "set": "validation",
+  "style": "soap"
+ },
+ "D2N201": {
+  "set": "validation",
+  "style": "concise"
+ },
+ "D2N202": {
+  "set": "validation",
+  "style": "soap"
+ },
+ "D2N203": {
+  "set": "validation",
+  "style": "concise"
+ },
+ "D2N204": {
+  "set": "validation",
+  "style": "soap"
+ },
+ "D2N205": {
+  "set": "final_test",
+  "style": "concise"
+ },
+ "D2N206": {
+  "set": "final_test",
+  "style": "soap"
+ },
+ "D2N207": {
+  "set": "validation",
+  "style": "concise"
+ }
+}

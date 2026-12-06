@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this data or these scripts, please cite them as below."
+title: "ScriVerus: an open research prototype for checking AI-scribe clinical notes against the consultation transcript (evaluation data and scripts)"
+type: dataset
+authors:
+  - name: "DomitorAI"
+repository-code: "https://github.com/DomitorAI/scriverus"
+url: "https://github.com/DomitorAI/scriverus"
+date-released: 2026-12-06
+version: "1.0.0"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+keywords:
+  - ai-scribe
+  - clinical-documentation
+  - patient-safety
+  - evaluation
+references:
+  - type: article
+    title: "ACI-BENCH: a Novel Ambient Clinical Intelligence Dataset for Benchmarking Automatic Visit Note Generation"
+    authors:
+      - family-names: Yim
+        given-names: Wen-wai
+    journal: "Scientific Data"
+    year: 2023

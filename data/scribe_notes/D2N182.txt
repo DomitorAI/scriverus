@@ -1,0 +1,63 @@
+**CHIEF COMPLAINT**
+Follow-up for recent hospitalization regarding concerns for spasms, lightheadedness, significant constipation, and diaphoresis.
+
+**HISTORY OF PRESENT ILLNESS**
+The patient is a 39-year-old female with a history of quadriplegia due to prior spinal cord injury. She was admitted to District Regional Hospital on 06/29/2021, and was discharged on 07/02/2021. During that admission, she experienced increasing concerns for spasms, lightheadedness, significant constipation, and reported diaphoresis. She was evaluated in the emergency department where she was febrile and had a significantly elevated white blood cell count of 23,000. There were concerns for an ongoing urinary tract infection, and she was treated with IV antibiotic therapy. She also experienced labile blood pressure, headache, and vomiting. She slowly improved and was eventually discharged after clinical improvement of her symptoms.
+
+The patient presents today for follow-up regarding these concerns. She reports that she does not believe her hospitalization was due to a UTI, stating that she was likely constipated, which caused her blood pressure to be elevated. She notes that she had minimal bowel movements during her hospitalization, but upon returning home, she had a "massive" bowel movement and felt much better. She mentions that she communicated this to the medical team during admission, and while x-rays were performed, they did not attribute her symptoms to constipation. She asked if autonomic dysreflexia could affect the white blood cell count; the physician noted that typically it does not, but inflammation from constipation could contribute to the leukocytosis. The physician reviewed the urine cultures obtained during the admission, noting they were not impressive, and observed that the patient’s white count has been occasionally elevated in the past but was normal last year. The patient reports feeling back to her normal self now. She acknowledges that the extreme heat leading up to her admission may have contributed to dehydration and worsening constipation.
+
+**REVIEW OF SYSTEMS**
+*   **Constitutional:** Denies current pain or discomfort. Reports recent diaphoresis during hospitalization.
+*   **Cardiovascular:** Reports labile blood pressure and hypertension during recent hospitalization.
+*   **Gastrointestinal:** Reports significant constipation. Denies current abdominal pain.
+*   **Neurological:** History of quadriplegia. Reports spasms during recent hospitalization.
+*   **Respiratory:** No acute respiratory complaints reported in this encounter.
+*   **Other:** Denies other current symptoms.
+
+**PAST MEDICAL HISTORY**
+*   Quadriplegia due to prior spinal cord injury
+*   History of autonomic dysreflexia
+*   Chronic constipation
+
+**MEDICATIONS**
+*   Miralax (daily use)
+*   Lactulose (PRN for severe constipation; patient notes it takes about two days to work)
+*   Vitamin C
+*   Multivitamins
+
+**ALLERGIES**
+*   No known drug allergies reported in this encounter.
+
+**PHYSICAL EXAM**
+*   **General:** Patient appears comfortable.
+*   **Cardiovascular/Respiratory:** Physician performed auscultation of the lungs. Patient was instructed to take several deep breaths and then breathe normally. No specific abnormalities documented in the transcript.
+*   **Other:** No specific physical exam findings documented other than the respiratory auscultation.
+
+**RESULTS**
+*   **Recent Hospitalization Labs (06/29/2021 - 07/02/2021):**
+    *   White Blood Cell Count: 23,000 (significantly elevated)
+    *   Urine Cultures: Not impressive/negative for significant pathogen.
+*   **Imaging:** X-rays performed during recent hospitalization (results not explicitly detailed in transcript, but noted as not confirming the patient's theory of constipation as the primary cause at the time).
+
+**ASSESSMENT AND PLAN**
+
+1.  **Acute to Chronic Constipation / Post-Hospitalization Follow-up**
+    *   **Assessment:** The patient believes her hospitalization was more likely due to autonomic dysreflexia secondary to severe constipation rather than a true urinary tract infection. She had significant vital sign changes, including blood pressure fluctuations. The elevated white blood cell count (23,000) is likely related to inflammation from constipation, given the non-impressive urine cultures and history of intermittent mild leukocytosis. The extreme heat prior to admission likely contributed to dehydration and worsening constipation.
+    *   **Plan:**
+        *   Continue current bowel regimen: Miralax daily.
+        *   Continue Lactulose as a rescue medication for severe constipation.
+        *   Encourage adequate hydration, especially during hot weather, to prevent dehydration-related constipation.
+        *   Return to clinic in 2 to 3 weeks for follow-up.
+        *   Obtain fasting labs at that time, including a Complete Blood Count (CBC) to ensure the white blood cell count normalizes, and a full cholesterol panel (as it is due). If the white count remains elevated, further evaluation of bowel issues will be considered.
+
+2.  **Quadriplegia**
+    *   **Assessment:** Patient is stable with her baseline condition.
+    *   **Plan:** Continue routine management.
+
+3.  **COVID-19 Vaccine Status**
+    *   **Assessment:** Patient is unvaccinated and hesitant due to concerns about unknown long-term side effects and "vaccine injury" reports. She relies on Vitamin C, multivitamins, and her perceived good health.
+    *   **Plan:**
+        *   Discussed the risks of COVID-19 in the context of her quadriplegia. Physician emphasized that she is considered high-risk and that vaccination is the only true preventative mechanism.
+        *   Physician expressed personal belief in the safety of the vaccine and noted that the risks of the virus (death, severe illness) outweigh the rare vaccine side effects.
+        *   Patient is open-minded but has decided not to vaccinate at this time.
+        *   Advised patient to continue monitoring her health and to return with any new concerns.

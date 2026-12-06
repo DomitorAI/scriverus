@@ -1,0 +1,56 @@
+CHIEF COMPLAINT
+The patient presents with a tick bite on the right knee associated with local burning and a "bull's-eye" rash, present for over one week.
+
+HISTORY OF PRESENT ILLNESS
+Mr. Richard reports a tick bite located around the right knee that has been present for over a week. He describes the site as burning and annoying but denies fever, chills, or other joint pain beyond his typical arthritic discomfort. He notes that the area feels warm. The patient spends significant time in the woods and his yard, and recently went hunting a couple of weeks ago, where he harvested game for his grandchildren. He has a history of multiple tick bites in the past due to outdoor activities but has never been diagnosed with Lyme disease. He reports feeling generally unwell and experiencing headaches since the tick bite, but denies flu-like symptoms, body aches, cough, shortness of breath, or dizziness. He denies difficulty moving the knee or problems with walking.
+
+REVIEW OF SYSTEMS
+Constitutional: Negative for fever, chills, or flu-like symptoms; positive for general malaise and headache.
+Musculoskeletal: Positive for typical arthritic pain; negative for new joint pain in elbows or shoulders; no limitation in knee movement.
+Cardiovascular: Negative for chest pain or palpitations.
+Respiratory: Negative for cough or shortness of breath.
+Neurologic: Negative for dizziness.
+Skin: Positive for erythema, edema, fluctuance, and a "bull's-eye" rash over the right knee.
+
+PAST MEDICAL HISTORY
+Hypertension
+Diabetes Mellitus
+Arthritis
+
+MEDICATIONS
+Lisinopril 20 mg daily
+Metformin 1000 mg twice daily (patient reports taking it most of the time, not every day)
+
+ALLERGIES
+None reported in this encounter.
+
+PHYSICAL EXAM
+Vital Signs: Blood pressure 122/70 mmHg, Heart rate 67 bpm, Temperature 98.4°F.
+Cardiovascular: Regular rate and rhythm; no murmurs, rubs, or gallops.
+Pulmonary: Lungs clear to auscultation bilaterally.
+Right Knee: Erythema, edema, and an area of fluctuance over the right patella. Pain to palpation of the right anterior knee. Full range of motion preserved; patient reports typical grinding sensation upon movement.
+Skin: Evidence of a "bull's-eye" rash (erythema migrans) over the right knee.
+
+RESULTS
+None obtained in this encounter.
+
+ASSESSMENT AND PLAN
+1. Tick bite / Suspected Lyme Disease
+Assessment: Concern for Lyme disease based on the presentation of the tick bite and the presence of a "bull's-eye" rash over the right knee.
+Plan:
+- Start Doxycycline 100 mg twice daily for three weeks.
+- Order Lyme titer and Western blot to confirm diagnosis.
+- Monitor for progression; goal is to avoid intravenous antibiotics if the patient responds well to oral therapy.
+
+2. Hypertension
+Assessment: Well-controlled on current medication.
+Plan:
+- Continue Lisinopril 20 mg once daily.
+- Order lipid panel to monitor cholesterol.
+
+3. Diabetes Mellitus
+Assessment: Well-controlled; patient reports blood sugars consistently in the 120s.
+Plan:
+- Continue Metformin 1000 mg twice daily.
+- Order Hemoglobin A1c to assess long-term glycemic control.
+- Order Basic Metabolic Panel (BMP) to monitor kidney function, as requested by patient due to concerns regarding metformin.

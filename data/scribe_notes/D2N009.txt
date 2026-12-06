@@ -1,0 +1,40 @@
+**CHIEF COMPLAINT**
+Back pain.
+
+**HISTORY OF PRESENT ILLNESS**
+The patient is a 55-year-old male with a past medical history significant for prior discectomy who presents with back pain. The patient reports that approximately five days ago, he assisted his wife in moving a refrigerator through a room. During this activity, he felt a sudden injury in the lower right side of his back. He expresses concern that the injury may be related to his prior surgical site. He has been managing the pain at home with ibuprofen, noting that a combination of Tylenol and ibuprofen provided some relief. The patient denies any pain radiating to the legs, numbness, or tingling. He reports that the pain is localized to the back and is exacerbated by bending over. He denies any bladder or bowel dysfunction.
+
+**REVIEW OF SYSTEMS**
+The patient denied chest pain, shortness of breath, abdominal pain, nausea, vomiting, or other significant symptoms.
+
+**PAST MEDICAL HISTORY**
+Prior discectomy.
+
+**MEDICATIONS**
+Ibuprofen (over-the-counter, self-reported).
+Tylenol (over-the-counter, self-reported).
+
+**ALLERGIES**
+None reported.
+
+**PHYSICAL EXAM**
+Vital signs are within normal limits; afebrile with controlled blood pressure.
+Cardiovascular: Regular rate and rhythm.
+Pulmonary: Lungs are clear to auscultation.
+Musculoskeletal: Pain to palpation of the right lumbar spine and paraspinal muscles. Decreased flexion and extension of the back. Positive straight leg raise on the right. Strength is good bilaterally in the lower extremities.
+
+**RESULTS**
+Lumbar spine X-ray: Good bony alignment. No fracture identified.
+Labs: All results within normal limits.
+
+**ASSESSMENT AND PLAN**
+1. Lumbar strain.
+   - Assessment: The patient presents with acute lower back pain following a mechanical injury. Physical exam findings are consistent with a lumbar strain. While the patient expressed concern regarding his prior discectomy, the clinical picture does not suggest a recurrence or complication at the surgical site at this time.
+   - Plan:
+     - Order MRI of the lumbar spine to rule out other pathology.
+     - Prescribe Meloxicam 15 mg PO daily.
+     - Prescribe Ultram (tramadol) 50 mg PO every 4 hours as needed for pain.
+     - Discontinue ibuprofen.
+     - Patient may continue taking Tylenol as needed.
+     - Refer to physical therapy pending MRI results.
+     - Return precautions: Patient instructed to call if he has any further concerns.

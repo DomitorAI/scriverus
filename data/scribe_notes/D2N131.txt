@@ -1,0 +1,46 @@
+**CHIEF COMPLAINT**
+High blood pressure.
+
+**HISTORY OF PRESENT ILLNESS**
+The patient is a 26-year-old female presenting for a high blood pressure check. She reports a history of high blood pressure which she states has been "really out of control" lately. She inquired about new medications or dietary restrictions to help stabilize her blood pressure. Currently, she is taking Norvasc 10 mg daily, which was previously increased. Home blood pressure readings have been over 150 mmHg. The patient reports recent headaches, attributing them possibly to work stress or the elevated blood pressure. She denies chest pain, shortness of breath, or other associated symptoms. She confirms that her kidney transplant is functioning well and that she is compliant with her immunosuppression medications.
+
+**REVIEW OF SYSTEMS**
+*   **Constitutional:** No mention of fever or weight changes.
+*   **Cardiovascular:** Reports headaches. Denies chest pain.
+*   **Respiratory:** Denies shortness of breath.
+*   **Renal/Urinary:** Kidney transplant status reported as "good and solid."
+
+**PAST MEDICAL HISTORY**
+*   Hypertension
+*   History of kidney transplant
+
+**MEDICATIONS**
+*   Norvasc 10 mg daily
+*   Immunosuppression medications (specific agents not listed in transcript)
+
+**ALLERGIES**
+*   None mentioned in transcript.
+
+**PHYSICAL EXAM**
+*   **General:** Patient appears in no acute distress.
+*   **Neck:** Supple.
+*   **Cardiovascular:** Irregular rate and rhythm. 2/6 systolic ejection murmur noted.
+*   **Pulmonary:** Lungs are clear to auscultation.
+*   **Abdomen:** Scar on the left flank related to kidney transplant is well-healed.
+*   **Extremities:** No lower extremity edema.
+
+**RESULTS**
+*   **Creatinine:** Kidney function appears normal/good.
+*   **ECG:** Perfectly normal.
+*   **Blood Pressure:** Elevated (specific values not documented in transcript).
+
+**ASSESSMENT AND PLAN**
+**Assessment:**
+1.  Uncontrolled hypertension despite monotherapy with Norvasc 10 mg.
+2.  Post-renal transplant status, currently stable with good kidney function.
+
+**Plan:**
+1.  **Medication:** Start Coreg (carvedilol) 25 mg twice daily to assist in blood pressure control.
+2.  **Labs:** Order lipid panel and complete metabolic panel (CMP) to monitor baseline status.
+3.  **Transplant Management:** Continue current immunosuppression regimen as kidney function remains stable.
+4.  **Follow-up:** Nurse to schedule follow-up appointment in a couple of weeks to reassess blood pressure control on new regimen.

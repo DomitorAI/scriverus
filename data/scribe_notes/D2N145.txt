@@ -1,0 +1,47 @@
+**CC**
+Follow-up for facial rash; patient reports improvement but plateau after reducing doxycycline to once daily.
+
+**HPI**
+*   Patient reports significant improvement after 2 weeks of doxycycline 100 mg BID.
+*   Reduced dose to 100 mg QD one week ago per pharmacist advice; rash has since plateaued with a small residual amount remaining.
+*   Patient is not breastfeeding.
+*   Current regimen: Sulfacetamide wash BID, Metro cream after face wash.
+*   Patient previously discontinued Elidel due to safety concerns regarding oral immunosuppression; clarified that topical tacrolimus has a different risk profile than high-dose oral use.
+*   Insurance does not cover Elidel cream; cost approx. $850.
+*   Patient reports sun sensitivity; currently using sun protection (hat).
+
+**EXAM**
+*   Fitzpatrick skin type IV-V (tans, does not burn).
+*   Bilateral medial cheeks: Few faint erythematous papules.
+*   Perioral (around/under nostrils): Mild erythema.
+*   Rash is not fully resolved.
+
+**RESULTS**
+*   No new labs or imaging ordered.
+*   Prescription pricing check: Elidel cream/ointment costs fluctuate; currently approx. $70–$850 depending on pharmacy/coupon.
+
+**ASSESSMENT**
+*   Perioral dermatitis
+*   Rosacea (including ocular rosacea)
+
+**PLAN**
+*   **Medications:**
+    *   **Doxycycline:** Resume 100 mg BID. Continue until rash is completely gone, then taper to 100 mg QD for one additional week before discontinuing.
+    *   **Tacrolimus (Elidel) Ointment:** New prescription for Metro Market. Apply to facial rash BID until resolved.
+        *   *Counseling:* Not a steroid; calcineurin inhibitor. May cause transient stinging/flushing for seconds to minutes upon application (not an allergy). Do not use steroids on face (risk of skin thinning/worsening rash).
+    *   **Metro Cream:** Continue current use.
+    *   **Sulfacetamide Wash:** Continue. Patient may reduce to QD if dryness occurs, though currently tolerating BID.
+    *   **Elidel Cream:** Cancelled to avoid confusion/duplication.
+    *   **Clindamycin:** Discontinued from list.
+*   **Skincare:**
+    *   Add basic moisturizer (e.g., Vanicream) or petroleum jelly if dry.
+    *   Avoid anti-aging products, plant-based products, and Neutrogena wipes.
+    *   Strict sun protection (hat, etc.) due to doxycycline photosensitivity.
+*   **Eyelid Care:**
+    *   Gently wash eyelids QD with gentle cleanser (e.g., Vanicream).
+    *   Use Bruder mask as needed.
+*   **Follow-up:**
+    *   Return in 4 weeks.
+    *   If flare occurs before follow-up: Try tacrolimus for a few days; if insufficient, restart doxycycline.
+    *   Contact office via MyChart/call if worsening.
+*   **Samples:** Provided moisturizer samples.

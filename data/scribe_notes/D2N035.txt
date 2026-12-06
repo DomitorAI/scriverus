@@ -1,0 +1,44 @@
+**CC**
+Follow-up for recent hospitalization due to heart failure.
+
+**HPI**
+Patient presented after recent admission for acute decompensated heart failure. Symptoms included bilateral ankle edema refractory to elevation, orthopnea, and dyspnea. Symptoms were severe enough to require EMS transport. Patient reports improved symptoms since discharge, with decreased shortness of breath and no current orthopnea.
+*   **Medication Adherence:** Patient admits to occasional missed doses.
+*   **Dietary History:** Reports daily consumption of high-sodium snacks (salt and vinegar potato chips).
+*   **Current Symptoms:** No chest pain. Sleeping well. Reports urinary frequency/incontinence secondary to diuretic use.
+
+**EXAM**
+*   **Vitals:** BP 128/72, HR 72, RR 18, Temp 98.7°F, SpO2 96%.
+*   **Neck:** No jugular venous distention.
+*   **Cardiovascular:** 2/6 systolic ejection murmur (stable, unchanged).
+*   **Lungs:** Clear to auscultation bilaterally.
+*   **Extremities:** Trace edema in lower extremities.
+
+**RESULTS**
+*   **Echocardiogram:**
+    *   EF 55% (preserved).
+    *   Abnormal diastolic filling.
+    *   Mild-to-moderate mitral regurgitation.
+
+**ASSESSMENT**
+1.  **Congestive Heart Failure (HFrEF/HFpEF):** Likely precipitated by dietary indiscretion and uncontrolled hypertension.
+2.  **Hypertension:** Previously uncontrolled (BP 200/90 in ER); currently controlled on new regimen.
+3.  **Chronic Kidney Disease:** Monitoring required due to new medications.
+
+**PLAN**
+1.  **CHF Management:**
+    *   Continue Bumex 2 mg daily.
+    *   Strict dietary modification: Avoid salty foods (specifically stop potato chips).
+    *   Daily weight monitoring; call office if weight gain >3 lbs in 2 days.
+    *   Refer to nutritionist for dietary education.
+2.  **Hypertension Management:**
+    *   Continue Cozaar 100 mg daily.
+    *   Continue Norvasc 5 mg daily.
+    *   Home BP monitoring: Use existing cuff daily; keep log of readings and dietary intake.
+    *   Order renal artery ultrasound to rule out renal artery stenosis.
+3.  **Kidney Disease:**
+    *   Order labs to monitor renal function and medication tolerance.
+4.  **Follow-up:**
+    *   Return to clinic in 3 months.
+5.  **Patient Education:**
+    *   Discussed use of pill box or phone alarms to improve medication adherence.

@@ -1,0 +1,96 @@
+**CHIEF COMPLAINT**
+Follow-up visit for diabetes management, hypertension, and hyperlipidemia.
+
+**HISTORY OF PRESENT ILLNESS**
+Ms. Maria Martin is a 78-year-old female presenting for routine follow-up. She reports that she has been doing "pretty good" generally. The patient received a letter regarding recent lab results indicating poor glycemic control, with an A1C of 9.9%. She admits to not increasing her glimepiride dose as previously advised and has been continuing to take 2 mg daily. She reports that she recently filled her current prescription.
+
+Regarding lifestyle modifications, the patient states she does not eat pasta and rarely consumes bread; when she does, she chooses wheat bread. She typically consumes two slices of bread in the morning and occasionally makes peanut butter sandwiches. She reports rarely drinking sugary sodas, preferring club soda or seltzer water over regular water.
+
+The patient reports that her eyes are up-to-date with her optometrist at Liberty Road (Optimum Optometrists). She notes that she sees a different doctor each visit, though she previously saw Dr. Sanchez recently. She underwent cataract surgery (iodine procedure) and waited one month for healing before receiving her new glasses prescription. She reports her vision is better but expresses dissatisfaction with the new lens in one eye, noting it feels "kinda funny," while the other eye is good.
+
+The patient reports a home blood pressure reading of 116 mmHg systolic a couple of weeks ago. She confirms adherence to her antihypertensive regimen. She reports significant pain in her feet and legs, describing them as "feeling like hell" and "bugging me," which limits her ability to walk. The pain extends from the feet up to the hips. She attributes this to peripheral neuropathy. She confirms she is still smoking and is not currently ready to quit, though she acknowledges it is a "bad combination" with her other conditions.
+
+**REVIEW OF SYSTEMS**
+*   **Constitutional:** No fever or chills.
+*   **Neurologic:** No headaches or dizziness. Patient reports feeling "totally normal" neurologically otherwise.
+*   **Eyes:** Vision improved post-cataract surgery, though patient reports dissatisfaction with the new lens in one eye.
+*   **Cardiopulmonary:** No shortness of breath. Reports a recent cough due to congestion, with relatively clear sputum. Cough improved by the morning of the visit. No chest pain, pressure, or tightness.
+*   **Gastrointestinal:** No nausea, vomiting, or other GI symptoms.
+*   **Genitourinary:** Reports slower urinary stream, which is stable. Reports increased urinary frequency, getting up to void "once in a while" at night. Notes tendency to drink beverages in the evening.
+
+**PAST MEDICAL HISTORY**
+*   Type 2 Diabetes Mellitus
+*   Hypertension
+*   Hyperlipidemia
+*   Vascular disease of the legs
+*   Peripheral neuropathy
+*   Cataracts (status post-surgery)
+
+**MEDICATIONS**
+*   Glimepiride 2 mg (currently taking 1 tablet daily; plan to increase)
+*   Metformin (dose not specified in transcript, continue)
+*   Metoprolol 50 mg once daily
+*   Lisinopril/Hydrochlorothiazide 20 mg/25 mg once daily
+*   Amlodipine 10 mg once daily
+*   Atorvastatin (high dose)
+
+**ALLERGIES**
+None mentioned in this encounter.
+
+**PHYSICAL EXAM**
+*   **General:** Patient appears well.
+*   **Neck:** Carotids are normal.
+*   **Cardiovascular:** Pulse is normal. Rhythm is regular with normal rate. S1 and S2 are crisp. No murmurs, gallops, or rubs heard.
+*   **Respiratory:** Lungs are clear to auscultation bilaterally. No rales, rhonchi, or wheezing.
+*   **Extremities:** No edema. Pulses are palpable in the dorsalis pedis and posterior tibial arteries bilaterally. Feet exhibit thickened nails and mildly dry skin with no skin breakdown.
+*   **Neurologic:** Mildly decreased sensation noted in the tips of the first and second toes bilaterally.
+
+**RESULTS**
+*   **Previous Labs:** A1C 9.9% (poorly controlled).
+*   **Today’s Labs:** Blood work ordered for recheck, including kidney function.
+*   **Vital Signs:** Blood pressure in office today: 140/60 mmHg.
+
+**ASSESSMENT AND PLAN**
+
+1.  **Diabetes Mellitus, Type 2 (Uncontrolled)**
+    *   A1C is 9.9%. Patient has not been adherent to the previous instruction to increase glimepiride.
+    *   **Plan:**
+        *   Increase Glimepiride. Patient will take two of her current 2 mg tablets twice daily using her current supply.
+        *   New prescription written for Glimepiride 4 mg, to be taken one tablet twice daily once the new supply is obtained.
+        *   Continue Metformin.
+        *   Patient educated on signs of hypoglycemia (weakness, shakiness, sweating) and instructed to report if they occur.
+        *   Dietary counseling: Continue avoiding pasta and sugary drinks. Reduce wheat bread intake to less than two slices per day.
+        *   Repeat labs today.
+
+2.  **Hypertension**
+    *   Home readings are well-controlled (116 systolic), though office reading is 140/60.
+    *   **Plan:**
+        *   Continue current regimen: Metoprolol 50 mg daily, Lisinopril/Hydrochlorothiazide 20/25 mg daily, and Amlodipine 10 mg daily.
+        *   Check kidney function today.
+
+3.  **Hyperlipidemia / Vascular Disease**
+    *   Patient is tolerating high-dose Atorvastatin well.
+    *   **Plan:** Continue Atorvastatin for arterial protection.
+
+4.  **Peripheral Neuropathy**
+    *   Patient reports pain in feet and legs limiting ambulation. Exam shows decreased sensation in toes.
+    *   **Plan:**
+        *   Continue current management.
+        *   Encourage patient to keep feet moisturized.
+        *   Patient interested in using a foot scrub/cream recommended by a friend; approved for use.
+        *   Discussed potential pharmacologic options for pain if symptoms worsen, but deferred due to current polypharmacy.
+
+5.  **Cataracts / Vision**
+    *   Post-surgical status. Patient reports dissatisfaction with one lens.
+    *   **Plan:**
+        *   Discussed potential laser cleanup if issues persist.
+        *   Follow up with optometrist (Dr. Sanchez or current provider at Liberty Road).
+
+6.  **Tobacco Use**
+    *   Patient is a current smoker and not ready to quit.
+    *   **Plan:**
+        *   Reiterated risks.
+        *   Patient will "think about it."
+
+7.  **Follow-up**
+    *   Return in 4 months.

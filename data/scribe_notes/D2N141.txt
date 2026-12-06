@@ -1,0 +1,45 @@
+**CC**
+Follow-up for adult hydrocephalus, 3 months post-shunt surgery.
+
+**HPI**
+*   86-year-old male, DOB 04/12/1934.
+*   History of adult hydrocephalus diagnosed June 2020 after 8–10 years of progressive gait, cognitive, and bladder impairment.
+*   Underwent VP shunt placement (Medtronic Strata, Level 2.0) on 08/01/2020.
+*   No hospitalizations or acute illnesses since surgery.
+*   **Gait:** Improved; now able to walk to dining room independently, though still requires assistance at times.
+*   **Cognition:** Improved; patient reports feeling less "lost" during conversations; daughter reports ability to have normal conversations has returned.
+*   **Bladder:** Improved initially, now stable; continues to wear diapers. No skin breakdown, pain, or decreased output.
+*   **Shunt:** No headaches, no pain at shunt site, no abdominal pain.
+
+**EXAM**
+*   **General:** Pleasant, cooperative. Constitutional significant for impaired ADLs; negative for fever/weight loss.
+*   **GU:** Urinary incontinence; wearing diaper. Negative for genital sores or dysuria.
+*   **Neuro:**
+    *   Mental Status: MMSE 26/30 (spelling), 25/30 (calculations). Improved from baseline (23/30 calc, 24/30 spelling). Recalled 2/3 memory words with cueing, 3rd with multiple choice (improved from baseline).
+    *   Gait/Balance (Tinetti): 18–20/28 (Gait 6–8/12, Balance 12/16). Improved from baseline (15–17/28). Tested without assistive device.
+    *   Cranial Nerves: Pupils equal, EOMs intact, face symmetric, no dysarthria.
+    *   Motor: Normal bulk and strength.
+    *   Coordination: Finger-to-nose slow.
+*   **Shunt Site:** Clean, dry, intact. Setting confirmed at Level 2.
+*   **Vitals:** BP 124/80, HR 64, RR 18, Wt 174 lbs, Pain 0/10.
+
+**RESULTS**
+*   **CT Head (10/15/2020):**
+    *   Frontal horn span at foramen of Monro: 4.6 cm.
+    *   Third ventricle: Flat contour, span 10 mm.
+    *   Findings: Tiny amount of blood in right frontal region with tiny subdural collection (not noted by radiologist). Substantial small vessel ischemic changes.
+    *   Radiologist report: No extra-axial fluid collections noted.
+
+**ASSESSMENT**
+*   Adult hydrocephalus, status post VP shunt placement.
+*   Gait impairment, urinary incontinence/urgency, and cognitive impairment (all improved).
+*   Incidental CT finding: Small right frontal blood/subdural collection; asymptomatic.
+
+**PLAN**
+*   **Shunt Management:** Do not adjust shunt settings at this time. Maintain current setting (Level 2.0).
+*   **Follow-up:** Return in 3 months for re-evaluation.
+*   **Driving:**
+    *   Unlikely to pass driver safety evaluation at this time due to movement speed.
+    *   Reassess potential for improvement in 9–12 months.
+    *   Patient may enroll in driver safety program preemptively without recommendation.
+*   **Safety:** Emphasize safety as priority.
