@@ -116,8 +116,9 @@ Use the "Cite this repository" button on GitHub (from `CITATION.cff`), or:
 > transcript – evaluation data and scripts.* https://github.com/DomitorAI/scriverus
 
 ## About and collaboration
-ScriVerus is independent research by DomitorAI, an independent developer. The verifier itself is not published.
-The next step – testing on real clinical data with clinician review – needs a partner: research groups, health systems or
-AI-scribe teams interested in evaluating it are welcome to get in touch at **DomitorAI@outlook.com**.
+ScriVerus is independent research by DomitorAI. The verifier itself is not published.
+Taking it further – testing on real clinical data with clinician review – needs a setting an independent project does not have.
+**I am open to joining a research group, health system or AI-scribe team that works with real clinical data:**
+DomitorAI@outlook.com.
 
 Pull requests are disabled. Feedback is welcome through Issues.
